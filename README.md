@@ -121,7 +121,7 @@ From `workers/strategy`, run `python3 .group/tools/view.py`; the guide is `.grou
 
 <p align="center">
   Put your own AI to work across the business.<br>
-  <a href="https://www.leanos.tech/#pricing?src=strategy-readme">LeanOS founding tier</a>
+  <a href="https://www.leanos.tech/?src=strategy-readme#pricing">LeanOS founding tier</a>
 </p>
 
 <p align="center">

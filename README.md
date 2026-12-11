@@ -6,24 +6,26 @@
 
 ## Start
 
-From your venture's folder, install the group:
+Install the group, in an empty folder or your venture's folder:
 
 ```sh
 git clone https://github.com/LeanOS-Technologies/strategy.git workers/strategy
 ```
 
-Then ask your agent for the first result:
+Ask your agent for the first result:
 
 ```sh
 claude "Read workers/strategy/AGENTS.md and establish the initial direction for my venture my-venture."
 ```
 
-The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/candidate/` for you to accept. With Codex, run the same request with `codex`; in Cursor, paste it into the agent chat. You need Python 3.11 or later.
+**Example output:** [input: which run to show — screenshot of its HTML result, linked to the full result]
+
+---
+
+The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/candidate/` and open the HTML result for you to read and accept. With Codex, run the same request with `codex`; in Cursor, paste it into the agent chat. You need Python 3.11 or later.
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).
-
----
 
 ## The questions a business needs to answer
 
@@ -98,10 +100,10 @@ The group prepares strategy and recommendations. Your business direction, accept
 <details>
 <summary><strong>Open the readable HTML result</strong></summary>
 
-After final checks, from your venture's folder:
+Your agent opens it at the end of the first run. To rebuild it later, from your venture's folder:
 
 ```sh
-python3 workers/strategy/.group/tools/result_html.py venture/my-venture/strategy --open
+python3 workers/strategy/.group/tools/result_html.py venture/my-venture/strategy --candidate --open
 ```
 
 The reader is one self-contained HTML file with its data, styles, scripts and fonts; it opens locally without a server or internet connection. If no browser is available, the command keeps the file and prints its path. The reader does not accept a decision, upgrade evidence or publish anything.
@@ -116,6 +118,11 @@ From `workers/strategy`, run `python3 .group/tools/view.py`; the guide is `.grou
 </details>
 
 ---
+
+<p align="center">
+  [input: Bella's closing line on what the full LeanOS system does next]<br>
+  <a href="[input: LeanOS founding tier URL]?src=strategy-readme">LeanOS founding tier</a>
+</p>
 
 <p align="center">
   <strong>The whole group. Free under MIT.</strong><br>

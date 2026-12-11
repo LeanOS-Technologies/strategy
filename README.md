@@ -1,15 +1,27 @@
 <h1 align="center">A business definition you can act from.</h1>
 
 <p align="center">
-  Four specialist workers develop your venture's connected strategy.<br>
-  You bring the purpose and material. Your own AI does the specialist work. You settle the decisions.
+  Four specialist workers develop your venture's connected strategy. Your own AI does the work; you settle the decisions.
 </p>
 
-<p align="center">
-  <a href="#start">Start here</a> &nbsp; / &nbsp;
-  <a href="#four-specialists-one-connected-definition">Meet the workers</a> &nbsp; / &nbsp;
-  <a href="#your-decisions-stay-with-you">How it works</a>
-</p>
+## Start
+
+From your venture's folder, install the group:
+
+```sh
+git clone https://github.com/LeanOS-Technologies/strategy.git workers/strategy
+```
+
+Then ask your agent for the first result:
+
+```sh
+claude "Read workers/strategy/AGENTS.md and establish the initial direction for my venture my-venture."
+```
+
+The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/candidate/` for you to accept. With Codex, run the same request with `codex`; in Cursor, paste it into the agent chat. You need Python 3.11 or later.
+
+> [!TIP]
+> **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).
 
 ---
 
@@ -28,24 +40,10 @@ The Strategy group puts those professional questions and their relationships in 
 | [Positioning strategist](positioning-strategist/PROFILE.md) | Differentiation, positioning and category. |
 | [Business model designer](business-model-designer/PROFILE.md) | Revenue model, offer catalogue and price book. |
 
-## Start
-
-You need a coding agent and Python 3.11 or later. From your venture repository, clone the group into the path its commands expect:
-
-```sh
-git clone https://github.com/LeanOS-Technologies/strategy.git workers/strategy
-```
-
-Open your agent at your venture repository root and ask:
-
-> Read workers/strategy/AGENTS.md. Establish the initial direction for my venture "my-venture". Here is what I know: ...
-
-Bring your purpose, customers and offer, however rough. The workers ask for the rest. You can also begin with one focused request, such as defining the venture or revising an offer.
-
 <details>
 <summary><strong>More prompt examples</strong></summary>
 
-Adapt the business details and attach the material each prompt refers to.
+Bring your purpose, customers and offer, however rough. You can also begin with one focused request, such as defining the venture or revising an offer. Adapt the business details and attach the material each prompt refers to.
 
 **Choose a customer focus**
 
@@ -60,9 +58,6 @@ Adapt the business details and attach the material each prompt refers to.
 > We have accepted target customers and positioning. Use those decisions and the attached cost and delivery constraints to propose our offers and pricing. Show your assumptions and the decisions I need to settle.
 
 </details>
-
-> [!TIP]
-> **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).
 
 ## Your decisions stay with you
 
@@ -100,27 +95,31 @@ The group prepares strategy and recommendations. Your business direction, accept
 
 </details>
 
+<details>
+<summary><strong>Open the readable HTML result</strong></summary>
+
+After final checks, from your venture's folder:
+
+```sh
+python3 workers/strategy/.group/tools/result_html.py venture/my-venture/strategy --open
+```
+
+The reader is one self-contained HTML file with its data, styles, scripts and fonts; it opens locally without a server or internet connection. If no browser is available, the command keeps the file and prints its path. The reader does not accept a decision, upgrade evidence or publish anything.
+
+</details>
+
+<details>
+<summary><strong>Generate the tool guide</strong></summary>
+
+From `workers/strategy`, run `python3 .group/tools/view.py`; the guide is `.group/view/index.html`. It reads the saved definitions and runs no venture work.
+
+</details>
+
 ---
 
 <p align="center">
   <strong>The whole group. Free under MIT.</strong><br>
   Use it, study it, change it and share it. Your strategy documents are yours.<br>
   <a href="LICENSE">Read the licence</a>.<br><br>
-  Built by <a href="https://www.leanos.tech/">LeanOS</a> · Operating with AI
+  Built by <a href="https://www.leanos.tech/?src=gh-strategy">LeanOS</a> · Operating with AI
 </p>
-
-## Readable HTML results
-
-Final delivery includes a self-contained HTML reader with product-specific ways to explore the result, inspect its grounds and follow relationships. It includes its data, styles, scripts and required fonts, and opens locally without a server or internet connection. Existing native outputs remain available.
-
-From the installed product root, after final checks:
-
-```sh
-python3 .group/tools/result_html.py STATE_DIRECTORY --open
-```
-
-Use the saved result folder for `RESULT` or the current native document directory for `STATE_DIRECTORY`. Intermediate exports omit `--open`; final delivery opens once. If a browser is unavailable, the command keeps the complete HTML and reports its path. The reader does not accept a decision, upgrade evidence or publish anything. Bundled reader assets and font licences are included with the product.
-
-## Tool guide
-
-The tool guide explains the product’s mechanics using the same design language as its result reader. From the installed product root, run `python3 .group/tools/view.py`; the generated guide is `.group/view/index.html`. Generating the guide reads saved definitions and does not run venture work.

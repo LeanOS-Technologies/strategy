@@ -18,7 +18,25 @@ Ask your agent for the first result:
 claude "Read workers/strategy/AGENTS.md and establish the initial direction for my venture my-venture."
 ```
 
-**Example output:** [input: which run to show — screenshot of its HTML result, linked to the full result]
+**Example output:**
+
+```text
+venture/my-venture/strategy/
+├── result.html            ← opens when the run finishes
+└── candidate/
+    ├── venture.md
+    ├── objectives.md
+    ├── segments.md
+    ├── target-segments.md
+    ├── opportunities.md
+    ├── differentiation.md
+    ├── positioning-decision.md
+    ├── revenue-model.md
+    ├── offer-catalogue.md
+    ├── price-book.md
+    ├── bet-portfolio.md
+    └── focus-plan.md
+```
 
 ---
 

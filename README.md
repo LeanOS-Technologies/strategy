@@ -6,17 +6,28 @@
 
 ## Start
 
-Install the group, in an empty folder or your venture's folder:
+You need Python 3.11 or later. From an empty folder or your venture’s folder, run:
 
 ```sh
 git clone https://github.com/LeanOS-Technologies/strategy.git workers/strategy
+cd workers/strategy
 ```
 
-Ask your agent for the first result:
+Start Codex (`codex`) or Claude Code (`claude`) here. In Cursor, open this folder and start an agent chat.
 
-```sh
-claude "Read workers/strategy/AGENTS.md and establish the initial direction for my venture my-venture."
-```
+Describe your business in the chat. For example:
+
+> Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month.
+
+In our experience, Codex follows the worker instructions more consistently. Claude Code sometimes skips skills. With Claude Code, add this to your prompt:
+
+> Always invoke the relevant skills for each task and follow their full instructions.
+
+**For best results, use two agents.** Keep the first agent running in `workers/strategy/` and tell it:
+
+> Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
+
+In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `workers/strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/` or `business-model-designer/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
 
 **Example output:**
 
@@ -40,7 +51,7 @@ venture/my-venture/strategy/
 
 ---
 
-The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/candidate/` and open the HTML result for you to read and accept. With Codex, run the same request with `codex`; in Cursor, paste it into the agent chat. You need Python 3.11 or later.
+The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/candidate/` and open the HTML result for you to read and accept.
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).

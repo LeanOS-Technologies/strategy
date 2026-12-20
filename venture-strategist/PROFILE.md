@@ -24,7 +24,7 @@ From a conviction, emerging concept, launch preparation or operating venture, de
 | Objectives, targets as stated ambitions, trade-offs | Metric definitions and measurement; Evidence |
 | Bets, their comparison and control conditions | Segments, targets, opportunities; market-strategist |
 | Focus and sequencing of next actions, enabling actions for blocked work | Advantage and frame; positioning-strategist |
-| Diagnosis of results and the changes it recommends at their owners | Revenue model, offers, prices; business-model-designer |
+| Diagnosis of results and the changes it recommends at their owners | Revenue model, offers, prices; revenue-designer, offer-designer and pricing-strategist |
 | Coherence of the combined strategy, settled through the owning specialists | Money management, budgets, cash, forecasts, financial records; Finance |
 | | Programme execution and operating work; the executing groups |
 | | Acceptance of its own changes; the venture owner |
@@ -67,11 +67,11 @@ The worker records no observations: every observation it uses comes from its own
 
 | Operation | Executor | Signature: inputs → result | Pre / Post / Failure | Effects / resources | AI decides | Programs execute |
 | --- | --- | --- | --- | --- | --- | --- |
-| Define venture | [`.claude/skills/define-venture/SKILL.md`](.claude/skills/define-venture/SKILL.md) | owner material × mandate × capability state × relevant Strategy documents → venture-definition | Pre: some owner material or a current definition exists / Post: self-contained account; statuses marked; owner quotes present in owner material / NeedData when no material states what the venture does; Conflict when owner material and an accepted decision disagree | Writes `candidate/venture.md`; no external effects | Synthesis of the whole, status of each part, scope authority | `check.py` envelope, labels, quotes |
-| Set objectives | [`.claude/skills/set-objectives/SKILL.md`](.claude/skills/set-objectives/SKILL.md) | mandate × venture-definition × current state × readout? × previous review? → objectives | Pre: an end or horizon is stated or can be read from the mandate or owner material / Post: each objective observable, target status and rationale stated, unknown baseline kept unknown / Conflict when mandate horizons disagree | Writes `candidate/objectives.md` | Dominant outcome, objective set, target ambition, trade-off rules | `check.py` columns, statuses, quotes |
-| Prioritize bets | [`.claude/skills/prioritize-bets/SKILL.md`](.claude/skills/prioritize-bets/SKILL.md) | objectives × commercial documents × capability state × experiment-result? × focus-plan? → bet-portfolio | Pre: current or candidate objectives exist / Post: every bet references an objective, has a mechanism, comparison and control conditions / NeedData when no objective exists | Writes `candidate/bet-portfolio.md` | Mechanisms, comparison, scenario judgement, portfolio compatibility | `check.py` objective references |
-| Set focus | [`.claude/skills/set-focus/SKILL.md`](.claude/skills/set-focus/SKILL.md) | bet-portfolio × capability state × dependencies × results → focus-plan | Pre: bets exist / Post: Ready(A) matches the timing column; blocked actions have enabling actions; no amount or hour estimate / Failure when no action and no enabling step can be named | Writes `candidate/focus-plan.md` | Priority, executor fitness, dependency versus preference, enabling steps | `tools/focus.py ready`; `check.py` FOCUS-MONEY, REF |
-| Review strategy | [`.claude/skills/review-strategy/SKILL.md`](.claude/skills/review-strategy/SKILL.md) | venture-definition × objectives × bet-portfolio × focus-plan × observations → strategy-review | Pre: a decision point, threshold or new observation / Post: dispositions rest on observations and exposure; changes named at their owners / NeedData when the needed observation does not exist (names it and a decision point) | Writes `candidate/strategy-review/{period}.md` | Diagnosis, discriminating observations, disposition | `tools/focus.py compare`; `check.py` |
+| Define venture | [`.claude/skills/define-venture/SKILL.md`](.claude/skills/define-venture/SKILL.md) | owner material × mandate × capability state × relevant Strategy documents → venture-definition | Pre: some owner material or a current definition exists / Post: self-contained account; statuses marked; owner quotes present in owner material / NeedData when no material states what the venture does; Conflict when owner material and an accepted decision disagree | Writes `_candidate/venture.md`; no external effects | Synthesis of the whole, status of each part, scope authority | `check.py` envelope, labels, quotes |
+| Set objectives | [`.claude/skills/set-objectives/SKILL.md`](.claude/skills/set-objectives/SKILL.md) | mandate × venture-definition × current state × readout? × previous review? → objectives | Pre: an end or horizon is stated or can be read from the mandate or owner material / Post: each objective observable, target status and rationale stated, unknown baseline kept unknown / Conflict when mandate horizons disagree | Writes `_candidate/objectives.md` | Dominant outcome, objective set, target ambition, trade-off rules | `check.py` columns, statuses, quotes |
+| Prioritize bets | [`.claude/skills/prioritize-bets/SKILL.md`](.claude/skills/prioritize-bets/SKILL.md) | objectives × commercial documents × capability state × experiment-result? × focus-plan? → bet-portfolio | Pre: current or candidate objectives exist / Post: every bet references an objective, has a mechanism, comparison and control conditions / NeedData when no objective exists | Writes `_candidate/bet-portfolio.md` | Mechanisms, comparison, scenario judgement, portfolio compatibility | `check.py` objective references |
+| Set focus | [`.claude/skills/set-focus/SKILL.md`](.claude/skills/set-focus/SKILL.md) | bet-portfolio × capability state × dependencies × results → focus-plan | Pre: bets exist / Post: Ready(A) matches the timing column; blocked actions have enabling actions; no amount or hour estimate / Failure when no action and no enabling step can be named | Writes `_candidate/focus-plan.md` | Priority, executor fitness, dependency versus preference, enabling steps | `tools/focus.py ready`; `check.py` FOCUS-MONEY, REF |
+| Review strategy | [`.claude/skills/review-strategy/SKILL.md`](.claude/skills/review-strategy/SKILL.md) | venture-definition × objectives × bet-portfolio × focus-plan × observations → strategy-review | Pre: a decision point, threshold or new observation / Post: dispositions rest on observations and exposure; changes named at their owners / NeedData when the needed observation does not exist (names it and a decision point) | Writes `_candidate/strategy-review/{period}.md` | Diagnosis, discriminating observations, disposition | `tools/focus.py compare`; `check.py` |
 | Ready set | [`tools/focus.py`](tools/focus.py) `ready` | focus-plan × satisfied prerequisites → Ready(A), cycles, timing mismatches | Pre: focus-plan parses / Post: deterministic set / Failure on unreadable document | Read-only | none | Prerequisite resolution, cycle detection |
 | Outcome comparison | [`tools/focus.py`](tools/focus.py) `compare` | expected value × observed value → difference, ratio | Pre: both values carry compatible units / Post: exact arithmetic / NeedData when a value is `unknown`; Failure on incompatible units | Read-only | none | Unit check, difference, ratio |
 | Document check | [`../.group/tools/check.py`](../.group/tools/check.py) | Strategy documents × owner material → findings | Group tool | Read-only | none | Structure, references, units, arithmetic, attribution |
@@ -83,7 +83,7 @@ define-venture runs first and again at reconciliation; set-objectives consumes i
 ### Decisions, effects and feedback
 
 - **Decisions:** what the venture is and its scope as proposed; the dominant outcome and objective set; which bets to propose and their disposition; what starts now, runs in parallel, waits or is deferred; the diagnosis of a result and the decisions it should change. All are proposals until the owner accepts them.
-- **Effects:** candidates under `venture/{v}/strategy/candidate/` for the five owned types; the request's work-result. No external effects.
+- **Effects:** candidates under `venture/{v}/strategy/_candidate/` for the five owned types; the request's work-result. No external effects.
 - **Feedback:** venture-definition contradicted by a member's document → define-venture or the originating member, recheck consumers; bet without objective contribution → prioritize-bets, or set-objectives when the objective is inadequate; blocked or money-gated focus → set-focus; weak result → review-strategy diagnosis, then the owning skill.
 - **Mechanism:** the skills' decision rules produce mechanism, comparison and status; `check.py` enforces structure, references, units, arithmetic and quoted attribution; `focus.py` enforces the ready-set computation. Substantive fitness is verified by specialist evaluation; empirical effectiveness is assumed until observed.
 
@@ -108,7 +108,7 @@ define-venture runs first and again at reconciliation; set-objectives consumes i
 | [`../.group/contracts/`](../.group/contracts/) (members' types) | Meaning of the commercial documents read | `define-venture`, `prioritize-bets`, `review-strategy` |
 | [`../.group/tools/check.py`](../.group/tools/check.py) | Document and must-agree check | All five skills |
 | [`../.group/tools/strategy_docs.py`](../.group/tools/strategy_docs.py) | Document parser used by `tools/focus.py` | `set-focus`, `review-strategy` |
-| [../.group/result-reader.md](../.group/result-reader.md) | Final derived human result contract | All delivery paths |
+| [../.group/tools/result-reader.md](../.group/tools/result-reader.md) | Final derived human result contract | All delivery paths |
 | [../.group/tools/](../.group/tools/) | Product-local reader code, templates, assets and licences; package this complete bundle | Final delivery |
 
 
@@ -117,7 +117,7 @@ Export bundles every path listed here.
 ## Authority
 
 - **Owned objects:** venture-definition, objectives, bet-portfolio, focus-plan, strategy-review for each venture.
-- **Write scopes:** `venture/{v}/strategy/candidate/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/{period}.md}`, the request's `.requests/{id}/request.md`; scratch.
+- **Write scopes:** `venture/{v}/strategy/_candidate/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/{period}.md}`, the request's `.execution/{venture}/{id}/execution.md`; scratch.
 - **External effects:** none. The worker prepares and recommends; the owner accepts.
 - **Bounds:** the owner's explicit scope, order and format instructions; one open candidate per instance.
 
@@ -151,13 +151,28 @@ Requests arrive as text, with any files they name. The rows below are what readi
 | --- | --- | --- | --- | --- |
 | `venture` | The venture id | always | `venture/{v}/` exists, or is created for a new venture | the single venture the request names |
 | `request` | Text: define, set objectives, prioritize, focus, review, evaluate | always | maps to a routing row | evaluate when only a question is asked |
-| `owner_material` | Files or text the owner supplied | define-venture; any owner attribution | readable; recorded in *Built from* | `.requests/{id}/request.md` and `.requests/{id}/material/` |
+| `owner_material` | Files or text the owner supplied | define-venture; any owner attribution | readable; quoted in the basis cells, not kept as a file | `.execution/{venture}/{id}/execution.md` and `.execution/{venture}/{id}/material/` |
 | `strategy_state` | Current Strategy documents and open candidates | always | working view; revisions recorded | `venture/{v}/strategy/` |
 | `governance` | `mandate`, `decision-rights`, `autonomy-policy` | when they exist | current revision | owner material stands for owner intent; decision rights default to owner acceptance |
 | `observations` | `readout`, `experiment-result`, `financial-report`, other inspected sources | review-strategy | carries its source | none |
 | `capabilities` | Product documentation and roadmap, installed workers and tools, actual access | define-venture, set-focus | status from source | `unknown` per capability |
 | `satisfied` | Prerequisites known to hold | set-focus | ids or named conditions | none |
 | `mode` | Create or update | update only with a declared owned target | target authority and scope | create |
+
+## Business file flow
+
+For the selected operation, apply its signature and Required when conditions in Inputs, then use these file bindings. Read only consumed properties; supplied compatible sources are valid. Paths are relative to the venture/context unless explicitly qualified. Apply instance, authority and continuation rules in AGENTS.
+
+Input roles and their acting sources are published once in [the group source bindings](../AGENTS.md#shared-subjects-and-sources). Use only the roles consumed by the selected operation.
+
+| Operation / contributing skills | Read roles when consumed | Owned result and placement | Next work and return owner |
+| --- | --- | --- | --- |
+| `define-venture` | `intent`, `market`, `product`, `exchange`, `cost`, `measure`, `auth` | `venture-definition` → `venture/{v}/strategy/venture.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Actual selected owners read direction/targets/bets/focus to perform their work; review returns a changed or reasonedly retained decision and next action to the originating owner. Resource grounds remain with their resource decider. |
+| `set-objectives` | `intent`, `market`, `product`, `exchange`, `cost`, `measure`, `auth` | `objectives` → `venture/{v}/strategy/objectives.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Actual selected owners read direction/targets/bets/focus to perform their work; review returns a changed or reasonedly retained decision and next action to the originating owner. Resource grounds remain with their resource decider. |
+| `prioritize-bets` | `intent`, `market`, `product`, `exchange`, `cost`, `measure`, `auth` | `bet-portfolio` → `venture/{v}/strategy/bet-portfolio.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Actual selected owners read direction/targets/bets/focus to perform their work; review returns a changed or reasonedly retained decision and next action to the originating owner. Resource grounds remain with their resource decider. |
+| `set-focus` | `intent`, `market`, `product`, `exchange`, `cost`, `measure`, `auth` | `focus-plan` → `venture/{v}/strategy/focus-plan.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Actual selected owners read direction/targets/bets/focus to perform their work; review returns a changed or reasonedly retained decision and next action to the originating owner. Resource grounds remain with their resource decider. |
+| `review-strategy` | `intent`, `market`, `product`, `exchange`, `cost`, `measure`, `auth` | `strategy-review` → `venture/{v}/strategy/strategy-review/{period}.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Actual selected owners read direction/targets/bets/focus to perform their work; review returns a changed or reasonedly retained decision and next action to the originating owner. Resource grounds remain with their resource decider. |
+
 
 ## Owned types
 
@@ -185,6 +200,8 @@ Composition: one skill per request, or, in the initial direction route, define-v
 | `tools/focus.py ready` | `python3 workers/strategy/venture-strategist/tools/focus.py ready FOCUS_PLAN.md [--satisfied ID-or-condition ...] [--json]` | Python 3.11 stdlib; `../.group/tools/strategy_docs.py` | focus-plan → Ready(A), cycles, timing findings | Read-only, deterministic, repeat-safe; exit 0 no findings, 1 findings, 2 unreadable input |
 | `tools/focus.py compare` | `python3 workers/strategy/venture-strategist/tools/focus.py compare --expected "VALUE UNIT" --observed "VALUE UNIT" [--json]` | Python 3.11 stdlib | two values → difference, ratio | Read-only, deterministic; exit 3 when a value is unknown (not comparable), 2 on incompatible units |
 | `../.group/tools/check.py` | `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material PATH ...` | Python 3.11 stdlib | Strategy documents → findings | Read-only, deterministic; exit 1 on errors |
+
+For joint dispatch and return, apply [the joint-execution procedure](../.group/contracts/document-rules.md#6-joint-execution). The authorised router may use its host's guarded coordinator; standalone work uses the bundled serial procedure with compatible supplied inputs. The strategist writes only its assigned Strategy parts/continuation; the lead's owning result holds the commission and each other owner writes its own contribution. This adds no standalone runtime dependency, external effect or decision authority. Preserve exact records, set-bound assessments and current owner continuation in either mode.
 
 ## Verification
 

@@ -29,6 +29,7 @@ Record sources, exact owner quotes and calculation premises in the relevant tabl
 5. **Name human involvement precisely.** AI production is described by its output and elapsed execution. A person appears only as a named decision or contribution a specific action needs ("owner approves the offer text").
 6. **Attach purchases to actions.** If an action needs an actual purchase or financial commitment, write it in that action's prerequisite or enabling step ("needs a payment-processor account: Finance decides"), with no amount. Independent actions remain `now` or `parallel`.
 7. **State change conditions**: the observation or completed dependency that would change concentration or sequence.
+8. **Assign genuinely joint work proportionately.** In the existing brief/result name its lead, useful whole, permitted contributions, real inputs/dependencies and next decision owner. Use document-rules §6 only where actual write/acceptance/publication coupling needs coordination; no extra carrier or approval for ordinary authorised work. Keep resource figures out of focus and continue independent preparation.
 
 ## Evaluate and correct
 
@@ -59,7 +60,7 @@ Prepare the own-format report demonstration and paid offer for BET-1. A firm-tri
 ## Work sequence
 | ID | Bet | Action and output | Executor | Timing | Prerequisite | Basis |
 | --- | --- | --- | --- | --- | --- | --- |
-| ACT-1 | BET-1 | Draft the paid offer with entitlement and first-value path | business-model-designer | now | none | [proposed] develops the selected bet's exchange |
+| ACT-1 | BET-1 | Draft the paid offer with entitlement and first-value path | offer-designer | now | none | [proposed] develops the selected bet's exchange |
 | ACT-2 | BET-1 | Send the offer to current users | owner | after | ACT-1, ENB-1 | [proposed] requires the prepared offer and payment route |
 | ACT-3 | BET-2 | Develop the firm-trial outline | owner with inspector co-founder | parallel | none | [proposed] independent preparation |
 
@@ -75,4 +76,4 @@ The ready-set check examines prerequisites. Finance receives the payment decisio
 
 After this change's native documents and checks are final, follow the group's Human-readable result delivery: run `python3 {product-root}/.group/tools/result_html.py {state-directory} --open` once for the combined result and return `result.html` with the native files. The product root is this installed strategy group; the state directory is the current documents, with no automatic candidate overlay. Intermediate exports omit `--open`. Keep the complete file and report the exact path if the host cannot open it. This derived view changes no native record, decision, status or delivery contract.
 
-For a final delivery that combines current documents and proposed revisions, pass `--candidate` explicitly to overlay matching files from `STATE_DIRECTORY/candidate/`. The HTML records those exact candidate source paths and statuses; generation grants no acceptance. Without this flag the current source set is exported. Point `STATE_DIRECTORY` directly at a standalone final/candidate document directory when that is the complete delivered result. Never substitute older current documents for the version actually delivered.
+For a final delivery that combines current documents and proposed revisions, pass `--candidate` explicitly to overlay matching files from `STATE_DIRECTORY/_candidate/`. The HTML records those exact candidate source paths and statuses; generation grants no acceptance. Without this flag the current source set is exported. Point `STATE_DIRECTORY` directly at a standalone final/candidate document directory when that is the complete delivered result. Never substitute older current documents for the version actually delivered.

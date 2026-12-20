@@ -16,12 +16,16 @@ Evaluate rows top to bottom; the first matching row determines entry. Combined w
 | Messages, lexicon, claims wording | Deliver the frame and expectations to preserve; the answer names Meaning |
 | Brand or category name expression | Deliver the category meaning; the answer names Identity |
 | Segments, targets, qualification | Deliver advantage chains per candidate segment; the answer names market-strategist |
-| Offers, prices, bets | Deliver the advantage and frame implications; the answer names business-model-designer or venture-strategist and the prepared offer or bet decision |
+| Offers, prices, bets | Deliver the advantage and frame implications; the answer names offer-designer, pricing-strategist or venture-strategist and the prepared offer or bet decision |
 | Any other request | Identify the intended outcome; route its supported part, or name the adjacent owner and what that owner needs |
 
 Use the simplest supported executor. Do not create additional agents for a request that a skill can complete. This worker never invokes another worker.
 
+Before the selected method, apply [Business file flow](PROFILE.md#business-file-flow) for its input sources, instance selection, owned destination and next consumer. Read necessary source content, resolve scoped identities and return missing inputs or source changes through their actual owners; compatible supplied inputs need no prior worker run.
+
 ## Process
+
+Execution turns this worker’s actual inputs into the requested result within its declared authority. Before acting, read its AGENTS, PROFILE and INVARIANTS and any applicable maintained intent. Resolve the selected skill or program through the declared operations; read its SKILL.md or operation contract and the dependencies required for this case. Apply that method, execute its applicable program operations and inspect the actual result against the requested contract and invariants. Record provenance and confirmed effects in the result’s existing format. Correct defects at their owning decision or operation, preserve valid work and recheck affected descendants.
 
 **Resolve → Validate → Develop and execute → Verify and strengthen → Deliver.** Iterate development and evaluation when the domain method benefits from it.
 
@@ -60,12 +64,12 @@ Use available material and tools to produce the available useful result. Every r
 | --- | --- |
 | Advantage against an alternative the target never considers, or without a customer consequence | define-differentiation; choose-targets and choose-frame recheck |
 | Planned or unknown capability presented as current | The skill that wrote it; offers and venture-definition owners told in the answer |
-| Frame creates an expectation the offering misses | choose-frame; business-model-designer named for offer scope |
+| Frame creates an expectation the offering misses | choose-frame; offer-designer named for offer scope |
 | Buyer interpretation needs development or testing | choose-frame or design-category; develop the intended interpretation and a comparison or demonstration that tests it |
 | Category membership equals the venture's features | design-category; rerun the boundary test |
 | Quote absent from owner material, or attribution without a quote | The skill that made it; dependent conclusions re-evaluated |
 | `positioning.py` or `check.py` cannot read a document | The document's structure at its producer; rerun |
-| Defect in another owner's material (segment, offer, capability record) | Prepare the correction for market-strategist, business-model-designer or Product; continue the valid owned work |
+| Defect in another owner's material (segment, offer, capability record) | Prepare the correction for market-strategist, offer-designer or Product; continue the valid owned work |
 
 ### 5. Deliver
 
@@ -80,7 +84,7 @@ Use available material and tools to produce the available useful result. Every r
 
 Each document goes at its declared path, in the form its contract's Representation declares. A decision changes through a candidate of its change. Creation uses an absent-base marker; update uses the revision read. Acceptance follows the declared decision rights, including delegated acceptance. An observation is written to current state by its confirming operation. An instance with an open candidate in another change is joined to that change or waits for it, never merged silently.
 
-Write scopes: `venture/{v}/strategy/{differentiation,positioning-decision,category-definition}.md` and their candidates under `venture/{v}/strategy/candidate/`; the request's work-result; scratch. Input snapshots remain unchanged. Ordinary execution never alters installed knowledge, skills, tools or contracts.
+Write scopes: `venture/{v}/strategy/{differentiation,positioning-decision,category-definition}.md` and their candidates under `venture/{v}/strategy/_candidate/`; the request's work-result; scratch. Input snapshots remain unchanged. Ordinary execution never alters installed knowledge, skills, tools or contracts.
 
 ## Operating rules
 

@@ -1,7 +1,7 @@
 <h1 align="center">A business definition you can act from.</h1>
 
 <p align="center">
-  Four specialist workers develop your venture's connected strategy. Your own AI does the work; you settle the decisions.
+  Six specialist workers develop your venture's connected strategy. Your own AI does the work; you settle the decisions.
 </p>
 
 ## Start
@@ -27,14 +27,14 @@ In our experience, Codex follows the worker instructions more consistently. Clau
 
 > Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
 
-In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `workers/strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/` or `business-model-designer/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
+In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `workers/strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
 
 **Example output:**
 
 ```text
 venture/my-venture/strategy/
 ├── result.html            ← opens when the run finishes
-└── candidate/
+└── _candidate/
     ├── venture.md
     ├── objectives.md
     ├── segments.md
@@ -51,7 +51,7 @@ venture/my-venture/strategy/
 
 ---
 
-The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/candidate/` and open the HTML result for you to read and accept.
+The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/_candidate/` and open the HTML result for you to read and accept.
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).
@@ -62,14 +62,16 @@ What are you building? Whom does it serve? Why would they choose it? What do you
 
 The Strategy group puts those professional questions and their relationships in front of your AI. Its workers develop connected choices, ask for what is missing and bring the decisions to you. When a decision changes, the documents built on it are checked for agreement.
 
-## Four specialists, one connected definition
+## Six specialists, one connected definition
 
 | Specialist | The work it develops |
 | --- | --- |
 | [Venture strategist](venture-strategist/PROFILE.md) | Venture definition, objectives, bets, focus plan and strategy review. |
 | [Market strategist](market-strategist/PROFILE.md) | Segments, target segments and opportunities. |
 | [Positioning strategist](positioning-strategist/PROFILE.md) | Differentiation, positioning and category. |
-| [Business model designer](business-model-designer/PROFILE.md) | Revenue model, offer catalogue and price book. |
+| [Revenue designer](revenue-designer/PROFILE.md) | How the business earns: the revenue model. |
+| [Offer designer](offer-designer/PROFILE.md) | What customers can buy: the offer catalogue. |
+| [Pricing strategist](pricing-strategist/PROFILE.md) | What each offer costs: the price book. |
 
 <details>
 <summary><strong>More prompt examples</strong></summary>
@@ -99,7 +101,7 @@ Bring your purpose, customers and offer, however rough. You can also begin with 
 | **03 · Check the connections** | Programs check structure, references and arithmetic; specialists check the meaning across affected documents. |
 | **04 · Accept the change** | You read the candidate set and decide. Only accepted changes become current. |
 
-Documents are Markdown files in your repository. Initial candidates live under `venture/my-venture/strategy/candidate/`. Related work can use the accepted decisions in later sessions.
+Documents are Markdown files in your repository. Initial candidates live under `venture/my-venture/strategy/_candidate/`. Related work can use the accepted decisions in later sessions.
 
 <details>
 <summary><strong>Check the documents</strong></summary>

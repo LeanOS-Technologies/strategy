@@ -5,9 +5,10 @@ Usage:
   python3 check.py STRATEGY_DIR [--owner-material PATH ...] [--no-candidates] [--json]
 
 STRATEGY_DIR is venture/{v}/strategy (or any directory with the same layout). The working
-view is current state with candidate/ laid over it, unless --no-candidates.
---owner-material names the owner material (files or directories) that [owner: "…"] quotes
-must appear in; without it, quotes are reported unchecked.
+view is current state with _candidate/ laid over it, unless --no-candidates.
+--owner-material names the owner material supplied for the change (files or directories)
+that new [owner: "…"] quotes must appear in; without it, recorded quotes stand as the owner's
+record and are not reported.
 
 Read-only and deterministic: the same files give the same findings. Exit 0 when no finding
 has level error, 1 otherwise, 2 on a usage or contract-parse failure.
@@ -22,7 +23,7 @@ Rules (document-rules.md §2 Basis and AGENTS.md must-agree):
   REF       references name records of the declared type
   NUM-BASIS every amount or percentage carries its basis in the row (including a basis or source cell) or sentence
   ATTRIB-QUOTE   an [owner] label quotes a passage
-  ATTRIB-ABSENT  the quoted passage appears in the owner material
+  ATTRIB-ABSENT  the quoted passage appears in the supplied owner material
   ATTRIB-PHRASE  an attribution phrase carries an [owner: "…"] label beside it
   ARITH     "{expression} = {result}" holds and its units are compatible
   CIRCULAR  an [observed: …] label never cites a Strategy document
@@ -175,9 +176,7 @@ class Checker:
             if sd.ATTRIBUTION_PHRASE_RE.search(text) and not owner_quotes:
                 self.add("error", "ATTRIB-PHRASE", doc, line, f"attribution to the owner without an [owner: \"…\"] quote: '{short(text)}'")
             for q in owner_quotes:
-                if self.corpus is None:
-                    self.add("unchecked", "ATTRIB-ABSENT", doc, line, f"quote not checked (no --owner-material): \"{short(q)}\"")
-                elif not sd.quote_present(q, self.corpus):
+                if self.corpus is not None and not sd.quote_present(q, self.corpus):
                     self.add("error", "ATTRIB-ABSENT", doc, line, f"quoted passage is not in the owner material: \"{short(q)}\"")
             for m in re.finditer(r"\[observed:\s*([^\]]+)\]", text, re.I):
                 ref = m.group(1).strip().lstrip("/")
@@ -354,13 +353,13 @@ def main(argv=None) -> int:
     if not args.strategy_dir.is_dir():
         print(f"not a directory: {args.strategy_dir}", file=sys.stderr)
         return 2
+    docs = sd.find_documents(args.strategy_dir, overlay_candidates=not args.no_candidates)
     try:
         contracts = sd.load_contracts(args.contracts)
     except Exception as e:  # contract parse failure is a defect in the contract
         print(f"contract parse failure: {e}", file=sys.stderr)
         return 2
     corpus = sd.owner_corpus(args.owner_material) if args.owner_material else None
-    docs = sd.find_documents(args.strategy_dir, overlay_candidates=not args.no_candidates)
     checker = Checker(args.strategy_dir, contracts, corpus)
     ids_by_type: dict[str, set[str]] = {}
     for d in docs:

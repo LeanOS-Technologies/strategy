@@ -18,6 +18,7 @@ One instance per venture, at `venture/{v}/strategy/focus-plan.md`. Actions carry
 
 - Every action references an active or proposed bet, names its intended output, its execution owner and its timing.
 - An executor is an installed capability or named person; an unbuilt group or unavailable tool appears only with an enabling action.
+- For genuinely joint work, the existing brief/result names the lead, useful whole, allowed parts and real dependencies. Use a coordinator only when concurrent writes, cross-owner acceptance or recoverable publication require it; ordinary authorised work needs no extra carrier, full service fields or approval. Keep execution detail at its owning outcome, referenced from the action when needed.
 - A `now` or `parallel` action has its prerequisites satisfied; an `after` action names the output or condition it waits for.
 - Independent work is never held behind another action's missing prerequisite.
 - A needed purchase is attached to the action that needs it, never a global stop condition.
@@ -33,6 +34,7 @@ Execution groups may rely on the current focus, the action timing and the named 
 - Computational (venture-strategist focus tool): the ready set matches the timing column; no dependency cycle.
 - Structural (document check): columns, statuses, bet references; no money or hour estimate.
 - The owner accepts it.
+- For dispatched joint work, inspect the linked commission and its actual ready contributions; a ready-set calculation alone does not establish resources, whole fitness or effect authority.
 
 ## Representation
 

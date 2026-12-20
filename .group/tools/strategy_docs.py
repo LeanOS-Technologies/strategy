@@ -197,7 +197,8 @@ def parse_document(path: Path, type_: str) -> Document:
 
 
 def parse_contract(type_: str, contracts_dir: Path = CONTRACTS_DIR) -> Contract:
-    text = (contracts_dir / f"{type_}.md").read_text(encoding="utf-8")
+    path = contracts_dir / f"{type_}.md"
+    text = path.read_text(encoding="utf-8")
     lines = text.splitlines()
     rep_start = next(i for i, l in enumerate(lines) if l.strip() == "## Representation")
     rep = lines[rep_start:]
@@ -241,12 +242,12 @@ def load_contracts(contracts_dir: Path = CONTRACTS_DIR) -> dict[str, Contract]:
 
 
 def find_documents(strategy_dir: Path, overlay_candidates: bool = True) -> list[Document]:
-    """Documents of the working view: current state with candidate/ laid over it."""
+    """Documents of the working view: current state with _candidate/ laid over it."""
     docs: list[Document] = []
     for type_, pattern in TYPE_PATHS.items():
         current = {p.relative_to(strategy_dir): p for p in strategy_dir.glob(pattern)}
-        if overlay_candidates and (strategy_dir / "candidate").is_dir():
-            cand_root = strategy_dir / "candidate"
+        if overlay_candidates and (strategy_dir / "_candidate").is_dir():
+            cand_root = strategy_dir / "_candidate"
             for p in cand_root.glob(pattern):
                 current[p.relative_to(cand_root)] = p
         for rel in sorted(current):

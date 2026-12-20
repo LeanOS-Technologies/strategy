@@ -4,7 +4,7 @@ Shared rules: [document-rules.md](document-rules.md).
 
 ## Meaning
 
-The customers the venture concentrates on now, why they are preferred to the strongest alternative for the objective and horizon, how a prospect is qualified, and which segments follow under which conditions. Product, Meaning, Engagement, Evidence and business-model-designer share this customer scope and do not redefine it.
+The customers the venture concentrates on now, why they are preferred to the strongest alternative for the objective and horizon, how a prospect is qualified, and which segments follow under which conditions. Product, Meaning, Engagement, Evidence and the exchange, offer and price owners share this customer scope and do not redefine it.
 
 An initial focus is distinct from the venture's whole market scope: a beachhead is a scoped choice, never a redefinition of the venture.
 

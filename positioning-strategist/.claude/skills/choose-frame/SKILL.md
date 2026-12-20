@@ -24,7 +24,7 @@ The question: **which frame makes the leading value obvious to the target buyer,
 | `differentiation` | Leading advantage, alternatives, availability | This worker |
 | `target-segments` | The buyer and situation | market-strategist |
 | `customer-knowledge`, `discourse-snapshot` | How buyers describe the problem and what they compare | Evidence; `[observed: …]` |
-| `offer-catalogue`, offer scope | What is sold and its status | business-model-designer |
+| `offer-catalogue`, offer scope | What is sold and its status | offer-designer |
 | `venture-definition` | The audience and scope the frame stays within | venture-strategist |
 
 You decide the frame and whether category design is activated. Meaning writes the messages; this document states the competitive choice and value, not copy.
@@ -83,7 +83,7 @@ The narrower frame serves the first purchase. The category gives Meaning a profe
 | Interpretation as fact | A buyer reading without a label | Label `[hypothesis]`; name the test |
 | Frame defended by default: an existing frame chosen without developing the category option | Comparison omits a meaningful category | Develop its distinction, plausible members and adoption path; compare and choose |
 
-From the worker root run `python3 workers/strategy/positioning-strategist/tools/positioning.py check venture/{v}/strategy/candidate/differentiation.md --positioning venture/{v}/strategy/candidate/positioning-decision.md --offers venture/{v}/strategy/offer-catalogue.md` and `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`. Review each `review` finding against the wording; correct each error.
+From the worker root run `python3 workers/strategy/positioning-strategist/tools/positioning.py check venture/{v}/strategy/_candidate/differentiation.md --positioning venture/{v}/strategy/_candidate/positioning-decision.md --offers venture/{v}/strategy/offer-catalogue.md` and `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`. Review each `review` finding against the wording; correct each error.
 
 ## Output
 
@@ -93,11 +93,11 @@ A candidate `positioning-decision`, and in the answer: the frame, the strongest 
 
 - No differentiation: run define-differentiation first.
 - No discourse or customer evidence: choose on the offering and alternatives, label buyer interpretations `[hypothesis]`, and name the discourse-snapshot question for Evidence.
-- Offer scope unknown: write expectations against the venture-definition and capability; name business-model-designer for the offer.
+- Offer scope unknown: write expectations against the venture-definition and capability; name offer-designer for the offer.
 - The best frame needs a capability that is only planned: choose the best frame the available offering meets now and record the planned frame as a bet implication.
 
 ## Final readable delivery
 
 After this change's native documents and checks are final, follow the group's Human-readable result delivery: run `python3 {product-root}/.group/tools/result_html.py {state-directory} --open` once for the combined result and return `result.html` with the native files. The product root is this installed strategy group; the state directory is the current documents, with no automatic candidate overlay. Intermediate exports omit `--open`. Keep the complete file and report the exact path if the host cannot open it. This derived view changes no native record, decision, status or delivery contract.
 
-For a final delivery that combines current documents and proposed revisions, pass `--candidate` explicitly to overlay matching files from `STATE_DIRECTORY/candidate/`. The HTML records those exact candidate source paths and statuses; generation grants no acceptance. Without this flag the current source set is exported. Point `STATE_DIRECTORY` directly at a standalone final/candidate document directory when that is the complete delivered result. Never substitute older current documents for the version actually delivered.
+For a final delivery that combines current documents and proposed revisions, pass `--candidate` explicitly to overlay matching files from `STATE_DIRECTORY/_candidate/`. The HTML records those exact candidate source paths and statuses; generation grants no acceptance. Without this flag the current source set is exported. Point `STATE_DIRECTORY` directly at a standalone final/candidate document directory when that is the complete delivered result. Never substitute older current documents for the version actually delivered.

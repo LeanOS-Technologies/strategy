@@ -22,7 +22,8 @@ The question this skill answers: **which differences between customers change wh
 | Input | Use | Authority |
 | --- | --- | --- |
 | `customer-knowledge` (Evidence) | Situations, jobs, triggers, alternatives, buying roles, with strength of support | Evidence owns the observations; this skill interprets them |
-| `market-landscape`, `market-size` (Evidence) | Alternatives and size factors where they exist | Evidence owns them |
+| `market-landscape` (Evidence) | Alternatives where they exist | Evidence owns it |
+| `market-size` (trend-researcher; `research/trends/market-size/{market}.md`) | Sizes with their factors, statuses and `unknown`s where a sizing exists | trend-researcher owns it |
 | `channel-map` (Evidence) | Where a segment can be reached | Evidence owns it |
 | `mandate` (Governance), `venture-definition` | Scope the segmentation must stay within; accepted customer breadth | Owner and Governance |
 | Owner material | What the owner states about customers | Quote only what it contains |
@@ -84,7 +85,7 @@ Then run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --
 
 ## Output
 
-A candidate at `venture/{v}/strategy/candidate/segments.md`: segmentation logic, segment definitions, commercial profile, boundaries. The Conclusion names the distinction that matters most and the decision it serves. The answer names the open owner inputs and the observations Evidence could make to test proposed segments.
+A candidate at `venture/{v}/strategy/_candidate/segments.md`: segmentation logic, segment definitions, commercial profile, boundaries. The Conclusion names the distinction that matters most and the decision it serves. The answer names the open owner inputs and the observations Evidence could make to test proposed segments.
 
 ## Example
 
@@ -119,4 +120,4 @@ The trainer segment changes the deliverable and purchasing path. If it merely re
 
 After this change's native documents and checks are final, follow the group's Human-readable result delivery: run `python3 {product-root}/.group/tools/result_html.py {state-directory} --open` once for the combined result and return `result.html` with the native files. The product root is this installed strategy group; the state directory is the current documents, with no automatic candidate overlay. Intermediate exports omit `--open`. Keep the complete file and report the exact path if the host cannot open it. This derived view changes no native record, decision, status or delivery contract.
 
-For a final delivery that combines current documents and proposed revisions, pass `--candidate` explicitly to overlay matching files from `STATE_DIRECTORY/candidate/`. The HTML records those exact candidate source paths and statuses; generation grants no acceptance. Without this flag the current source set is exported. Point `STATE_DIRECTORY` directly at a standalone final/candidate document directory when that is the complete delivered result. Never substitute older current documents for the version actually delivered.
+For a final delivery that combines current documents and proposed revisions, pass `--candidate` explicitly to overlay matching files from `STATE_DIRECTORY/_candidate/`. The HTML records those exact candidate source paths and statuses; generation grants no acceptance. Without this flag the current source set is exported. Point `STATE_DIRECTORY` directly at a standalone final/candidate document directory when that is the complete delivered result. Never substitute older current documents for the version actually delivered.

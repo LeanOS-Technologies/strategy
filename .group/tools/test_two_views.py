@@ -11,7 +11,7 @@ class TwoViewTests(unittest.TestCase):
     def test_current_and_candidate_can_be_examined_together(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);(root/'character.md').write_text('# Current character\n\nStatus: accepted\n\n## Conclusion\n\nCurrent expression.\n')
-            (root/'candidate').mkdir();(root/'candidate/character.md').write_text('# Proposed character\n\nStatus: candidate\nChange: update-1\n\n## Conclusion\n\nProposed expression.\n')
+            (root/'_candidate').mkdir();(root/'_candidate/character.md').write_text('# Proposed character\n\nStatus: candidate\nChange: update-1\n\n## Conclusion\n\nProposed expression.\n')
             page=result_html.render(root,candidate_mode='compare')
             payload=json.loads(page.split('<script id="result-data" type="application/json">')[1].split('</script>')[0])
             self.assertEqual(len(payload['documents']),2)
@@ -42,7 +42,7 @@ class TwoViewTests(unittest.TestCase):
 
     def test_candidate_overlay_keeps_its_visible_candidate_status(self):
         with tempfile.TemporaryDirectory() as tmp:
-            root=Path(tmp);(root/'candidate').mkdir();(root/'candidate/venture.md').write_text('# Proposed\n\nChange: next-choice\n\n## Conclusion\n\nA proposed revision.\n')
+            root=Path(tmp);(root/'_candidate').mkdir();(root/'_candidate/venture.md').write_text('# Proposed\n\nChange: next-choice\n\n## Conclusion\n\nA proposed revision.\n')
             page=result_html.render(root,include_candidates=True)
             self.assertIn('Candidate · next-choice',page)
 

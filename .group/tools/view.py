@@ -84,7 +84,14 @@ def build() -> str:
         skills = sorted(skills_dir.glob("*/SKILL.md")) if skills_dir.is_dir() else []
         items = "".join(f"<p><span class='chip'>{esc(n)}</span> {esc(d)}</p>" for n, d in map(skill_info, skills))
         types=re.findall(r'\[([^\]]+)\]\(\.group/contracts/[^)]+\)',row[2])
-        outputs=reader_support.output_files([sd.TYPE_PATHS[t.strip('`')] for t in types])
+        paths = []
+        for label in types:
+            key = label.strip("`")
+            if key in sd.TYPE_PATHS:
+                paths.append(sd.TYPE_PATHS[key])
+            elif key in {"construction", "rationale", "experiment", "change"}:
+                paths.append(f"monetization/{key}/{{subject}}.md")
+        outputs = reader_support.output_files(paths)
         parts.append(f"<div class='card'><h3>{esc(member)}</h3>{outputs}{items}</div>")
     parts.append("</div>")
 

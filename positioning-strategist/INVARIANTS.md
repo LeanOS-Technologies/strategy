@@ -4,7 +4,7 @@ Each invariant states a required property, its observable violation, its status 
 
 Status: **Enforced**, invalid construction or transition is prevented within the stated boundary; **Verified**, the stated check establishes the property under relevant premises; **Assumed**, correctness depends on a named condition not established here. These are verification statuses, not labels required on the worker's prose.
 
-Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{differentiation,positioning-decision,category-definition}.md` and the same paths under `candidate/`); `T` = scratch scope; `U` = none. `ALT`, `ADV` = alternative and advantage records of `differentiation`; `avail(a)` ∈ {available, planned, unknown} = the availability of advantage `a`'s capability.
+Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{differentiation,positioning-decision,category-definition}.md` and the same paths under `_candidate/`); `T` = scratch scope; `U` = none. `ALT`, `ADV` = alternative and advantage records of `differentiation`; `avail(a)` ∈ {available, planned, unknown} = the availability of advantage `a`'s capability.
 
 ## Domain invariants and laws
 
@@ -19,7 +19,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 **Verification.**
 
 - Class: structural and computational; specialist evaluation.
-- Target and method: `python3 workers/strategy/positioning-strategist/tools/positioning.py check venture/{v}/strategy/candidate/differentiation.md`; `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy` (rule REF). Specialist review asks, for each alternative, why this target would choose it, and for the leading advantage, which customer outcome changes and for whom.
+- Target and method: `python3 workers/strategy/positioning-strategist/tools/positioning.py check venture/{v}/strategy/_candidate/differentiation.md`; `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy` (rule REF). Specialist review asks, for each alternative, why this target would choose it, and for the leading advantage, which customer outcome changes and for whom.
 - Acceptance: no error findings; every alternative traceable to an observation, a quoted owner passage or the stated situation; the leading value names its best-fit customer.
 - Evidence: command output and the review note in the request's work-result.
 - Correction owner: define-differentiation; choose-targets and choose-frame recheck.
@@ -38,7 +38,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 - Target and method: `python3 workers/strategy/positioning-strategist/tools/positioning.py check …/differentiation.md --positioning …/positioning-decision.md --offers …/offer-catalogue.md`; review each `review` finding against the wording of the frame and offer.
 - Acceptance: no errors; each review finding resolved as planned-and-stated-as-planned, or corrected.
 - Evidence: command output; review dispositions in the work-result.
-- Correction owner: the skill that wrote the status; business-model-designer for offers; venture-strategist (define-venture) for the venture-definition.
+- Correction owner: the skill that wrote the status; offer-designer for offers; venture-strategist (define-venture) for the venture-definition.
 
 ### I3 Quantified superiority has a comparison basis
 
@@ -70,7 +70,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 - Target and method: compare the Frame meaning table with `offer-catalogue`, `differentiation` availability and `venture-definition` scope; ask what a buyer who knows the frame would expect first and whether the offering meets it.
 - Acceptance: every expectation either met or named with its resolution; scope preserved or a venture-definition revision proposed.
 - Evidence: review note in the work-result.
-- Correction owner: choose-frame, with business-model-designer for offer scope.
+- Correction owner: choose-frame, with offer-designer for offer scope.
 
 ### I5 Buyer interpretation is designed and tested
 
@@ -140,7 +140,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified through creation or update preflight and final comparison.
 
-**Verification.** Class: structural. Method: creation checks that the target is absent; inspect `candidate/` for another change before writing. For updates, compare the target's current revision with the revision read using `strategy_docs.py rev`, reconcile movement and inspect the candidate for unrelated changes. Tie each output to its request. Evidence: preflight revisions and work-result. Correction owner: positioning-strategist's delivery step.
+**Verification.** Class: structural. Method: creation checks that the target is absent; inspect `_candidate/` for another change before writing. For updates, compare the target's current revision with the revision read using `strategy_docs.py rev`, reconcile movement and inspect the candidate for unrelated changes. Tie each output to its request. Evidence: preflight revisions and work-result. Correction owner: positioning-strategist's delivery step.
 
 ### C3 Canonical sources and derived representations
 

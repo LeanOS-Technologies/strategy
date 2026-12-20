@@ -36,6 +36,23 @@ SAFE_ASSETS={'.svg','.png','.jpg','.jpeg','.webp','.wav','.mp3','.woff2','.css',
 REF = re.compile(r'\b(?:MSG|ARG|ANS|DST|PRF|CON|CH|PRI|TGT|SEG|OPP|OFF|REV|BET|ACT|OBJ|ADV|ALT|POS|CAT|PRC|VO|VC|RULE|VAL|TRT|PRN|MEM|NR|NP|CEP|VA|TRM|PAT|RW|CUE|AST|SRF|PIL|OBN|ROL|PHR)-\d+\b')
 
 
+# Closing block shown at the end of every result. Inputs stay marked until the owner supplies them.
+CLOSING_LINE = "Put your own AI to work across the business."
+FOUNDING_TIER_URL = "https://www.leanos.tech/#pricing"
+SOURCE_TAG = "strategy-html"
+
+
+def tagged(url, source):
+    base, hash_, fragment = url.partition("#")
+    return base + ("&" if "?" in base else "?") + "src=" + source + hash_ + fragment
+
+
+def closing_block(source=SOURCE_TAG):
+    return ('<section class="next-panel closing" aria-label="What comes next"><div><p>' + escape(CLOSING_LINE) + '</p></div><div>'
+            + '<a class="entry-action" href="' + escape(tagged(FOUNDING_TIER_URL, source), quote=True) + '">LeanOS founding tier</a>'
+            + '</div></section>')
+
+
 DECLARATION = re.compile(r'^(?:###\s+|\|\s*)([A-Z][A-Z0-9]{0,8}-\d+)\b', re.M)
 VALUE = re.compile(r'(?<![\w-])(?:([a-z0-9][a-z0-9-]*)/)?((?:SIT|MCH|CASE)-\d+)\b')
 REFERENCE = re.compile(VALUE.pattern + '|' + REF.pattern)
@@ -219,18 +236,18 @@ def render(root, *, include_candidates=False, candidate_mode=None):
     root=Path(root);files=files_in(root);docs=[];asset_sources={}
     mode=candidate_mode or ('overlay' if include_candidates else 'current')
     if mode=='overlay':
-        working={str(p.relative_to(root)):p for p in files};working.update({str(p.relative_to(root/'candidate')):p for p in files_in(root/'candidate')});files=list(working.values())
+        working={str(p.relative_to(root)):p for p in files};working.update({str(p.relative_to(root/'_candidate')):p for p in files_in(root/'_candidate')});files=list(working.values())
     elif mode=='compare':
-        files+=files_in(root/'candidate')
+        files+=files_in(root/'_candidate')
         def comparison_key(path):
-            candidate=root/'candidate' in path.parents
-            relative=path.relative_to(root/'candidate' if candidate else root)
+            candidate=root/'_candidate' in path.parents
+            relative=path.relative_to(root/'_candidate' if candidate else root)
             return (str(relative),candidate)
         files.sort(key=comparison_key)
     refs=references_for(files,root)
     for index,p in enumerate(files):
-        raw=p.read_bytes().decode('utf-8');slug='doc-'+str(index);candidate=root/'candidate' in p.parents
-        relative=p.relative_to(root/'candidate' if candidate else root)
+        raw=p.read_bytes().decode('utf-8');slug='doc-'+str(index);candidate=root/'_candidate' in p.parents
+        relative=p.relative_to(root/'_candidate' if candidate else root)
         assets=assets_for(raw,p,root) if PRODUCT=='brand' else []
         if PRODUCT=='messaging' and p.stem=='proof-system':
             proof=p.parent/'proof-system'
@@ -263,7 +280,7 @@ def render(root, *, include_candidates=False, candidate_mode=None):
         if PRODUCT=='brand' and Path(d['file']).stem=='distinctive-assets':
             colours=list(dict.fromkeys(re.findall(r'#[0-9a-fA-F]{6}\b',raw)))
             palette='<h2>Colours in this source</h2><p>Inspect each role and permitted combination in the source below.</p>'+''.join('<span class="swatch"><i style="background:'+c+'" aria-hidden="true"></i><code>'+c+'</code></span>' for c in colours)
-        cards.append('<article id="'+d['slug']+'" class="document-card" data-variant="'+d['variant']+'" data-chapter="'+d['chapter']+'">'+(('<span class="status">'+('Candidate · '+escape(d['change'] or 'change unspecified') if d['variant']=='candidate' else 'Current')+'</span>') if mode=='compare' or d['variant']=='candidate' else '')+'<button type="button" class="document-open" aria-expanded="false" aria-controls="'+d['slug']+'--body"><span>'+escape(label)+'</span><span class="disclosure-chevron" aria-hidden="true"></span></button><p class="source-meta">'+escape(title)+'</p>'+preview+'<div id="'+d['slug']+'--body" class="document-body" hidden><span class="status">'+escape(status)+'</span>'+palette+'<div class="prose">'+markdown(body,d['slug'],local_refs)+'</div>'+('<h2>Available material</h2><div class="asset-list">'+''.join(asset_html)+'</div>' if asset_html else '')+'<details><summary>Exact native source and revision</summary><p class="source-meta">SHA256 '+d['sha256']+'</p><a class="source-download" href="data:text/markdown;base64,'+base64.b64encode(raw.encode()).decode()+'" download="'+escape(Path(d['file']).name)+'">Download native Markdown</a><pre>'+escape(raw)+'</pre></details><button class="quiet close-document" type="button">Back to choices</button></div></article>')
+        cards.append('<article id="'+d['slug']+'" class="document-card" data-variant="'+d['variant']+'" data-chapter="'+d['chapter']+'">'+(('<span class="status">'+('Candidate · '+escape(d['change'] or 'change unspecified') if d['variant']=='candidate' else 'Current')+'</span>') if mode!='current' else '')+'<button type="button" class="document-open" aria-expanded="false" aria-controls="'+d['slug']+'--body"><span>'+escape(label)+'</span><span class="disclosure-chevron" aria-hidden="true"></span></button><p class="source-meta">'+escape(title)+'</p>'+preview+'<div id="'+d['slug']+'--body" class="document-body" hidden><span class="status">'+escape(status)+'</span>'+palette+'<div class="prose">'+markdown(body,d['slug'],local_refs)+'</div>'+('<h2>Available material</h2><div class="asset-list">'+''.join(asset_html)+'</div>' if asset_html else '')+'<details><summary>Exact native source and revision</summary><p class="source-meta">SHA256 '+d['sha256']+'</p><a class="source-download" href="data:text/markdown;base64,'+base64.b64encode(raw.encode()).decode()+'" download="'+escape(Path(d['file']).name)+'">Download native Markdown</a><pre>'+escape(raw)+'</pre></details><button class="quiet close-document" type="button">Back to choices</button></div></article>')
     if mode=='compare':
         pairs=[]
         for logical in dict.fromkeys(d['logical_file'] for d in docs):
@@ -272,12 +289,17 @@ def render(root, *, include_candidates=False, candidate_mode=None):
         card_html=''.join(pairs)
     else:card_html=''.join(cards)
     product,title,lead,chapters=CONFIG[PRODUCT]
-    entries=''.join('<article class="entry-card"><span class="eyebrow">'+str(sum(d['chapter']==key for d in docs))+' sources</span><strong>'+label+'</strong><span>'+description+'</span><a class="entry-action" href="#chapter='+key+'" data-chapter-link="'+key+'">View '+label+'</a></article>' for key,label,description,_ in chapters)
+    entries=''
+    for key,label,description,_ in chapters:
+        candidates=[d for d in docs if d['chapter']==key and d['variant']=='candidate']
+        reviews=''.join('<a class="source-download" href="#'+d['slug']+'">Review candidate: '+escape(d['title'])+'</a>' for d in candidates)
+        count=str(sum(d['chapter']==key for d in docs))+' sources'+(' · '+str(len(candidates))+' candidate'+('s' if len(candidates)!=1 else '') if candidates else '')
+        entries+='<article class="entry-card"><span class="eyebrow">'+count+'</span><strong>'+label+'</strong><span>'+description+'</span>'+reviews+'<a class="entry-action" href="#chapter='+key+'" data-chapter-link="'+key+'">View '+label+'</a></article>'
     nav='<nav id="reading-choices" class="chapter-nav" aria-label="Reading paths"><button type="button" data-chapter-link="all" aria-current="page">All choices</button>'+''.join('<button type="button" data-chapter-link="'+key+'">'+label+'</button>' for key,label,_,_ in chapters)+'</nav>'
     body='<div class="entry-grid">'+entries+'</div>'+nav+'<form class="toolbar" role="search"><label>Find a decision, idea or condition<input id="search" type="search" placeholder="Search the complete native sources"></label><button type="reset" class="quiet">Clear search</button></form><p id="status" role="status"></p><div class="document-list">'+card_html+'</div><p id="empty" class="empty" hidden>No sources match. Clear the search or choose All choices.</p>'
     script=(Path(__file__).parent/'result_reader.js').read_text()
     notice=next((re.search(r'^Disclosure:\s*(.+)',d['text'],re.M)[1] for d in docs if re.search(r'^Disclosure:\s*(.+)',d['text'],re.M)), '')
-    return support.shell(product,title,lead,body,{'product':PRODUCT,'documents':docs,'assets':asset_sources},script,note=notice)
+    return support.shell(product,title,lead,body,{'product':PRODUCT,'documents':docs,'assets':asset_sources},script,note=notice).replace('</main>',closing_block()+'</main>',1)
 
 
 def main():

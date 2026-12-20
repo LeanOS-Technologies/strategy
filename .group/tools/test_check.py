@@ -137,9 +137,9 @@ class CheckTests(unittest.TestCase):
         self.assertEqual(self.rules('49 USD [owner: "Charge 49 USD."]',
                                     sd.normalise("Charge 99 USD.")), {"ATTRIB-ABSENT"})
 
-    def test_no_owner_material_leaves_quote_unchecked(self):
+    def test_recorded_quote_stands_without_owner_material(self):
         findings = self.text_findings('49 USD [owner: "Charge 49 USD."]', corpus=None)
-        self.assertEqual([(f.rule, f.level) for f in findings], [("ATTRIB-ABSENT", "unchecked")])
+        self.assertEqual([(f.rule, f.level) for f in findings], [])
 
     def test_strategy_documents_cannot_supply_observations(self):
         for ref in ("strategy/price-book.md#PRC-1", "price-book/main#PRC-1"):
@@ -166,13 +166,13 @@ class CheckTests(unittest.TestCase):
         self.write("venture.md", VENTURE)
         code, result = self.run_cli()
         self.assertEqual((code, result["findings"]), (0, []))
-        self.write("candidate/venture.md", VENTURE.replace(
+        self.write("_candidate/venture.md", VENTURE.replace(
             "Develop reporting tools that carry professional judgment into client reports.",
             "Test a licence at 49 USD."
         ))
         code, result = self.run_cli()
         self.assertEqual(code, 1)
-        self.assertEqual(result["documents"], ["candidate/venture.md"])
+        self.assertEqual(result["documents"], ["_candidate/venture.md"])
         self.assertEqual([f["rule"] for f in result["findings"]], ["NUM-BASIS"])
         code, result = self.run_cli("--no-candidates")
         self.assertEqual((code, result["findings"]), (0, []))

@@ -37,23 +37,24 @@ class ResultReaderTests(unittest.TestCase):
     def test_explicit_candidate_working_view_keeps_the_delivered_revision(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);(root/'venture.md').write_text('# Current\n\n## Conclusion\n\nCurrent decision.\n')
-            (root/'candidate').mkdir();(root/'candidate/venture.md').write_text('# Proposed\n\nStatus: candidate\n\n## Conclusion\n\nProposed revision.\n')
+            (root/'_candidate').mkdir();(root/'_candidate/venture.md').write_text('# Proposed\n\nStatus: candidate\n\n## Conclusion\n\nProposed revision.\n')
             rendered=result_html.render(root,include_candidates=True)
             payload=rendered.split('<script id="result-data" type="application/json">',1)[1].split('</script>',1)[0]
             docs=json.loads(payload)['documents']
             self.assertEqual(len(docs),1)
-            self.assertEqual(docs[0]['file'],'candidate/venture.md')
+            self.assertEqual(docs[0]['file'],'_candidate/venture.md')
             self.assertIn('Proposed revision.',docs[0]['text'])
             self.assertIn('Current decision.',(root/'venture.md').read_text())
 
     def test_candidates_and_evidence_do_not_overlay_current_state(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp);(root/'message-system.md').write_text('# Current\n\n## Conclusion\n\nCurrent source.\n')
-            (root/'candidate').mkdir();(root/'candidate/message-system.md').write_text('UNACCEPTED OVERLAY')
+            (root/'_candidate').mkdir();(root/'_candidate/message-system.md').write_text('UNACCEPTED OVERLAY')
             (root/'evidence').mkdir();(root/'evidence/private.md').write_text('PRIVATE EVIDENCE')
             rendered=result_html.render(root)
             self.assertIn('Current source.',rendered)
             self.assertNotIn('UNACCEPTED OVERLAY',rendered)
             self.assertNotIn('PRIVATE EVIDENCE',rendered)
+
 
 if __name__=='__main__':unittest.main()

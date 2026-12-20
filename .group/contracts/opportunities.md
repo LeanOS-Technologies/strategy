@@ -4,7 +4,7 @@ Shared rules: [document-rules.md](document-rules.md).
 
 ## Meaning
 
-Customer progress developed from the owner's direction and the venture's capabilities, including opportunities beyond the supplied list. Attractiveness leads: compare what becomes possible for the target, how the venture can deliver it and its contribution to the ambition and commercial horizon. Product develops requirements, business-model-designer packages value and prioritize-bets chooses commitments.
+Customer progress developed from the owner's direction and the venture's capabilities, including opportunities beyond the supplied list. Attractiveness leads: compare what becomes possible for the target, how the venture can deliver it and its contribution to the ambition and commercial horizon. Product develops requirements, offer-designer packages value and prioritize-bets chooses commitments.
 
 The evidence column, Basis and status, records the basis and the fastest action that strengthens it. Use evidence to shape development and the next decision; a promising opportunity can justify a demonstration before demand has been observed.
 

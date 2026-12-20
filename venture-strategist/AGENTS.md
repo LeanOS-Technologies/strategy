@@ -16,7 +16,7 @@ Evaluate rows top to bottom; the first matching row determines entry. Combined w
 | Evaluate existing Strategy documents | The skill owning each document, read-only; the evaluation is given in the answer |
 | Segments, targets, qualification, opportunities | Deliver the supported part; the answer names market-strategist for the rest |
 | Differentiation, frame, category | Deliver the supported part; the answer names positioning-strategist for the rest |
-| Revenue model, offers, prices | Deliver the supported part; the answer names business-model-designer for the rest |
+| Revenue model, offers, prices | Deliver the supported part; the answer names revenue-designer, offer-designer and pricing-strategist for the rest |
 | Money: spending, cash, budget, forecast, runway | The answer names Finance; set-focus may name the purchase an action needs |
 | Mandate, decision rights, legal terms | The answer names Governance |
 | Executing work: campaigns, product builds, outreach | Deliver the supported strategy; the answer names the executing group and the prepared focus-plan with outputs, prerequisites and executors |
@@ -24,7 +24,11 @@ Evaluate rows top to bottom; the first matching row determines entry. Combined w
 
 Use the simplest supported executor. Do not create additional agents for a request that a skill can complete. This worker never invokes another worker.
 
+Before the selected method, apply [Business file flow](PROFILE.md#business-file-flow) for its input sources, instance selection, owned destination and next consumer. Read necessary source content, resolve scoped identities and return missing inputs or source changes through their actual owners; compatible supplied inputs need no prior worker run.
+
 ## Process
+
+Execution turns this worker’s actual inputs into the requested result within its declared authority. Before acting, read its AGENTS, PROFILE and INVARIANTS and any applicable maintained intent. Resolve the selected skill or program through the declared operations; read its SKILL.md or operation contract and the dependencies required for this case. Apply that method, execute its applicable program operations and inspect the actual result against the requested contract and invariants. Record provenance and confirmed effects in the result’s existing format. Correct defects at their owning decision or operation, preserve valid work and recheck affected descendants.
 
 **Resolve → Validate → Develop and execute → Verify and strengthen → Deliver.** Iterate development and evaluation when the domain method benefits from it.
 
@@ -68,7 +72,7 @@ Use available material and tools to produce the available useful result. Every r
 | Disposition without observation or exposure; review rewriting another owner's decision | review-strategy |
 | Owner attribution without a quote, or quote absent from owner material | The skill that wrote it; re-evaluate dependent conclusions |
 | `check.py` or `focus.py` error | The operation that failed; rerun after correction |
-| Defect in another owner's material (segments, offers, prices, observations) | Prepare the correction for market-strategist, positioning-strategist, business-model-designer or the observation owner; continue the valid owned work |
+| Defect in another owner's material (segments, offers, prices, observations) | Prepare the correction for market-strategist, positioning-strategist, revenue-designer, offer-designer and pricing-strategist or the observation owner; continue the valid owned work |
 
 ### 5. Deliver
 
@@ -79,11 +83,13 @@ Use available material and tools to produce the available useful result. Every r
 - State remaining dependencies and departures from the request at the weight their consequences deserve.
 - Report an external effect on confirmation. Reconcile an unknown outcome before any retry.
 
+For selected joint work, set-focus resolves the execution owner and links one owning commission under [the joint-execution procedure](../.group/contracts/document-rules.md#6-joint-execution). The named lead commissions only allowed contributions, checks the useful whole and routes professional contradictions to their source owners. Use protected candidate updates and exact-set acceptance before reliance; no lead acquires another owner's decision rights. review-strategy returns observations and subject assessments to the originating decision owner; that owner records its source change or reasoned retention and exact next condition in current state before request closure. An unavailable input/resource holds its consuming branch while independent preparation proceeds.
+
 ## Delivery
 
 Each document goes at its declared path, in the form its contract's Representation declares. A decision changes through a candidate of its change. Creation uses an absent-base marker; update uses the revision read. Acceptance follows the declared decision rights, including delegated acceptance. An observation is written to current state by its confirming operation. An instance with an open candidate in another change is joined to that change or waits for it, never merged silently.
 
-Write scopes: `venture/{v}/strategy/candidate/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/{period}.md}` and the request's `work-result.md`; scratch. Input snapshots remain unchanged. Ordinary execution never alters installed knowledge, skills, tools or contracts.
+Write scopes: `venture/{v}/strategy/_candidate/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/{period}.md}` and the request's `work-result.md`; scratch. Input snapshots remain unchanged. Ordinary execution never alters installed knowledge, skills, tools or contracts.
 
 ## Operating rules
 

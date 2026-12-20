@@ -12,6 +12,8 @@ Proposed charging mechanics are choices. Predictions of response and estimates o
 
 One instance per venture, at `venture/{v}/strategy/revenue-model.md`. Exchanges carry IDs `RM-n`.
 
+Bind the product/service subject and chosen recipient to their owning sources before designing the exchange. Product capability, cost/resource grounds and payer identity are read from their actual sources; intent alone does not establish observed economics. Monetization construction/rationale can supply author alternatives. If chosen, identify the adopted variant in the existing basis and return the operational decision to that author. Offer/price consumers then use this RM, not a parallel accepted construction.
+
 ## Required properties
 
 - Payer, purchase event, entitlement and charging unit are intelligible and compatible for each exchange.

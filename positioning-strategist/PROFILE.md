@@ -22,7 +22,7 @@ From an emerging concept, launch preparation or an operating offer, develop the 
 | Advantage chains: capability → consequence → customer outcome → best-fit buyer, with availability and support | Product capability and its evidence; Product |
 | The competitive frame, its expectations and the category options to develop | Segments, targets and their qualification; market-strategist |
 | A proposed category: purpose, membership, point of view, language, adoption path | Message architecture, lexicon and claims; Meaning. Naming expression; Identity. Category-building execution; Engagement |
-| Proposals for building or demonstrating an advantage | Offer scope, prices, bets; business-model-designer, venture-strategist |
+| Proposals for building or demonstrating an advantage | Offer scope, prices, bets; offer-designer, pricing-strategist, venture-strategist |
 
 ## Domain model
 
@@ -58,9 +58,9 @@ The worker's domain algebra. Invariants and laws are in [INVARIANTS.md](INVARIAN
 
 | Operation | Executor | Signature: inputs → result | Pre / Post / Failure | Effects / resources | AI decides | Programs execute |
 | --- | --- | --- | --- | --- | --- | --- |
-| Define differentiation | [`.claude/skills/define-differentiation/SKILL.md`](.claude/skills/define-differentiation/SKILL.md) | target situations × `market-landscape` × `customer-knowledge` × capability (`documentation`, `roadmap`, owner material) → `differentiation` | Targets or candidate segments named / every advantage names a real alternative, availability and support; leading value matters to a defined buyer / NeedData when no target situation or capability source exists; Conflict when capability sources disagree | Writes `venture/{v}/strategy/candidate/differentiation.md`; no external effects | Which alternatives are real, which capabilities create consequential outcomes, leading advantage, trade-offs | `tools/positioning.py check`; `../.group/tools/check.py` |
-| Choose frame | [`.claude/skills/choose-frame/SKILL.md`](.claude/skills/choose-frame/SKILL.md) | `differentiation` × `target-segments` × `customer-knowledge` × `discourse-snapshot` × offer scope → `positioning-decision` | Differentiation with a leading advantage / frame makes the leading value understandable with accurate expectations; category option compared and its continuation decided / NeedData without differentiation; Conflict when the frame would exceed the venture-definition's scope | Writes `candidate/positioning-decision.md` | Frame candidates, expectation test, education burden, selection and category development | `tools/positioning.py check --positioning`; `check.py` |
-| Design category | [`.claude/skills/design-category/SKILL.md`](.claude/skills/design-category/SKILL.md) | owner perspective × chosen or live category option × `positioning-decision` comparison × `customer-knowledge` × `discourse-snapshot` × available capability → `category-definition` | A chosen or live category option, or an owner request developed through choose-frame's comparison / membership decides included and excluded cases by problem, approach or outcome; adoption path owned / Failure when no distinction survives the boundary test: the result recommends staying in the existing frame | Writes `candidate/category-definition.md` | The distinction, membership, name, point of view, language, adoption path | `check.py` |
+| Define differentiation | [`.claude/skills/define-differentiation/SKILL.md`](.claude/skills/define-differentiation/SKILL.md) | target situations × `market-landscape` × `customer-knowledge` × capability (`documentation`, `roadmap`, owner material) → `differentiation` | Targets or candidate segments named / every advantage names a real alternative, availability and support; leading value matters to a defined buyer / NeedData when no target situation or capability source exists; Conflict when capability sources disagree | Writes `venture/{v}/strategy/_candidate/differentiation.md`; no external effects | Which alternatives are real, which capabilities create consequential outcomes, leading advantage, trade-offs | `tools/positioning.py check`; `../.group/tools/check.py` |
+| Choose frame | [`.claude/skills/choose-frame/SKILL.md`](.claude/skills/choose-frame/SKILL.md) | `differentiation` × `target-segments` × `customer-knowledge` × `discourse-snapshot` × offer scope → `positioning-decision` | Differentiation with a leading advantage / frame makes the leading value understandable with accurate expectations; category option compared and its continuation decided / NeedData without differentiation; Conflict when the frame would exceed the venture-definition's scope | Writes `_candidate/positioning-decision.md` | Frame candidates, expectation test, education burden, selection and category development | `tools/positioning.py check --positioning`; `check.py` |
+| Design category | [`.claude/skills/design-category/SKILL.md`](.claude/skills/design-category/SKILL.md) | owner perspective × chosen or live category option × `positioning-decision` comparison × `customer-knowledge` × `discourse-snapshot` × available capability → `category-definition` | A chosen or live category option, or an owner request developed through choose-frame's comparison / membership decides included and excluded cases by problem, approach or outcome; adoption path owned / Failure when no distinction survives the boundary test: the result recommends staying in the existing frame | Writes `_candidate/category-definition.md` | The distinction, membership, name, point of view, language, adoption path | `check.py` |
 | Check chains | `tools/positioning.py` | `differentiation` [+ `positioning-decision`, `offer-catalogue`] → findings | Readable documents / every finding names the record and rule / exit 2 on unreadable input | Read-only | none | Reference, support and availability checks |
 
 Every operation returns Candidate, NeedData, Conflict or Failure, each a defined outcome AGENTS handles. Operations compose when the producers' postconditions together imply the next one's full precondition on its joint inputs, or through the named check or adapter.
@@ -71,7 +71,7 @@ Define differentiation and choose frame are separate operations because the firs
 
 - **Decisions:** which alternatives are real for a target; which advantages lead; the frame; which category possibilities to develop; category membership, language and adoption path.
 - **Effects:** candidates of the three owned documents in the request's change; no external effects.
-- **Feedback:** an advantage against an irrelevant alternative → define-differentiation → choose-targets, choose-frame recheck; a frame expectation the offering misses → choose-frame with business-model-designer → Meaning re-reads; a planned capability presented as current → the skill that wrote it → offers, frame and venture-definition recheck; a category defined by features → design-category → Meaning lexicon recheck.
+- **Feedback:** an advantage against an irrelevant alternative → define-differentiation → choose-targets, choose-frame recheck; a frame expectation the offering misses → choose-frame with offer-designer → Meaning re-reads; a planned capability presented as current → the skill that wrote it → offers, frame and venture-definition recheck; a category defined by features → design-category → Meaning lexicon recheck.
 - **Mechanism:** AI judgment develops alternatives, chains, frames and categories through the methods in the skills and shared knowledge; programs enforce references, support rows, availability needs and status flags (Enforced by `check.py` and `positioning.py`); fitness of value and frame is Verified by specialist evaluation per request; buyer interpretation stays Assumed until Evidence observes it.
 
 ## Shared knowledge
@@ -91,7 +91,7 @@ Define differentiation and choose frame are separate operations because the firs
 | [`../.group/contracts/category-definition.md`](../.group/contracts/category-definition.md) | Owned contract | `.claude/skills/design-category/SKILL.md` |
 | [`../.group/tools/check.py`](../.group/tools/check.py) | Document and must-agree check | all three skills |
 | [`../.group/tools/strategy_docs.py`](../.group/tools/strategy_docs.py) | Document parser used by `tools/positioning.py` | `tools/positioning.py` |
-| [../.group/result-reader.md](../.group/result-reader.md) | Final derived human result contract | All delivery paths |
+| [../.group/tools/result-reader.md](../.group/tools/result-reader.md) | Final derived human result contract | All delivery paths |
 | [../.group/tools/](../.group/tools/) | Product-local reader code, templates, assets and licences; package this complete bundle | Final delivery |
 
 
@@ -100,7 +100,7 @@ Export bundles every path listed here.
 ## Authority
 
 - **Owned objects:** `differentiation`, `positioning-decision`, `category-definition` for each venture.
-- **Write scopes:** the owned document paths under `venture/{v}/strategy/` and their candidates under `venture/{v}/strategy/candidate/`; the request's work-result; scratch.
+- **Write scopes:** the owned document paths under `venture/{v}/strategy/` and their candidates under `venture/{v}/strategy/_candidate/`; the request's work-result; scratch.
 - **External effects:** none. Every change becomes current on the owner's acceptance.
 - **Bounds:** the audience and commercial scope of the accepted `venture-definition`; capability as Product and owner material establish it.
 
@@ -137,6 +137,19 @@ Requests arrive as text, with any files they name. The rows below are what readi
 | `alternatives sources` | `market-landscape`, `customer-knowledge` | differentiation | scope matches the targets | current Evidence documents |
 | `positioning-decision` | Comparison of existing, narrower and category frames | design-category | develops a chosen or live category option | develop the comparison with choose-frame from the owner's request |
 | `mode` | Create or update | update only with a declared owned target | target authority and scope | create |
+
+## Business file flow
+
+For the selected operation, apply its signature and Required when conditions in Inputs, then use these file bindings. Read only consumed properties; supplied compatible sources are valid. Paths are relative to the venture/context unless explicitly qualified. Apply instance, authority and continuation rules in AGENTS.
+
+Input roles and their acting sources are published once in [the group source bindings](../AGENTS.md#shared-subjects-and-sources). Use only the roles consumed by the selected operation.
+
+| Operation / contributing skills | Read roles when consumed | Owned result and placement | Next work and return owner |
+| --- | --- | --- | --- |
+| `define-differentiation` | `intent`, `market`, `research`, `product`, `exchange` | `differentiation` → `venture/{v}/strategy/differentiation.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `choose-frame` | `intent`, `market`, `research`, `product`, `exchange` | `positioning-decision` → `venture/{v}/strategy/positioning-decision.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `design-category` | `intent`, `market`, `research`, `product`, `exchange` | `category-definition` → `venture/{v}/strategy/category-definition.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+
 
 ## Owned types
 

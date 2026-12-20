@@ -4,7 +4,7 @@ Each invariant states a required property, its observable violation, its status 
 
 Status: **Enforced**, invalid construction or transition is prevented within the stated boundary; **Verified**, the stated check establishes the property under relevant premises; **Assumed**, correctness depends on a named condition not established here. These are verification statuses, not labels required on the worker's prose.
 
-Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/*.md}` and the same under `candidate/`); `T` = scratch scope; `U` = none. `V` = venture-definition; `O` = objectives; `B` = bet-portfolio; `F` = focus-plan; `R` = strategy-review; `M` = owner material; `check` = `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material M`; `ready` = `python3 workers/strategy/venture-strategist/tools/focus.py ready`.
+Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/*.md}` and the same under `_candidate/`); `T` = scratch scope; `U` = none. `V` = venture-definition; `O` = objectives; `B` = bet-portfolio; `F` = focus-plan; `R` = strategy-review; `M` = owner material; `check` = `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material M`; `ready` = `python3 workers/strategy/venture-strategist/tools/focus.py ready`.
 
 ## Domain invariants and laws
 
@@ -140,7 +140,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified through creation or update preflight and final comparison.
 
-**Verification.** Class: structural. Method: creation checks that the target is absent; inspect `candidate/` for another change before writing. For updates, compare the target's current revision with the revision read using `strategy_docs.py rev`, reconcile movement and inspect the candidate for unrelated changes. Tie each output to its request. Evidence: preflight revisions and work-result. Correction owner: venture-strategist's delivery step.
+**Verification.** Class: structural. Method: creation checks that the target is absent; inspect `_candidate/` for another change before writing. For updates, compare the target's current revision with the revision read using `strategy_docs.py rev`, reconcile movement and inspect the candidate for unrelated changes. Tie each output to its request. Evidence: preflight revisions and work-result. Correction owner: venture-strategist's delivery step.
 
 ### C3 Canonical sources and derived representations
 

@@ -16,6 +16,7 @@ One instance per review, at `venture/{v}/strategy/strategy-review/{period}.md`, 
 - Each material explanatory issue lists competing explanations and the observations that distinguish them; an outcome gap alone never establishes strategic failure.
 - Each required change names its artifact, owner, ordering and the next observation or decision condition.
 - Where evidence is insufficient, the review names the next observation and a bounded decision point.
+- Return every material finding to the owner of the affected decision. In that owner's current state, retain the exact reviewed source, observation and subject assessment, the accepted change or reasoned retention, and next action/condition. Pending acceptance has its owner and continuation. A mandatory negative professional finding returns to its cause owner and cannot be overridden by strategic priority. The review recommends; only the source owner/decider changes the source.
 
 ## Consumer reliance
 
@@ -26,6 +27,7 @@ set-objectives and the affected skills may rely on the diagnosis and the named c
 - Specialist evaluation (review-strategy): dispositions follow from observations, execution and remaining opportunity; diagnosis is separated from assumption; the proposed change addresses the supported mechanism at its owner.
 - Structural (document check): envelope, sections, columns, quoted owner passages, amounts with basis, references.
 - The owner accepts it.
+- Before closing the originating request, inspect current owner continuation or its protected transfer receipt. A link to the temporary request alone is insufficient; the review's publication is not evidence that its recommended change occurred.
 
 ## Representation
 

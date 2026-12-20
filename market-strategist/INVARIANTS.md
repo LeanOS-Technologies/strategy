@@ -4,7 +4,7 @@ Each invariant states a required property, its observable violation, its status 
 
 Status: **Enforced**, invalid construction or transition is prevented within the stated boundary; **Verified**, the stated check establishes the property under relevant premises; **Assumed**, correctness depends on a named condition not established here. These are verification statuses, not labels required on the worker's prose.
 
-Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{segments,target-segments,opportunities}.md` and the same paths under `candidate/`); `T` = scratch scope; `U` = none. `SEG`, `TGT`, `QR`, `OPP` are the record sets of the owned documents; `check` = `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`; `market` = `python3 workers/strategy/market-strategist/tools/market.py`.
+Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{segments,target-segments,opportunities}.md` and the same paths under `_candidate/`); `T` = scratch scope; `U` = none. `SEG`, `TGT`, `QR`, `OPP` are the record sets of the owned documents; `check` = `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`; `market` = `python3 workers/strategy/market-strategist/tools/market.py`.
 
 ## Domain invariants and laws
 
@@ -156,7 +156,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified through creation or update preflight and final comparison.
 
-**Verification.** Class: structural. Method: creation checks that the target is absent; inspect `candidate/` for another change before writing. For updates, compare the target's current revision with the revision read using `strategy_docs.py rev`, reconcile movement and inspect the candidate for unrelated changes. Tie each output to its request. Evidence: preflight revisions and work-result. Correction owner: market-strategist's delivery step.
+**Verification.** Class: structural. Method: creation checks that the target is absent; inspect `_candidate/` for another change before writing. For updates, compare the target's current revision with the revision read using `strategy_docs.py rev`, reconcile movement and inspect the candidate for unrelated changes. Tie each output to its request. Evidence: preflight revisions and work-result. Correction owner: market-strategist's delivery step.
 
 ### C3 Canonical sources and derived representations
 

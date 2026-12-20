@@ -22,7 +22,7 @@ Convert current users.
 ## Work sequence
 | ID | Bet | Action and output | Executor | Timing | Prerequisite |
 | --- | --- | --- | --- | --- | --- |
-| ACT-1 | BET-1 | Draft offer | business-model-designer | now | none |
+| ACT-1 | BET-1 | Draft offer | revenue-designer | now | none |
 | ACT-2 | BET-1 | Contact users | owner | after | ACT-1, ENB-1 |
 | ACT-3 | BET-2 | Trial outline | owner | parallel | none |
 | ACT-4 | BET-2 | Run trial | owner | {t4} | {p4} |

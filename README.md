@@ -12,6 +12,8 @@ cd strategy
 claude   # or codex
 ```
 
+For the best experience, use VS Code, not the agents' desktop apps.
+
 > Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month.
 
 <details>

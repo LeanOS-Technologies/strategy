@@ -1,16 +1,16 @@
-# C3. Проверка гипотезы
+# C3. Hypothesis test
 
-**Значение:** определённая процедура получения свидетельства и, при проведении, фактический результат с интерпретацией.
+**Meaning:** a defined procedure for obtaining evidence and, once conducted, the actual result with its interpretation.
 
-**Назначение:** уменьшить конкретную неопределённость, важную для решения.
+**Purpose:** to reduce a specific uncertainty that matters for a decision.
 
-**Обязательные свойства подготовленной проверки:** гипотеза; решение, которое она затрагивает; участники и способ доступа к ним; материал и точное предложение; наблюдаемое действие; условия опыта; критерий интерпретации; ресурсы, срок или предел; полномочия; ограничения и альтернативные объяснения.
+**Required properties of a prepared test:** the hypothesis; the decision it affects; participants and the means of reaching them; material and the exact offer; the observed action; experiment conditions; interpretation criterion; resources, duration or limit; authority; limitations and alternative explanations.
 
-**Дополнительно для проведённой:** что реально сделано; фактический охват; наблюдения, включая отказы и возвраты; существенные затраты; отклонения от плана; вывод и его область; изменение соответствующих C1/C2.
+**Additionally, for a conducted test:** what was actually done; actual reach; observations, including refusals and refunds; material costs; deviations from the plan; the conclusion and its scope; the resulting change to the corresponding C1/C2.
 
-**Согласованность:** обещание опыта соответствует проверяемой конструкции либо отличие объяснено. Симуляция, расчёт, опрос и реальная покупка имеют разные доказательные значения.
+**Consistency:** the promise made in the experiment matches the construction being tested, or the difference is explained. A simulation, a calculation, a survey and a real purchase carry different evidential weight.
 
-**Готовность:** подготовленный опыт исполним; проведённый опыт допускает содержательную интерпретацию. Не требуется положительный результат. Отрицательное наблюдение является результатом проверки.
+**Readiness:** a prepared experiment is executable; a conducted experiment permits meaningful interpretation. A positive result is not required. A negative observation is a test result.
 
 ## Identity, consumer reliance and acceptance
 

@@ -1,26 +1,26 @@
-# C1. Монетизационная конструкция
+# C1. Monetization construction
 
-**Значение:** определённый вариант обмена, по которому можно понять предмет покупки, предоставление и экономические обязательства участников.
+**Meaning:** a defined exchange variant from which the subject of the purchase, its delivery and the participants' economic obligations can be understood.
 
-**Назначение:** сравнение, проверка или применение предложения на указанном уровне готовности.
+**Purpose:** comparison, testing or application of an offer at the stated readiness level.
 
-**Обязательные свойства:**
+**Required properties:**
 
-1. Связь с проектом и задачей конкретного получателя.
-2. Роли, плательщик и оплачиваемая ценность.
-3. Предмет, состав и условия получения результата.
-4. Права использования и существенные ограничения.
-5. Единица и правило оплаты, время начисления и платежа.
-6. Распределение работы, ресурсов, расходов и ответственности.
-7. Срок, объём и прекращение обязательств.
-8. Параметры, основания и материальные неизвестности.
-9. Статус: гипотеза, предложение, принятое или применённое решение; точная редакция.
+1. Link to the project and to the specific recipient's task.
+2. Roles, payer and the value paid for.
+3. Subject, composition and conditions for receiving the result.
+4. Usage rights and material restrictions.
+5. Charging unit and rule, timing of accrual and payment.
+6. Allocation of work, resources, costs and responsibility.
+7. Term, volume and termination of obligations.
+8. Parameters, grounds and material unknowns.
+9. Status: hypothesis, proposal, accepted or applied decision; exact revision.
 
-**Условные свойства:** измерение результата при условной оплате; правила превышения при потреблении; коммерческие права посредника; границы бесплатного; обновления; переход существующих покупателей. Указываются там, где существенны.
+**Conditional properties:** measurement of the result under conditional payment; overage rules for consumption-based charging; an intermediary's commercial rights; limits of what is free; updates; transition of existing buyers. Stated where material.
 
-**Согласованность:** состав, цена, права и обещания описывают одно предложение; внешние расходы покупателя не скрыты; действующие решения сохраняются до уполномоченного изменения.
+**Consistency:** composition, price, rights and promises describe one offer; the buyer's external costs are not hidden; current decisions remain in force until an authorized change.
 
-**Готовность:** для исследования допускаются неизвестные параметры с их влиянием. Для реального предложения существенные условия покупки и выполнения определены. Для внедрения дополнительно необходимы исполнимость предоставления и применимые полномочия.
+**Readiness:** for exploration, unknown parameters are allowed together with their effect. For a real offer, the material terms of purchase and fulfilment are defined. For implementation, deliverability and applicable authority are additionally required.
 
 Price expression keeps the payable amount and timing clear alongside any unit or period equivalent. Comparisons preserve genuine alternatives, actual entitlements and contrasting usage/commitment needs. A presentation experiment does not silently change the tariff or prove willingness to pay.
 

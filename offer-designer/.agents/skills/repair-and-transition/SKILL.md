@@ -3,21 +3,21 @@ name: repair-and-transition
 description: Diagnose offer failures and plan changes for new and existing buyers while preserving their rights.
 ---
 
-# S08. Диагностировать, скорректировать и подготовить изменение
+# S08. Diagnose, correct and prepare a change
 
-**Преобразование:** наблюдаемый дефект или выбранная новая конструкция → исправленная монетизация и исполнимый переход.
+**Transformation:** an observed defect or a chosen new construction → corrected monetization and an executable transition.
 
-**Вход:** текущее предложение, данные поведения и экономики, действующие обязательства, цель изменения и полномочия.
+**Input:** the current offer, behaviour and economics data, current obligations, the goal of the change and authority.
 
-**Работа:** локализовать причину проблемы; выбрать необходимое изменение; пересчитать связанные части; определить действие для новых и существующих покупателей, дату применения, правила остатка и продления. Подготовить точные коммерческие условия, примеры расчёта и требования к учёту. Передать изменения уполномоченному исполнителю и проверить подтверждённый результат.
+**Work:** localize the cause of the problem; choose the necessary change; recalculate the linked parts; define the treatment of new and existing buyers, the effective date, and the rules for remaining balances and renewals. Prepare the exact commercial terms, worked calculation examples and accounting requirements. Hand the changes to the authorized executor and verify the confirmed result.
 
-**Выход:** исправленная C1 и переход C4. Изменения C2 и C3 передать их владельцам.
+**Output:** corrected C1 and transition C4. Hand changes to C2 and C3 to their owners.
 
-**Готовность:** причина связана с исправлением; действующие права учтены; переход имеет владельца, условия применения и наблюдение; исправление не повредило полезность и экономику целого.
+**Readiness:** the cause is linked to the correction; current rights are accounted for; the transition has an owner, application conditions and observation; the correction has not damaged the usefulness and economics of the whole.
 
-**Диагностика:** снижение цены вместо исправления непонятного предложения; новые условия молча применены к старым покупателям; обещания расширены без расчёта; бесконечная смена тарифов без наблюдаемого критерия.
+**Diagnostics:** cutting the price instead of fixing an unclear offer; new terms silently applied to old buyers; promises expanded without calculation; endless tariff changes without an observable criterion.
 
-## Исполнение и интерфейс
+## Execution and interface
 
 Contracts: [construction](../../../../.group/contracts/construction.md), [change](../../../../.group/contracts/change.md). Accept the necessary meaning in plain text or compatible published material; no prior skill or worker must run. Before updating an owned result, record its exact current revision; creation confirms absence. Inputs and accepted direction keep their authority.
 

@@ -2,39 +2,39 @@
 
 Current consumers: set-prices, model-economics, test-hypothesis.
 
-## M05. Проектирование единицы оплаты
+## M05. Designing the charging unit
 
-**Основание:** соответствие измерителя ценности, поведения, учёта и структуры затрат.
+**Basis:** alignment of the meter with value, behaviour, accounting and cost structure.
 
-**Когда:** существующий тариф непонятен, несправедлив в восприятии покупателей или экономически неустойчив.
+**When:** the existing tariff is unclear, perceived by buyers as unfair, or economically unsustainable.
 
-**Нужно:** переменные полезности и затрат, разные профили использования, требования к предсказуемости.
+**Needs:** utility and cost variables, different usage profiles, predictability requirements.
 
-**Процедура:** (1) выделить возможные единицы; (2) определить каждую операционально; (3) сопоставить с ценностью и расходами; (4) проверить стимулы — не препятствует ли платёж полезному действию; (5) рассчитать малое, обычное и интенсивное использование; (6) проверить измеримость и объяснимость счёта.
+**Procedure:** (1) identify the possible units; (2) define each one operationally; (3) compare them with value and costs; (4) check incentives — whether the payment discourages a useful action; (5) calculate light, typical and intensive use; (6) check that the bill is measurable and explainable.
 
-**Вклад:** единица, измеритель, правила учёта и сравнение альтернатив.
+**Contribution:** the unit, the meter, accounting rules and a comparison of alternatives.
 
-**Проверка и ограничения:** технически измеримый показатель может быть непонятен покупателю. Самая точная передача затрат не обязательно даёт лучшее предложение.
+**Checks and limits:** a technically measurable indicator may be unclear to the buyer. The most precise pass-through of costs does not necessarily produce the best offer.
 
-**Пример:** для мониторинга сопоставить оплату за объект, частоту проверки и рабочее пространство; не выбирать пользователя только потому, что так принято в SaaS.
+**Example:** for monitoring, compare charging per monitored object, per check frequency and per workspace; do not choose per user just because that is customary in SaaS.
 
-## M11. Исследование цены и совокупных затрат покупателя
+## M11. Researching price and the buyer's total costs
 
-**Основание:** анализ ценности, альтернативных расходов, выбора и методов исследования цены.
+**Basis:** analysis of value, alternative costs, choice and price research methods.
 
-**Когда:** нужно установить ценовую гипотезу или понять чувствительность к цене и составу.
+**When:** a price hypothesis needs to be set, or sensitivity to price and composition needs to be understood.
 
-**Нужно:** определённое предложение, сегмент, альтернативы, покупательские затраты и допустимая экономика.
+**Needs:** a defined offer, segment, alternatives, buyer costs and acceptable economics.
 
-**Процедура:** (1) зафиксировать предложение и условия; (2) оценить сопоставимые альтернативы и затраты перехода; (3) учесть собственные API, настройку, эксплуатацию и время покупателя без выдуманных денежных оценок; (4) сформировать диапазон гипотез; (5) выбрать исследование; (6) проверить реальным предложением, если это доступно; (7) отделить доход, вклад и финансовый результат.
+**Procedure:** (1) fix the offer and terms; (2) assess comparable alternatives and switching costs; (3) account for the buyer's own APIs, setup, operation and time without invented monetary estimates; (4) form a range of hypotheses; (5) choose the research method; (6) test with a real offer, if available; (7) separate revenue, contribution and financial result.
 
-**Инструменты:** анализ сделок; сопоставление предложений; Van Westendorp для восприятия ценовых диапазонов; Gabor–Granger для заявленной готовности покупать при заданных ценах; проверка предложения и платный пилот. Метод выбирается по вопросу и качеству доступной выборки.
+**Tools:** deal analysis; offer comparison; Van Westendorp for perception of price ranges; Gabor–Granger for stated willingness to buy at given prices; offer testing and a paid pilot. The method is chosen according to the question and the quality of the available sample.
 
-**Вклад:** ценовые гипотезы, основания и план или результат проверки.
+**Contribution:** price hypotheses, their grounds and a test plan or result.
 
-**Проверка и ограничения:** заявленная готовность платить не равна фактическому спросу. Максимизация выручки не равна максимизации результата после расходов. Последовательное изменение цены при изменяющейся аудитории не изолирует причинное влияние цены.
+**Checks and limits:** stated willingness to pay is not actual demand. Maximizing revenue is not maximizing the result after costs. Changing the price sequentially while the audience is changing does not isolate the causal effect of price.
 
-**Пример:** сравнить общие затраты покупателя при лицензии с собственным ресурсом и при сервисе с включённым потреблением.
+**Example:** compare the buyer's total costs under a licence with their own resource and under a service with consumption included.
 
 
 ## Exact tariff boundary

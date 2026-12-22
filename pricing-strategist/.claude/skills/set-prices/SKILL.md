@@ -56,7 +56,7 @@ For each offer: entitlement, charging unit (exactly the revenue-model unit), cur
 Build the reasoning, then the number:
 - **Reference value:** what the buyer's next-best alternative costs them, in money or time. Payer value is only the part that returns to the payer.
 - **Differentiation value:** what the offer adds or removes compared with that alternative (from `differentiation`).
-- **Delivery floor:** the variable cost of fulfilling the entitlement. With known inputs, compute contribution with `python3 workers/strategy/.group/tools/commercial.py contribution --price "{amount}" --fee "{rate + fixed}"|none|unknown --variable-cost NAME=VALUE|none`; the fee and each variable cost are stated, never defaulted, and an unknown input returns `unknown` with its name.
+- **Delivery floor:** the variable cost of fulfilling the entitlement. With known inputs, compute contribution with `python3 .group/tools/commercial.py contribution --price "{amount}" --fee "{rate + fixed}"|none|unknown --variable-cost NAME=VALUE|none`; the fee and each variable cost are stated, never defaulted, and an unknown input returns `unknown` with its name.
 - **Purchase context:** how this payer pays (card, invoice, approval threshold) and what amount crosses a friction line.
 
 Choose an amount below the plausible value ceiling and above the delivery floor where both are known, positioned for the commercial role of the offer (entry, core, scoped service). State why that amount is worth trying, which consideration fixed it, and which observation would move it. When value and cost are both weakly known, recommend the price as a bounded commercial test with its period and its decision rule.
@@ -74,7 +74,7 @@ Write one row per material scenario or assumption in Economic basis and response
 
 ### 4. Write commercial rules within authority
 
-Each discount, anchor, test or exception has a reason, eligibility, bound, expiry or decision point, and the authority that approves it. Check a proposed concession with `python3 workers/strategy/.group/tools/commercial.py discount --list "{price}" --discount "{d}" --bound "{bound}" [--floor "{floor}"]`; exit 1 means it is outside authority and needs that authority's decision. A discount that makes a fixed-scope service unprofitable to deliver is outside the rule whatever its percentage.
+Each discount, anchor, test or exception has a reason, eligibility, bound, expiry or decision point, and the authority that approves it. Check a proposed concession with `python3 .group/tools/commercial.py discount --list "{price}" --discount "{d}" --bound "{bound}" [--floor "{floor}"]`; exit 1 means it is outside authority and needs that authority's decision. A discount that makes a fixed-scope service unprofitable to deliver is outside the rule whatever its percentage.
 
 ### 5. Connect
 
@@ -92,7 +92,7 @@ State what Engagement can sell now (accepted prices) and what awaits acceptance 
 | A discount without bound or authority | Add both, or remove the rule |
 | Blank prices because none were supplied | Develop the recommendation; blanks block the offer |
 
-Run `python3 workers/strategy/.group/tools/check.py {strategy-dir} --owner-material {paths}`: rules PRICED and UNIT check every offer is priced and units match the revenue model; ARITH checks pasted expressions.
+Run `python3 .group/tools/check.py {strategy-dir} --owner-material {paths}`: rules PRICED and UNIT check every offer is priced and units match the revenue model; ARITH checks pasted expressions.
 
 ## Output
 

@@ -2,34 +2,34 @@
 
 Current consumers: develop-alternatives, recommend.
 
-## M09. Перенос экономического механизма
+## M09. Transferring an economic mechanism
 
-**Основание:** аналогическое рассуждение с проверкой структурного соответствия.
+**Basis:** analogical reasoning with a check of structural correspondence.
 
-**Когда:** отраслевые привычки ограничивают поиск.
+**When:** industry habits constrain the search.
 
-**Нужно:** абстрактное описание обмена и примеры из других областей.
+**Needs:** an abstract description of the exchange and examples from other domains.
 
-**Процедура:** (1) убрать отраслевые названия; (2) описать роли, ресурс, частоту задачи и ограничения; (3) найти похожие отношения в других областях; (4) выделить необходимый механизм; (5) проверить условия переноса; (6) адаптировать обязательства, учёт и предложение.
+**Procedure:** (1) remove the industry names; (2) describe the roles, resource, task frequency and constraints; (3) find similar relationships in other domains; (4) isolate the necessary mechanism; (5) check the conditions for transfer; (6) adapt the obligations, accounting and offer.
 
-**Вклад:** новая для проекта конструкция с объяснимым происхождением.
+**Contribution:** a construction new to the project with an explainable origin.
 
-**Проверка и ограничения:** похожее название не подтверждает общность механизма. Нельзя переносить допущения о повторных покупках, доверии или стоимости обслуживания без проверки.
+**Checks and limits:** a similar name does not confirm a shared mechanism. Assumptions about repeat purchases, trust or cost of service must not be transferred without checking.
 
-**Пример:** исследовать временный доступ для редкой задачи вместо покупки постоянной способности.
+**Example:** investigate temporary access for an infrequent task instead of the purchase of a permanent capability.
 
-## M10. Морфологическая сборка и содержательное сравнение
+## M10. Morphological assembly and substantive comparison
 
-**Основание:** структурирование пространства решений и анализ ограничений.
+**Basis:** structuring the solution space and analysing constraints.
 
-**Когда:** нужно раскрыть альтернативы и не замкнуться на первом варианте.
+**When:** alternatives need to be opened up without locking onto the first variant.
 
-**Нужно:** независимые вопросы к конструкции, допустимые значения, условия проекта и различия, способные изменить вывод.
+**Needs:** independent questions about the construction, admissible values, project conditions and differences capable of changing the conclusion.
 
-**Процедура:** (1) выбрать существенные оси; (2) задать содержательные значения; (3) собрать несколько различных гипотез; (4) проверить ограничения частей и целого; (5) устранить смысловые дубли; (6) сравнить по целям и доказательствам; (7) сохранить неизвестности и причины исключения.
+**Procedure:** (1) choose the material axes; (2) set substantive values; (3) assemble several different hypotheses; (4) check the constraints of the parts and the whole; (5) eliminate duplicates in meaning; (6) compare against goals and evidence; (7) keep the unknowns and the reasons for exclusion.
 
-**Вклад:** обозримый набор альтернатив и объяснение выбора.
+**Contribution:** a manageable set of alternatives and an explanation of the choice.
 
-**Проверка и ограничения:** полный механический перебор не обязателен и часто бессмыслен. Необязательный критерий не перекрывает обязательное нарушение. Если используется взвешивание, смысл весов, шкал и чувствительность выбора должны быть объяснены.
+**Checks and limits:** a full mechanical enumeration is not required and is often meaningless. An optional criterion does not override a mandatory violation. If weighting is used, the meaning of the weights, the scales and the sensitivity of the choice must be explained.
 
-**Пример:** сопоставить самостоятельный инструмент, готовые отчёты и агентскую лицензию, а затем исследовать тарифы внутри перспективных конструкций.
+**Example:** compare a self-service tool, ready-made reports and an agency licence, and then investigate tariffs within the promising constructions.

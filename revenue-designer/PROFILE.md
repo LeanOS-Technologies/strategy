@@ -148,7 +148,7 @@ Input roles and their acting sources are published once in [the group source bin
 
 | Operation / contributing skills | Read roles when consumed | Owned result and placement | Next work and return owner |
 | --- | --- | --- | --- |
-| `design-revenue-model` | `intent`, `market`, `product`, `monetization`, `cost`, `auth` | `revenue-model` → `venture/{v}/strategy/revenue-model.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Offer Designer reads RM to write offer-catalogue; set-prices reads accepted exchanges/units. Record the adopted variant and exact accepted mapping in the decision basis. |
+| `design-revenue-model` | `intent`, `market`, `product`, `monetization`, `cost`, `auth` | `revenue-model` → `venture/{v}/strategy/revenue-model.md`; a candidate uses the same relative path in `strategy/_candidate/`. | Offer Designer reads RM to write offer-catalogue; set-prices reads accepted exchanges/units. Record the adopted variant and exact accepted mapping in the decision basis. |
 | develop-alternatives | `intent`, `monetization`, `product`, `release`, `exchange`, `market`, `cost`, `measure`, `auth` | C1 construction → `venture/{v}/monetization/construction/{subject}.md` | Use the chosen terms in the affected exchange, offers and prices. |
 | establish-basis, develop-alternatives, recommend | `intent`, `monetization`, `product`, `release`, `exchange`, `market`, `cost`, `measure`, `auth` | C2 rationale → `venture/{v}/monetization/rationale/{subject}.md` | The decider compares alternatives and their premises. |
 
@@ -175,8 +175,8 @@ Use an optional Monetization Atlas snapshot by revision, hash, candidate IDs, co
 | Capability | Invocation | Runtime / dependencies | Input → output | Effects / errors / confirmation |
 | --- | --- | --- | --- | --- |
 | Exact economics | `python3 ../.group/tools/economics.py OP INPUT_JSON` | Python 3.10+, standard library | [OPERATIONS](../.group/tools/OPERATIONS.md) | stdout only; exit 2 invalid; deterministic arithmetic for fixed inputs |
-| `../.group/tools/commercial.py` | `python3 workers/strategy/.group/tools/commercial.py {contribution\|timing\|discount} … [--json]` | Python 3.11 standard library | Amounts with currency or `unknown` → results with document-form expressions | Read-only, deterministic, repeat-safe; exit 0 result (unknown included), 1 discount outside bound, 2 usage error; tests in `tools/test_commercial.py` |
-| `../.group/tools/check.py` | `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 standard library | Strategy documents of the working view → findings | Read-only, deterministic; exit 0 no errors, 1 errors, 2 usage |
+| `../.group/tools/commercial.py` | `python3 .group/tools/commercial.py {contribution\|timing\|discount} … [--json]` | Python 3.11 standard library | Amounts with currency or `unknown` → results with document-form expressions | Read-only, deterministic, repeat-safe; exit 0 result (unknown included), 1 discount outside bound, 2 usage error; tests in `tools/test_commercial.py` |
+| `../.group/tools/check.py` | `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 standard library | Strategy documents of the working view → findings | Read-only, deterministic; exit 0 no errors, 1 errors, 2 usage |
 
 ## Verification
 

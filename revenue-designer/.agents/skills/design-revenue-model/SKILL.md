@@ -58,13 +58,13 @@ Decision rules:
 
 ### 3. Develop timing, recurrence, expansion and drivers
 
-- Payment timing: upfront, split or periodic. Lay out schedules with `python3 workers/strategy/.group/tools/commercial.py timing --price "{amount}" --schedule {upfront|split:A%,B%|monthly:N}` when an amount is under consideration. A service carries a deposit-and-balance option tied to delivery.
+- Payment timing: upfront, split or periodic. Lay out schedules with `python3 .group/tools/commercial.py timing --price "{amount}" --schedule {upfront|split:A%,B%|monthly:N}` when an amount is under consideration. A service carries a deposit-and-balance option tied to delivery.
 - Expansion: more seats, more units, add-on services. State it only where a real path exists; `none` is a valid value.
 - Drivers: list each revenue and cost driver of the exchange and its entitlement. Put the value’s source or calculation in its row’s basis cell. For a decision-relevant unresolved value, record the research or measurement that supplies it and explain its effect on the choice.
 
 ### 4. Evaluate viability
 
-Ask whether the arrangement attracts payment and keeps viable economics at plausible adoption levels. Where a calculation helps, compute contribution per transaction with `python3 workers/strategy/.group/tools/commercial.py contribution --price … --fee …|none|unknown --variable-cost NAME=VALUE|none`; put its expression in the relationship cell and its inputs and derivation in the row’s Basis cell; retain the consequential premises. When an input is unknown the tool returns `unknown`: report the driver, never a stand-in figure.
+Ask whether the arrangement attracts payment and keeps viable economics at plausible adoption levels. Where a calculation helps, compute contribution per transaction with `python3 .group/tools/commercial.py contribution --price … --fee …|none|unknown --variable-cost NAME=VALUE|none`; put its expression in the relationship cell and its inputs and derivation in the row’s Basis cell; retain the consequential premises. When an input is unknown the tool returns `unknown`: report the driver, never a stand-in figure.
 
 ### 5. Connect
 
@@ -81,7 +81,7 @@ State what design-offers and set-prices can now do, and the observation that wou
 | Proposed payment terms written as agreed | Label `[proposed]`; agreed terms need an accepted decision |
 | Strongest alternative missing | Add it with the condition that would make it win |
 
-Run `python3 workers/strategy/.group/tools/check.py {strategy-dir} --owner-material {paths}` on the working view; fix every error at its source.
+Run `python3 .group/tools/check.py {strategy-dir} --owner-material {paths}` on the working view; fix every error at its source.
 
 ## Output
 

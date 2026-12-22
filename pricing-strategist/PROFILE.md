@@ -148,7 +148,7 @@ Input roles and their acting sources are published once in [the group source bin
 
 | Operation / contributing skills | Read roles when consumed | Owned result and placement | Next work and return owner |
 | --- | --- | --- | --- |
-| `set-prices` | `exchange`, `cost`, `monetization`, `auth` | `price-book` → `venture/{v}/strategy/price-book.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | Sales proposal/deal and Site compiled offer read the applicable OFR/PRC conditions; PG/Acquisition/Copy preserve them. A changed native charge or acquired-version term is reconciled with the respective owner, never overwritten from latest price alone. |
+| `set-prices` | `exchange`, `cost`, `monetization`, `auth` | `price-book` → `venture/{v}/strategy/price-book.md`; a candidate uses the same relative path in `strategy/_candidate/`. | Sales proposal/deal and Site compiled offer read the applicable OFR/PRC conditions; PG/Acquisition/Copy preserve them. A changed native charge or acquired-version term is reconciled with the respective owner, never overwritten from latest price alone. |
 | set-prices, test-hypothesis | `intent`, `monetization`, `product`, `release`, `exchange`, `market`, `cost`, `measure`, `auth` | C1 construction → `venture/{v}/monetization/construction/{subject}.md` | Use the chosen terms in the affected exchange, offers and prices. |
 | set-prices, model-economics, test-hypothesis | `intent`, `monetization`, `product`, `release`, `exchange`, `market`, `cost`, `measure`, `auth` | C2 rationale → `venture/{v}/monetization/rationale/{subject}.md` | The decider compares alternatives and their premises. |
 | set-prices, test-hypothesis | `intent`, `monetization`, `product`, `release`, `exchange`, `market`, `cost`, `measure`, `auth` | C3 experiment → `venture/{v}/monetization/experiment/{subject}.md` | Commercial or the assigned operator returns observations at the tested revision. |
@@ -177,8 +177,8 @@ Use only the methods required for the assigned decision. Run economics commands 
 | Capability | Invocation | Runtime / dependencies | Input → output | Effects / errors / confirmation |
 | --- | --- | --- | --- | --- |
 | Exact economics | `python3 ../.group/tools/economics.py OP INPUT_JSON` | Python 3.10+, standard library | [OPERATIONS](../.group/tools/OPERATIONS.md) | stdout only; exit 2 invalid; deterministic arithmetic for fixed inputs |
-| `../.group/tools/commercial.py` | `python3 workers/strategy/.group/tools/commercial.py {contribution\|timing\|discount} … [--json]` | Python 3.11 standard library | Amounts with currency or `unknown` → results with document-form expressions | Read-only, deterministic, repeat-safe; exit 0 result (unknown included), 1 discount outside bound, 2 usage error; tests in `tools/test_commercial.py` |
-| `../.group/tools/check.py` | `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 standard library | Strategy documents of the working view → findings | Read-only, deterministic; exit 0 no errors, 1 errors, 2 usage |
+| `../.group/tools/commercial.py` | `python3 .group/tools/commercial.py {contribution\|timing\|discount} … [--json]` | Python 3.11 standard library | Amounts with currency or `unknown` → results with document-form expressions | Read-only, deterministic, repeat-safe; exit 0 result (unknown included), 1 discount outside bound, 2 usage error; tests in `tools/test_commercial.py` |
+| `../.group/tools/check.py` | `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 standard library | Strategy documents of the working view → findings | Read-only, deterministic; exit 0 no errors, 1 errors, 2 usage |
 
 ## Verification
 

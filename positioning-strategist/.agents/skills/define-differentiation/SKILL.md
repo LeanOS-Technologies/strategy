@@ -87,7 +87,7 @@ Before delivering, read the document as a buyer in the target situation and as c
 | Invented superiority | A number without a comparison basis | Relabel `[hypothesis]`; name the measurement |
 | Everyone fits | Best-fit buyer equals all targets | Name the situation where the outcome weighs most |
 
-Run `python3 workers/strategy/positioning-strategist/tools/positioning.py check {path}/differentiation.md` from this skill's directory (or `python3 workers/strategy/positioning-strategist/tools/positioning.py check …` from the worker root) and `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` from the worker root. Fix every error at its row. A passing check establishes references, support rows and labels only; the evaluation above establishes fitness.
+Run `python3 positioning-strategist/tools/positioning.py check {path}/differentiation.md` from this skill's directory (or `python3 positioning-strategist/tools/positioning.py check …` from the worker root) and `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` from the worker root. Fix every error at its row. A passing check establishes references, support rows and labels only; the evaluation above establishes fitness.
 
 ## Output
 

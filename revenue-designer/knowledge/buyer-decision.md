@@ -2,50 +2,50 @@
 
 Current consumers: establish-basis, develop-alternatives.
 
-## M01. Восстановление задачи и решения покупателя
+## M01. Reconstructing the buyer's task and decision
 
-**Основание:** исследование конкретного поведения и обстоятельств выбора; подход Jobs to Be Done как полезная перспектива.
+**Basis:** research into specific behaviour and the circumstances of choice; the Jobs to Be Done approach as a useful perspective.
 
-**Когда:** непонятно, что покупатель пытается изменить и почему станет покупать.
+**When:** it is unclear what the buyer is trying to change and why they would buy.
 
-**Нужно:** случаи выполнения задачи, недавних покупок, отказов или переходов; материалы и возможность разговора при наличии.
+**Needs:** cases of carrying out the task, recent purchases, refusals or switches; materials and an opportunity for conversation, where available.
 
-**Процедура:** (1) выбрать конкретный случай; (2) восстановить событие, запустившее задачу; (3) проследить действия, альтернативы и препятствия; (4) установить критерии выбора и участников; (5) отделить наблюдаемое поведение от объяснений задним числом; (6) сформулировать задачу и проверяемую гипотезу ценности.
+**Procedure:** (1) choose a specific case; (2) reconstruct the event that triggered the task; (3) trace the actions, alternatives and obstacles; (4) establish the choice criteria and participants; (5) separate observed behaviour from after-the-fact explanations; (6) formulate the task and a testable value hypothesis.
 
-**Вклад:** сведения о задаче, причинах покупки и текущих альтернативах.
+**Contribution:** information about the task, the reasons for purchase and the current alternatives.
 
-**Проверка и ограничения:** выводы связаны с конкретными случаями; интервью не доказывает будущую покупку. Похожие формулировки из разных источников не считаются независимыми наблюдениями без проверки происхождения.
+**Checks and limits:** conclusions are tied to specific cases; an interview does not prove a future purchase. Similar wording from different sources is not counted as independent observations without checking its origin.
 
-**Пример:** исследовать последний случай подготовки клиентского отчёта: кто собирал данные, что проверял руководитель, где возникла задержка и что пришлось покупать.
+**Example:** investigate the most recent case of preparing a client report: who collected the data, what the manager checked, where the delay arose and what had to be bought.
 
-## M02. Анализ барьеров и неиспользования
+## M02. Analysis of barriers and non-use
 
-**Основание:** анализ препятствий получению ценности и неохваченного использования.
+**Basis:** analysis of obstacles to obtaining value and of unserved use.
 
-**Когда:** люди имеют задачу, но не пользуются существующими решениями.
+**When:** people have the task but do not use existing solutions.
 
-**Нужно:** случаи отказа или обходных решений, требования существующих предложений, условия покупателя.
+**Needs:** cases of refusal or workarounds, the requirements of existing offers, the buyer's conditions.
 
-**Процедура:** (1) установить реальность задачи; (2) определить барьер — деньги, сложность, навыки, доступ, минимальный объём, закупка; (3) отделить барьер от отсутствия ценности; (4) изменить предложение так, чтобы убрать конкретное препятствие; (5) проверить путь до результата; (6) предложить проверку использования и оплаты.
+**Procedure:** (1) establish that the task is real; (2) identify the barrier — money, complexity, skills, access, minimum volume, procurement; (3) separate the barrier from a lack of value; (4) change the offer so as to remove the specific obstacle; (5) check the path to the result; (6) propose a test of use and payment.
 
-**Вклад:** новый сегмент или доступная форма предложения.
+**Contribution:** a new segment or an accessible form of the offer.
 
-**Проверка и ограничения:** «не покупает» не означает «купит дешевле». После устранения барьера нужна проверка фактического действия.
+**Checks and limits:** "does not buy" does not mean "will buy if cheaper". After the barrier is removed, the actual action must be tested.
 
-**Пример:** вместо годового контракта исследовать покупку одного законченного отчёта для редкой задачи.
+**Example:** instead of an annual contract, investigate the purchase of one finished report for an infrequent task.
 
-## M04. Карта выгоды, ролей и бюджетов
+## M04. Map of benefits, roles and budgets
 
-**Основание:** анализ заинтересованных участников и структуры принятия решения.
+**Basis:** analysis of stakeholders and the structure of decision-making.
 
-**Когда:** пользователь и плательщик различаются либо предполагаемый пользователь не покупает.
+**When:** the user and the payer differ, or the presumed user does not buy.
 
-**Нужно:** участники, последствия использования, источник бюджета и право решения.
+**Needs:** participants, consequences of use, the budget source and the right to decide.
 
-**Процедура:** (1) определить участников; (2) описать для каждого полезное изменение и издержки; (3) установить инициатора, выбирающего, плательщика и возможного блокирующего участника; (4) найти собственную причину платить у каждой предполагаемой стороны; (5) разработать предложение и путь покупки; (6) проверить конфликты интересов.
+**Procedure:** (1) identify the participants; (2) describe for each the beneficial change and the costs; (3) establish the initiator, the chooser, the payer and a possible blocking participant; (4) find each presumed party's own reason to pay; (5) develop the offer and the purchase path; (6) check for conflicts of interest.
 
-**Вклад:** обоснованные роли, плательщики и варианты многостороннего обмена.
+**Contribution:** justified roles, payers and variants of multi-sided exchange.
 
-**Проверка и ограничения:** наличие бюджета не доказывает ценность. Интерес стороннего плательщика не должен уничтожать полезность для пользователя.
+**Checks and limits:** the existence of a budget does not prove value. A third-party payer's interest must not destroy usefulness for the user.
 
-**Пример:** агентство платит за обслуживание нескольких клиентов, потому что получает производственную способность, которую использует в собственной услуге.
+**Example:** an agency pays for servicing several clients because it gains a production capability that it uses in its own service.

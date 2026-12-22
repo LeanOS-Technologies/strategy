@@ -2,50 +2,50 @@
 
 Current consumers: establish-basis, develop-alternatives.
 
-## M03. Разложение цепочки ценности и затрат
+## M03. Decomposing the value and cost chain
 
-**Основание:** функциональная декомпозиция создания результата и анализ причин затрат.
+**Basis:** functional decomposition of producing the result and analysis of cost drivers.
 
-**Когда:** предложение дорого, перегружено либо неясно, что можно передать другой стороне.
+**When:** the offer is expensive or overloaded, or it is unclear what can be handed to another party.
 
-**Нужно:** путь от исходных ресурсов до полезного результата, исполнители, источники затрат и обязательства.
+**Needs:** the path from source resources to a useful result, executors, cost sources and obligations.
 
-**Процедура:** (1) выделить сбор ресурсов, обработку, интерпретацию, представление, действие и сопровождение; (2) связать части с полезностью; (3) установить затраты и исполнителей; (4) найти изменяемые границы; (5) пересобрать предложение; (6) проверить сохранение пути к результату, удобство и все оставшиеся расходы.
+**Procedure:** (1) identify resource gathering, processing, interpretation, presentation, action and ongoing support; (2) link the parts to usefulness; (3) establish costs and executors; (4) find the boundaries that can be changed; (5) reassemble the offer; (6) check that the path to the result, convenience and all remaining costs are preserved.
 
-**Вклад:** конструкции с другим составом, исполнителем или носителем затрат.
+**Contribution:** constructions with a different composition, executor or cost bearer.
 
-**Проверка и ограничения:** затрата устраняется у проекта только при реальном изменении её причины или носителя. Передача оплаты данных не передаёт автоматически размещение, поддержку и ответственность.
+**Checks and limits:** a cost is removed from the project only when its cause or bearer actually changes. Handing over payment for data does not automatically hand over hosting, support and responsibility.
 
-**Пример:** покупатель оплачивает данные на своём аккаунте, продавец предоставляет работающий интерфейс и определённое сопровождение.
+**Example:** the buyer pays for data on their own account; the seller provides a working interface and defined ongoing support.
 
-## M06. Разделение, комплектование и сегментация предложения
+## M06. Splitting, bundling and segmenting the offer
 
-**Основание:** различия задач, требований, прав, масштаба и стоимости обслуживания.
+**Basis:** differences in tasks, requirements, rights, scale and cost of service.
 
-**Когда:** часть покупателей считает продукт избыточным, часть требует существенно большего объёма или помощи.
+**When:** some buyers consider the product excessive, while others require substantially greater volume or help.
 
-**Нужно:** различия использования, повторяющиеся запросы, стоимость частей, требования к результату.
+**Needs:** differences in use, recurring requests, the cost of the parts, requirements for the result.
 
-**Процедура:** (1) выявить различия с последствиями для выбора; (2) определить полезные части; (3) построить отдельные предложения или уровни; (4) проверить зависимости и ограничения; (5) рассчитать каждую часть и комплект; (6) проверить понятность выбора и возможное замещение текущего предложения более дешёвым.
+**Procedure:** (1) identify differences that have consequences for choice; (2) define the useful parts; (3) build separate offers or tiers; (4) check dependencies and constraints; (5) calculate each part and the bundle; (6) check that the choice is understandable and whether a cheaper offer could substitute for the current one.
 
-**Вклад:** состав предложений с обоснованными границами.
+**Contribution:** a composition of offers with justified boundaries.
 
-**Проверка и ограничения:** уровни должны выражать разные задачи или условия использования. Искусственное изъятие необходимой части может сделать базовое предложение непригодным.
+**Checks and limits:** tiers must express different tasks or conditions of use. Artificially removing a necessary part can make the base offer unfit.
 
-**Пример:** самостоятельная программа; программа с внедрением; постоянно выполняемая услуга. У них разная ответственность продавца.
+**Example:** a self-service program; a program with implementation; a continuously performed service. Each carries a different seller responsibility.
 
-## M07. Анализ активов и коммерческих прав
+## M07. Analysis of assets and commercial rights
 
-**Основание:** повторное использование профессионального результата и анализ доступных способов предоставления.
+**Basis:** reuse of a professional result and analysis of the available means of provision.
 
-**Когда:** проект уже создаёт технологию, метод, материалы, данные или доступ, полезные другим сторонам.
+**When:** the project already creates technology, a method, materials, data or access useful to other parties.
 
-**Нужно:** активы, происхождение, действующие обязательства, права, затраты превращения в самостоятельный продукт.
+**Needs:** assets, their origin, current obligations, rights, and the costs of turning them into a standalone product.
 
-**Процедура:** (1) выделить актив; (2) установить самостоятельную задачу получателя; (3) проверить возможность предоставления нужных прав; (4) определить форму поставки и обновления; (5) оценить подготовку, поддержку и канал; (6) собрать предложение и сравнить с основным использованием актива.
+**Procedure:** (1) isolate the asset; (2) establish the recipient's standalone task; (3) check whether the necessary rights can be granted; (4) define the form of delivery and updates; (5) assess preparation, support and channel; (6) assemble the offer and compare it with the asset's primary use.
 
-**Вклад:** лицензирование, самостоятельный продукт, встраивание или партнёрская конструкция.
+**Contribution:** licensing, a standalone product, embedding or a partnership construction.
 
-**Проверка и ограничения:** внутренний инструмент может требовать значительной доработки. Доступность данных не подтверждает возможность их перепродажи или бессрочного хранения. Неизвестные условия источника сохраняются как зависимость.
+**Checks and limits:** an internal tool may require substantial further work. Availability of data does not confirm that it may be resold or stored indefinitely. Unknown terms of the source are retained as a dependency.
 
-**Пример:** выделить повторяемую часть заказной разработки в продукт, сохранив права и обязательства перед исходным заказчиком.
+**Example:** turn the repeatable part of custom development into a product, preserving rights and obligations towards the original client.

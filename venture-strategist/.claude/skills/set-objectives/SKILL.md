@@ -41,7 +41,7 @@ Record sources, exact owner quotes and calculation premises in the relevant tabl
 | Unattributed owner target | "owner-set" without a quote | Add the passage, or change status to proposed |
 | Too many objectives | Objectives that never change a decision | Remove or turn into a guard |
 
-Run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {material}` for structure, statuses and quotes.
+Run `python3 .group/tools/check.py venture/{v}/strategy --owner-material {material}` for structure, statuses and quotes.
 
 ## Recovery
 

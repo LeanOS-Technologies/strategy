@@ -4,7 +4,7 @@ Each invariant states a required property, its observable violation, its status 
 
 Status: **Enforced**, invalid construction or transition is prevented within the stated boundary; **Verified**, the stated check establishes the property under relevant premises; **Assumed**, correctness depends on a named condition not established here. These are verification statuses, not labels required on the worker's prose.
 
-Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/offer-catalogue.md` and the same paths under `_candidate/`), supporting monetization candidates, evidence and requested standalone results within PROFILE authority; `T` = scratch scope; `U` = none. `RM`, `OFR`, `PRC`, `RUL` are the exchange, offer, price and rule records; `unit(x)` is the charging unit token of a record; `check` is `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` on the working view; `commercial` is `python3 workers/strategy/.group/tools/commercial.py`.
+Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/offer-catalogue.md` and the same paths under `_candidate/`), supporting monetization candidates, evidence and requested standalone results within PROFILE authority; `T` = scratch scope; `U` = none. `RM`, `OFR`, `PRC`, `RUL` are the exchange, offer, price and rule records; `unit(x)` is the charging unit token of a record; `check` is `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` on the working view; `commercial` is `python3 .group/tools/commercial.py`.
 
 ## Domain invariants and laws
 
@@ -168,7 +168,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified for canonical documents and regenerated views; generated prose is retained with its inputs.
 
-**Verification.** Class: structural and computational. Method: treat the owned Markdown as canonical, retain the selected candidate and consumed revisions, for definition changes regenerate the group view with `workers/strategy/.group/tools/view.py` and compare using `--check`. Inspect source relationships for any generated material; exact replay is asserted only for a checked deterministic operation. Evidence: candidate, Built from, work-result and view check output. Correction owner: offer-designer's generating operation or canonical source.
+**Verification.** Class: structural and computational. Method: treat the owned Markdown as canonical, retain the selected candidate and consumed revisions, for definition changes regenerate the group view with `.group/tools/view.py` and compare using `--check`. Inspect source relationships for any generated material; exact replay is asserted only for a checked deterministic operation. Evidence: candidate, Built from, work-result and view check output. Correction owner: offer-designer's generating operation or canonical source.
 
 ### C4 Faithful intent and factual accuracy
 
@@ -188,7 +188,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified by executor checks, tool results and specialist review of the selected route.
 
-**Verification.** Class: structural, computational and specialist evaluation. Method: resolve PROFILE executors and required dependencies; run the selected worker tool checks and, for Strategy documents, `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy`. Inspect an obtainable-input case and an independent-work continuation. Confirm that substitutions preserve the consuming interface and that specialist choices use their declared methods. Evidence: command results and the work-result's actual resolution and continuation. Correction owner: the responsible operation, method or dependency.
+**Verification.** Class: structural, computational and specialist evaluation. Method: resolve PROFILE executors and required dependencies; run the selected worker tool checks and, for Strategy documents, `python3 .group/tools/check.py venture/{v}/strategy`. Inspect an obtainable-input case and an independent-work continuation. Confirm that substitutions preserve the consuming interface and that specialist choices use their declared methods. Evidence: command results and the work-result's actual resolution and continuation. Correction owner: the responsible operation, method or dependency.
 
 ### C6 Authorised and confirmed effects
 

@@ -3,21 +3,21 @@ name: test-hypothesis
 description: Design a monetization test or interpret observations against the specified offer, cohort and decision criterion.
 ---
 
-# S07. Разработать и провести проверку гипотезы
+# S07. Design and conduct a hypothesis test
 
-**Преобразование:** существенное неизвестное → выполнимая проверка → наблюдения и обновлённый вывод, если исполнение входит в задачу.
+**Transformation:** a material unknown → an executable test → observations and an updated conclusion, if execution is part of the task.
 
-**Вход:** гипотеза, кандидат, доступная аудитория или канал, ограничения, полномочия и ресурсы.
+**Input:** hypothesis, candidate, available audience or channel, constraints, authority and resources.
 
-**Работа:** определить, какое утверждение проверяем; выбрать наблюдаемое поведение, материал, предложение и способ набора участников; задать критерий интерпретации до наблюдения. Подготовить прототип, демонстрационный результат, условия пилота или предложение. Передать внешние действия уполномоченному исполнителю; сохранить фактические наблюдения, отказы, возвраты и повторное использование. Обновить вывод в пределах опыта.
+**Work:** determine which claim is being tested; choose the observable behaviour, material, offer and participant recruitment method; set the interpretation criterion before observation. Prepare a prototype, a demonstration result, pilot terms or an offer. Hand external actions to the authorized executor; keep the actual observations, refusals, refunds and repeat use. Update the conclusion within the limits of the experiment.
 
-**Выход:** C3 в статусе подготовленного или проведённого опыта; затронутые C1/C2 получают новую редакцию.
+**Output:** C3 with the status of a prepared or conducted experiment; the affected C1/C2 receive a new revision.
 
-**Готовность:** подготовленный опыт можно исполнить без изобретения его главных условий; проведённый опыт имеет наблюдения, ограничения и практический вывод. Эти уровни завершения различаются.
+**Readiness:** a prepared experiment can be executed without inventing its main conditions; a conducted experiment has observations, limitations and a practical conclusion. These completion levels are distinct.
 
-**Диагностика:** список пожеланий назван проверкой спроса; нет показателя отказа; платный пилот обещает другое, чем будущий продукт; интерес друзей обобщён на рынок; сравнение разных цен смешано с изменением канала и состава.
+**Diagnostics:** a wish list called a demand test; no refusal measure; a paid pilot promises something different from the future product; friends' interest generalized to the market; a comparison of different prices mixed with a change of channel and composition.
 
-## Исполнение и интерфейс
+## Execution and interface
 
 Contracts: [experiment](../../../../.group/contracts/experiment.md), [construction](../../../../.group/contracts/construction.md), [rationale](../../../../.group/contracts/rationale.md). Accept the necessary meaning in plain text or compatible published material; no prior skill or worker must run. Before updating an owned result, record its exact current revision; creation confirms absence. Inputs and accepted direction keep their authority.
 
@@ -37,20 +37,20 @@ Identify the actor, job and real alternative. Use [price response and friction](
 
 For monitoring software, distinguish selling a tool, producing reports and granting client-use rights. Changes alter delivery, costs, rights and buyer work; they are not three names for a subscription. Unknown connection usability prompts a runnable connection/purchase test. A narrow billing fix uses pricing and repair alone, preserving approved wording and all unrelated terms.
 
-## M13. Проектирование и интерпретация проверки
+## M13. Designing and interpreting a test
 
-**Основание:** проверка гипотез наблюдаемым поведением; различение описательного и причинного вывода.
+**Basis:** testing hypotheses through observed behaviour; distinguishing descriptive from causal inference.
 
-**Когда:** существенная неизвестность меняет решение.
+**When:** a material unknown changes the decision.
 
-**Нужно:** конкретное утверждение, доступные участники, возможное предложение и ресурсы опыта.
+**Needs:** a specific claim, available participants, a possible offer and experiment resources.
 
-**Процедура:** (1) сформулировать гипотезу; (2) определить альтернативное объяснение; (3) выбрать наблюдение, способное изменить решение; (4) подготовить материал и условия; (5) установить критерий и предел опыта; (6) получить наблюдения при полномочиях; (7) учесть отказы, возвраты, нагрузку и ограничения; (8) обновить вывод.
+**Procedure:** (1) formulate the hypothesis; (2) identify an alternative explanation; (3) choose an observation capable of changing the decision; (4) prepare the material and conditions; (5) set the criterion and the limit of the experiment; (6) obtain observations under authority; (7) account for refusals, refunds, load and constraints; (8) update the conclusion.
 
-**Для сравнения:** по возможности удержать предложение и аудиторию сопоставимыми; при достаточном потоке использовать подходящее распределение условий. Без этого описать результат как наблюдение соответствующей группы, сохранив смешивающие факторы.
+**For comparison:** where possible, keep the offer and audience comparable; with sufficient flow, use a suitable assignment of conditions. Without this, describe the result as an observation of the corresponding group, retaining the confounding factors.
 
-**Вклад:** C3 и обновлённые основания решения.
+**Contribution:** C3 and updated grounds for the decision.
 
-**Проверка и ограничения:** размер и состав выборки определяются задачей; универсального числа «10 покупателей доказывают рынок» нет. Малый платный пилот может подтвердить конкретную покупку и исполнение, оставляя неизвестными масштабирование, удержание и стоимость привлечения.
+**Checks and limits:** sample size and composition are determined by the task; there is no universal number such as "10 buyers prove the market". A small paid pilot can confirm a specific purchase and its fulfilment, while leaving scaling, retention and acquisition cost unknown.
 
-**Пример:** предложить конкретный отчёт за конкретную цену и наблюдать оплату, применение результата и повторный заказ; не заменять это вопросом «вам интересно?».
+**Example:** offer a specific report at a specific price and observe payment, application of the result and a repeat order; do not replace this with the question "are you interested?".

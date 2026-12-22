@@ -83,7 +83,7 @@ The narrower frame serves the first purchase. The category gives Meaning a profe
 | Interpretation as fact | A buyer reading without a label | Label `[hypothesis]`; name the test |
 | Frame defended by default: an existing frame chosen without developing the category option | Comparison omits a meaningful category | Develop its distinction, plausible members and adoption path; compare and choose |
 
-From the worker root run `python3 workers/strategy/positioning-strategist/tools/positioning.py check venture/{v}/strategy/_candidate/differentiation.md --positioning venture/{v}/strategy/_candidate/positioning-decision.md --offers venture/{v}/strategy/offer-catalogue.md` and `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`. Review each `review` finding against the wording; correct each error.
+From the worker root run `python3 positioning-strategist/tools/positioning.py check venture/{v}/strategy/_candidate/differentiation.md --positioning venture/{v}/strategy/_candidate/positioning-decision.md --offers venture/{v}/strategy/offer-catalogue.md` and `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}`. Review each `review` finding against the wording; correct each error.
 
 ## Output
 

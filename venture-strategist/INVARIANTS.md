@@ -4,7 +4,7 @@ Each invariant states a required property, its observable violation, its status 
 
 Status: **Enforced**, invalid construction or transition is prevented within the stated boundary; **Verified**, the stated check establishes the property under relevant premises; **Assumed**, correctness depends on a named condition not established here. These are verification statuses, not labels required on the worker's prose.
 
-Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/*.md}` and the same under `_candidate/`); `T` = scratch scope; `U` = none. `V` = venture-definition; `O` = objectives; `B` = bet-portfolio; `F` = focus-plan; `R` = strategy-review; `M` = owner material; `check` = `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material M`; `ready` = `python3 workers/strategy/venture-strategist/tools/focus.py ready`.
+Notation: `D` = the owned document paths and their candidates (`venture/{v}/strategy/{venture.md, objectives.md, bet-portfolio.md, focus-plan.md, strategy-review/*.md}` and the same under `_candidate/`); `T` = scratch scope; `U` = none. `V` = venture-definition; `O` = objectives; `B` = bet-portfolio; `F` = focus-plan; `R` = strategy-review; `M` = owner material; `check` = `python3 .group/tools/check.py venture/{v}/strategy --owner-material M`; `ready` = `python3 venture-strategist/tools/focus.py ready`.
 
 ## Domain invariants and laws
 
@@ -150,7 +150,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified for canonical documents and regenerated views; generated prose is retained with its inputs.
 
-**Verification.** Class: structural and computational. Method: treat the owned Markdown as canonical, retain the selected candidate and consumed revisions, regenerate the group view with `workers/strategy/.group/tools/view.py` and compare using `--check`. Inspect source relationships for any generated material; exact replay is asserted only for a checked deterministic operation. Evidence: candidate, Built from, work-result and view check output. Correction owner: venture-strategist's generating operation or canonical source.
+**Verification.** Class: structural and computational. Method: treat the owned Markdown as canonical, retain the selected candidate and consumed revisions, regenerate the group view with `.group/tools/view.py` and compare using `--check`. Inspect source relationships for any generated material; exact replay is asserted only for a checked deterministic operation. Evidence: candidate, Built from, work-result and view check output. Correction owner: venture-strategist's generating operation or canonical source.
 
 ### C4 Faithful intent and factual accuracy
 
@@ -170,7 +170,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified by executor checks, tool results and specialist review of the selected route.
 
-**Verification.** Class: structural, computational and specialist evaluation. Method: resolve PROFILE executors and required dependencies; run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy` and the selected worker tool checks. Inspect an obtainable-input case and an independent-work continuation. Confirm that substitutions preserve the consuming interface and that specialist choices use their declared methods. Evidence: command results and the work-result's actual resolution and continuation. Correction owner: the responsible operation, method or dependency.
+**Verification.** Class: structural, computational and specialist evaluation. Method: resolve PROFILE executors and required dependencies; run `python3 .group/tools/check.py venture/{v}/strategy` and the selected worker tool checks. Inspect an obtainable-input case and an independent-work continuation. Confirm that substitutions preserve the consuming interface and that specialist choices use their declared methods. Evidence: command results and the work-result's actual resolution and continuation. Correction owner: the responsible operation, method or dependency.
 
 ### C6 Authorised and confirmed effects
 

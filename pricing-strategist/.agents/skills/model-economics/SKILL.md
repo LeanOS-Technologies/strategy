@@ -3,23 +3,23 @@ name: model-economics
 description: Calculate tariffs, credits, contribution, cash flows, sensitivity and break-even for an explicit offer revision.
 ---
 
-# S05. Установить экономику и границы жизнеспособности
+# S05. Establish the economics and the limits of viability
 
-**Преобразование:** конструкция и параметры → расчёт результата, движения денег, чувствительности и условий пригодности.
+**Transformation:** construction and parameters → calculation of the result, cash movement, sensitivity and fitness conditions.
 
-**Вход:** C1, расходы, нагрузка, продажи, сроки, ресурсы и существенные неизвестности.
+**Input:** C1, costs, load, sales, timing, resources and material unknowns.
 
-**Работа:** определить единицу анализа и горизонт; разделить индивидуальные и общие расходы, производство и эксплуатацию, продажи и обслуживание. Рассчитать фактические данные и сценарии; проверить длительное использование, бесплатную нагрузку, общие ресурсы и будущие обязательства. Найти пороги безубыточности и параметры, способные изменить вывод.
+**Work:** define the unit of analysis and the horizon; separate individual and shared costs, production and operation, sales and servicing. Calculate actual data and scenarios; check long-term use, free load, shared resources and future obligations. Find the break-even thresholds and the parameters capable of changing the conclusion.
 
-**Выход:** экономическая часть C2 с формулами, входами, источниками, сценариями и границами вывода.
+**Output:** the economic part of C2 with formulas, inputs, sources, scenarios and the limits of the conclusion.
 
-**Готовность:** расчёт воспроизводим; доход и затраты не задвоены; неизвестные не скрыты средними значениями; понятны условия, при которых конструкция перестаёт работать.
+**Readiness:** the calculation is reproducible; revenue and costs are not double-counted; unknowns are not hidden behind averages; the conditions under which the construction stops working are clear.
 
-**Диагностика:** разовая выручка названа прибылью; неучтённые бесплатные пользователи; CAC равен нулю из-за наличия аудитории; бессрочное обязательство оценено на удобном коротком сроке.
+**Diagnostics:** one-off revenue called profit; free users not accounted for; CAC set to zero because an audience exists; an indefinite obligation valued over a conveniently short term.
 
 For one bill, credit balance or break-even question, run only that operation on its supplied inputs. Use a timeline for period results and sensitivity for comparable scenarios.
 
-## Исполнение и интерфейс
+## Execution and interface
 
 Contracts: [rationale](../../../../.group/contracts/rationale.md). Accept the necessary meaning in plain text or compatible published material; no prior skill or worker must run. Before updating an owned result, record its exact current revision; creation confirms absence. Inputs and accepted direction keep their authority.
 

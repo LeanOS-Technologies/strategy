@@ -3,21 +3,21 @@ name: develop-alternatives
 description: Develop and compare ways to earn revenue by varying the payer, rights, work or purchase event.
 ---
 
-# S02. Обнаружить и разработать альтернативные конструкции
+# S02. Discover and develop alternative constructions
 
-**Преобразование:** возможности проекта и задача покупателя → содержательно различные варианты обмена.
+**Transformation:** the project's capabilities and the buyer's task → substantively different exchange variants.
 
-**Вход:** результаты исследования либо эквивалентные сведения; активы и ограничения; существующее предложение при наличии.
+**Input:** research results or equivalent information; assets and constraints; the existing offer, if any.
 
-**Работа:** разложить создание ценности; изменить границы продукта, предмет продажи, плательщика, исполнителя и носителя затрат; исследовать аналогии; собрать ограниченный набор вариантов. Для каждого описать механизм дохода и необходимое изменение продукта. Сохранить перспективные условные варианты и объяснить исключения.
+**Work:** decompose value creation; vary the product boundaries, the subject of sale, the payer, the executor and the cost bearer; explore analogies; assemble a limited set of variants. For each, describe the revenue mechanism and the necessary product change. Keep promising conditional variants and explain exclusions.
 
-**Выход:** несколько C1 на уровне проработанных гипотез, связанные сравнением в C2.
+**Output:** several C1 at the level of developed hypotheses, linked by a comparison in C2.
 
-**Готовность:** варианты выражают разные экономические гипотезы; нет смысловых дублей; понятны условия, которые могут изменить их пригодность. Не требуется искусственно заполнять заданное число идей.
+**Readiness:** the variants express different economic hypotheses; there are no duplicates in meaning; the conditions that could change their fitness are clear. There is no need to artificially fill a set number of ideas.
 
-**Диагностика:** три названия одной подписки; копирование отраслевого стандарта без проверки; случайная комбинация всех осей; перенос расходов без проверки пути к результату.
+**Diagnostics:** three names for one subscription; copying an industry standard without checking; a random combination of all axes; shifting costs without checking the path to the result.
 
-## Исполнение и интерфейс
+## Execution and interface
 
 Contracts: [construction](../../../../.group/contracts/construction.md), [rationale](../../../../.group/contracts/rationale.md). Accept the necessary meaning in plain text or compatible published material; no prior skill or worker must run. Before updating an owned result, record its exact current revision; creation confirms absence. Inputs and accepted direction keep their authority.
 

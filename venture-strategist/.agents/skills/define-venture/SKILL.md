@@ -45,7 +45,7 @@ Record sources, exact owner quotes and calculation premises in the relevant tabl
 | Invented attribution | A statement labelled owner with no quote, or a quote not in the material | Quote the actual passage or relabel as `[proposed]` |
 | Parts without a whole | Sections list offerings that never connect | Name the connection or report that the parts form separate businesses, as a finding for the owner |
 
-Then run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {material}`; it checks structure, labels and quotes, not meaning. Do the restatement test yourself and record it in the work-result as self-review.
+Then run `python3 .group/tools/check.py venture/{v}/strategy --owner-material {material}`; it checks structure, labels and quotes, not meaning. Do the restatement test yourself and record it in the work-result as self-review.
 
 ## Recovery
 

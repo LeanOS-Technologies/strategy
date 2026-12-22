@@ -1,21 +1,21 @@
-# C4. Изменение монетизации
+# C4. Monetization change
 
-**Значение:** согласованное изменение коммерческой конструкции и переходного состояния.
+**Meaning:** an agreed change to the commercial construction and its transition state.
 
-**Назначение:** применить новое предложение без потери необходимых прав, обязательств и управляемости исполнения.
+**Purpose:** to apply a new offer without losing necessary rights, obligations or control over execution.
 
-**Обязательные свойства:**
+**Required properties:**
 
-1. Исходная и целевая редакции; причина изменения.
-2. Затронутые предложения, участники и обязательства.
-3. Различие условий новых и существующих покупок, если оно существенно.
-4. Дата или условие применения; остатки, продления, завершение и переходные правила.
-5. Необходимые изменения предоставления, учёта, тарифа и оплаты.
-6. Ответственные и полномочия.
-7. Критерии наблюдения результата и исправления дефектов.
-8. Фактический статус: подготовлено, применено в указанной области или требуется конкретное внешнее действие.
+1. Source and target revisions; reason for the change.
+2. Affected offers, participants and obligations.
+3. Difference between the terms of new and existing purchases, where material.
+4. Date or condition of application; remaining balances, renewals, termination and transition rules.
+5. Required changes to delivery, accounting, tariff and payment.
+6. Responsible parties and authority.
+7. Criteria for observing the result and correcting defects.
+8. Actual status: prepared, applied within the stated scope, or a specific external action is required.
 
-**Готовность:** переход можно выполнить по определённым правилам; новая конструкция связана с обновлённой экономикой; уже возникшие права и платежи учтены.
+**Readiness:** the transition can be carried out under defined rules; the new construction is linked to the updated economics; rights and payments that have already arisen are accounted for.
 
 ## Identity, consumer reliance and acceptance
 

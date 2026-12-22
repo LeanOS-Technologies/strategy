@@ -146,9 +146,9 @@ Input roles and their acting sources are published once in [the group source bin
 
 | Operation / contributing skills | Read roles when consumed | Owned result and placement | Next work and return owner |
 | --- | --- | --- | --- |
-| `segment-market` | `intent`, `market`, `research`, `product`, `exchange` | `segments` → `venture/{v}/strategy/segments.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
-| `choose-targets` | `intent`, `market`, `research`, `product`, `exchange` | `target-segments` → `venture/{v}/strategy/target-segments.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
-| `prioritize-opportunities` | `intent`, `market`, `research`, `product`, `exchange` | `opportunities` → `venture/{v}/strategy/opportunities.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `segment-market` | `intent`, `market`, `research`, `product`, `exchange` | `segments` → `venture/{v}/strategy/segments.md`; a candidate uses the same relative path in `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `choose-targets` | `intent`, `market`, `research`, `product`, `exchange` | `target-segments` → `venture/{v}/strategy/target-segments.md`; a candidate uses the same relative path in `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `prioritize-opportunities` | `intent`, `market`, `research`, `product`, `exchange` | `opportunities` → `venture/{v}/strategy/opportunities.md`; a candidate uses the same relative path in `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
 
 
 ## Owned types
@@ -172,12 +172,12 @@ Composition: segment-market → choose-targets → prioritize-opportunities, eac
 
 | Capability | Invocation | Runtime / dependencies | Input → output | Effects / errors / confirmation |
 | --- | --- | --- | --- | --- |
-| `tools/market.py estimate` | `python3 workers/strategy/market-strategist/tools/market.py estimate FACTORS.csv [--json]` | Python 3.11 stdlib | CSV `factor,low,base,high,unit,basis` → low/base/high and unit, or `unknown` with missing factors | Read-only, deterministic, safe to repeat; exit 0 with a result (including unknown), 2 on invalid input |
-| `tools/market.py score` | `python3 workers/strategy/market-strategist/tools/market.py score OPTIONS.csv --scale MIN-MAX --weights c=w,… [--json]` | Python 3.11 stdlib | CSV `option,{criteria…}[,basis]` → totals, ranking, reversal condition | Read-only, deterministic; exit 2 on off-scale scores or weights not matching criteria |
-| `tools/market.py qualify` | `python3 workers/strategy/market-strategist/tools/market.py qualify TARGET_SEGMENTS.md PROSPECT.json --target TGT-n [--json]` | Python 3.11 stdlib; `../.group/tools/strategy_docs.py` | Prospect JSON maps rule ids to true, false or null (missing = null) → qualified / disqualified / unknown with failing and unknown rules and their treatment | Read-only, deterministic; exit 2 when no rule applies or a value is invalid |
-| Group check | `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 stdlib | Working view → findings by rule | Read-only; exit 1 on errors |
+| `tools/market.py estimate` | `python3 market-strategist/tools/market.py estimate FACTORS.csv [--json]` | Python 3.11 stdlib | CSV `factor,low,base,high,unit,basis` → low/base/high and unit, or `unknown` with missing factors | Read-only, deterministic, safe to repeat; exit 0 with a result (including unknown), 2 on invalid input |
+| `tools/market.py score` | `python3 market-strategist/tools/market.py score OPTIONS.csv --scale MIN-MAX --weights c=w,… [--json]` | Python 3.11 stdlib | CSV `option,{criteria…}[,basis]` → totals, ranking, reversal condition | Read-only, deterministic; exit 2 on off-scale scores or weights not matching criteria |
+| `tools/market.py qualify` | `python3 market-strategist/tools/market.py qualify TARGET_SEGMENTS.md PROSPECT.json --target TGT-n [--json]` | Python 3.11 stdlib; `../.group/tools/strategy_docs.py` | Prospect JSON maps rule ids to true, false or null (missing = null) → qualified / disqualified / unknown with failing and unknown rules and their treatment | Read-only, deterministic; exit 2 when no rule applies or a value is invalid |
+| Group check | `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 stdlib | Working view → findings by rule | Read-only; exit 1 on errors |
 
-Tests: `python3 -m unittest discover -s workers/strategy/market-strategist/tools -p 'test_*.py'`.
+Tests: `python3 -m unittest discover -s market-strategist/tools -p 'test_*.py'`.
 
 ## Verification
 

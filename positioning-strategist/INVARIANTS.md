@@ -19,7 +19,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 **Verification.**
 
 - Class: structural and computational; specialist evaluation.
-- Target and method: `python3 workers/strategy/positioning-strategist/tools/positioning.py check venture/{v}/strategy/_candidate/differentiation.md`; `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy` (rule REF). Specialist review asks, for each alternative, why this target would choose it, and for the leading advantage, which customer outcome changes and for whom.
+- Target and method: `python3 positioning-strategist/tools/positioning.py check venture/{v}/strategy/_candidate/differentiation.md`; `python3 .group/tools/check.py venture/{v}/strategy` (rule REF). Specialist review asks, for each alternative, why this target would choose it, and for the leading advantage, which customer outcome changes and for whom.
 - Acceptance: no error findings; every alternative traceable to an observation, a quoted owner passage or the stated situation; the leading value names its best-fit customer.
 - Evidence: command output and the review note in the request's work-result.
 - Correction owner: define-differentiation; choose-targets and choose-frame recheck.
@@ -35,7 +35,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 **Verification.**
 
 - Class: computational; specialist evaluation.
-- Target and method: `python3 workers/strategy/positioning-strategist/tools/positioning.py check …/differentiation.md --positioning …/positioning-decision.md --offers …/offer-catalogue.md`; review each `review` finding against the wording of the frame and offer.
+- Target and method: `python3 positioning-strategist/tools/positioning.py check …/differentiation.md --positioning …/positioning-decision.md --offers …/offer-catalogue.md`; review each `review` finding against the wording of the frame and offer.
 - Acceptance: no errors; each review finding resolved as planned-and-stated-as-planned, or corrected.
 - Evidence: command output; review dispositions in the work-result.
 - Correction owner: the skill that wrote the status; offer-designer for offers; venture-strategist (define-venture) for the venture-definition.
@@ -150,7 +150,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified for canonical documents and regenerated views; generated prose is retained with its inputs.
 
-**Verification.** Class: structural and computational. Method: treat the owned Markdown as canonical, retain the selected candidate and consumed revisions, regenerate the group view with `workers/strategy/.group/tools/view.py` and compare using `--check`. Inspect source relationships for any generated material; exact replay is asserted only for a checked deterministic operation. Evidence: candidate, Built from, work-result and view check output. Correction owner: positioning-strategist's generating operation or canonical source.
+**Verification.** Class: structural and computational. Method: treat the owned Markdown as canonical, retain the selected candidate and consumed revisions, regenerate the group view with `.group/tools/view.py` and compare using `--check`. Inspect source relationships for any generated material; exact replay is asserted only for a checked deterministic operation. Evidence: candidate, Built from, work-result and view check output. Correction owner: positioning-strategist's generating operation or canonical source.
 
 ### C4 Faithful intent and factual accuracy
 
@@ -170,7 +170,7 @@ Notation: `D` = the owned document paths and their candidates (`venture/{v}/stra
 
 **Status.** Verified by executor checks, tool results and specialist review of the selected route.
 
-**Verification.** Class: structural, computational and specialist evaluation. Method: resolve PROFILE executors and required dependencies; run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy` and the selected worker tool checks. Inspect an obtainable-input case and an independent-work continuation. Confirm that substitutions preserve the consuming interface and that specialist choices use their declared methods. Evidence: command results and the work-result's actual resolution and continuation. Correction owner: the responsible operation, method or dependency.
+**Verification.** Class: structural, computational and specialist evaluation. Method: resolve PROFILE executors and required dependencies; run `python3 .group/tools/check.py venture/{v}/strategy` and the selected worker tool checks. Inspect an obtainable-input case and an independent-work continuation. Confirm that substitutions preserve the consuming interface and that specialist choices use their declared methods. Evidence: command results and the work-result's actual resolution and continuation. Correction owner: the responsible operation, method or dependency.
 
 ### C6 Authorised and confirmed effects
 

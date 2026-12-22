@@ -1,23 +1,23 @@
-# C2. Обоснование монетизации
+# C2. Monetization rationale
 
-**Значение:** профессиональное основание понимания, сравнения или выбора конструкции.
+**Meaning:** the professional basis for understanding, comparing or choosing a construction.
 
-**Назначение:** дать владельцу возможность оценить вывод, его экономический смысл и пределы.
+**Purpose:** to enable the owner to assess the conclusion, its economic meaning and its limits.
 
-**Обязательные свойства:**
+**Required properties:**
 
-1. Вопрос, цель и рассматриваемая область.
-2. Исходные сведения с различением фактов, оценок, решений и гипотез.
-3. Содержательные альтернативы, если задача требует выбора; при узкой задаче — причина достаточности выбранной области.
-4. Механизм создания ценности и получения дохода.
-5. Экономика в нужной задаче глубине: единица анализа, горизонт, формулы, входы, источники, расходы и обязательства.
-6. Существенные сценарии и условия, меняющие вывод.
-7. Вывод или рекомендация с объяснением компромиссов и исключений.
-8. Неизвестности и доступный способ проверить решающую гипотезу.
+1. Question, goal and scope under consideration.
+2. Source information, distinguishing facts, estimates, decisions and hypotheses.
+3. Substantive alternatives where the task requires a choice; for a narrow task, the reason the chosen scope is sufficient.
+4. Mechanism of value creation and revenue capture.
+5. Economics at the depth the task requires: unit of analysis, horizon, formulas, inputs, sources, costs and obligations.
+6. Material scenarios and conditions that change the conclusion.
+7. Conclusion or recommendation, explaining tradeoffs and exceptions.
+8. Unknowns and an available way to test the decisive hypothesis.
 
-**Согласованность:** расчёт относится к точной редакции предложения; единицы и периоды согласованы; общие расходы не задвоены; цифры примера не выдаются за рыночные наблюдения.
+**Consistency:** the calculation refers to the exact revision of the offer; units and periods are consistent; shared costs are not double-counted; example figures are not presented as market observations.
 
-**Готовность:** потребитель способен проверить ход расчёта, понять основание рекомендации и назвать условие, которое её изменит. Объём доказательств соответствует силе утверждения.
+**Readiness:** the consumer can check the course of the calculation, understand the basis of the recommendation and name the condition that would change it. The amount of evidence matches the strength of the claim.
 
 ## Identity, consumer reliance and acceptance
 

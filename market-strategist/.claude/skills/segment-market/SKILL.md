@@ -62,7 +62,7 @@ For each segment, fill the commercial profile from sources:
 
 - **Demand and value:** the indications relevant to this decision. Put the source of reported or observed demand in Basis; put the reasoning and strengthening action for an inferred need there.
 - **Reach and purchasing:** the channel, the decision-maker and the buying path ([commercial accessibility and target choice](../../../knowledge/commercial-accessibility-and-target-choice.md), the accessibility chain). Name the link most likely to bind.
-- **Size:** a range from grounded factors, run through `python3 workers/strategy/market-strategist/tools/market.py estimate FACTORS.csv`, or `unknown`, or `n/a: {reason}` when the decision does not depend on it ([evidence-sensitive comparison](../../../knowledge/evidence-sensitive-comparison.md), "Estimates and ranges"). The tool returns `unknown` and names the missing factor when any factor lacks a basis; copy that result, never a guessed number.
+- **Size:** a range from grounded factors, run through `python3 market-strategist/tools/market.py estimate FACTORS.csv`, or `unknown`, or `n/a: {reason}` when the decision does not depend on it ([evidence-sensitive comparison](../../../knowledge/evidence-sensitive-comparison.md), "Estimates and ranges"). The tool returns `unknown` and names the missing factor when any factor lacks a basis; copy that result, never a guessed number.
 - **Delivery:** what serving the segment requires.
 
 ### 5. Test usability
@@ -81,7 +81,7 @@ Before delivering, check the document against these defects and correct at the s
 | Proposal attributed to a source | Basis attributes a construction to material that does not contain it | Record the proposal rationale in Basis and retain the candidate document's status (step 2) |
 | Unrecognisable segment | Criteria nobody outside the venture could apply | Observable indicator, or flagged for Evidence (step 5) |
 
-Then run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` from the repository root and resolve its errors at their source. A clean check establishes structure, references and quotes, not that the segmentation is good.
+Then run `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` from the repository root and resolve its errors at their source. A clean check establishes structure, references and quotes, not that the segmentation is good.
 
 ## Output
 

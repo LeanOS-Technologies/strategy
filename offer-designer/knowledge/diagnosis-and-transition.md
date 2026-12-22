@@ -2,34 +2,34 @@
 
 Current consumers: design-offers, repair-and-transition.
 
-## M14. Диагностика дефекта и замкнутая коррекция
+## M14. Defect diagnosis and closed-loop correction
 
-**Основание:** причинная локализация проблемы и проверка исправления относительно наблюдаемого критерия.
+**Basis:** causal localization of the problem and verification of the correction against an observable criterion.
 
-**Когда:** есть слабые продажи, отток, отрицательная экономика, непонятный счёт или повторяющиеся отказы.
+**When:** there are weak sales, churn, negative economics, an unclear bill or recurring refusals.
 
-**Нужно:** текущая конструкция, этапы поведения, обращения и затраты, история изменений.
+**Needs:** the current construction, behaviour stages, inquiries and costs, change history.
 
-**Процедура:** (1) определить симптом; (2) локализовать этап; (3) построить конкурирующие причины; (4) получить различающее наблюдение; (5) изменить принадлежащую причине часть; (6) проверить связанные обязательства и экономику; (7) сравнить по заранее определённому критерию; (8) завершить после устранения существенного дефекта либо указать оставшийся.
+**Procedure:** (1) identify the symptom; (2) localize the stage; (3) build competing causes; (4) obtain a discriminating observation; (5) change the part that owns the cause; (6) check the linked obligations and economics; (7) compare against a criterion defined in advance; (8) finish once the material defect is eliminated, or state the one that remains.
 
-**Вклад:** обоснованное исправление и проверка его эффекта.
+**Contribution:** a justified correction and verification of its effect.
 
-**Проверка и ограничения:** отказ от покупки может быть вызван доступом к аудитории, непонятной ценностью, доверием, переходом, составом или ценой. Автоматическое снижение цены не является диагностикой. Повторные колебания тарифов требуют пересмотра причинной модели.
+**Checks and limits:** a refusal to buy can be caused by access to the audience, unclear value, trust, the conversion step, the composition or the price. An automatic price cut is not diagnosis. Repeated tariff oscillation requires revising the causal model.
 
-**Пример:** если покупатели не завершают подключение собственного аккаунта, проверить настройку и требования к навыкам до пересмотра стоимости лицензии.
+**Example:** if buyers do not finish connecting their own account, check the setup and the skill requirements before revising the licence price.
 
-## M15. Проектирование перехода действующего бизнеса
+## M15. Designing the transition of an operating business
 
-**Основание:** согласованное изменение правил при сохранении действующих обязательств и управлении переходным состоянием.
+**Basis:** an agreed change of rules while preserving current obligations and managing the transition state.
 
-**Когда:** новая монетизация затрагивает существующих покупателей, остатки, права, продления или партнёров.
+**When:** new monetization affects existing buyers, remaining balances, rights, renewals or partners.
 
-**Нужно:** текущие и новые условия, группы покупателей, доступные полномочия, данные учёта и затронутые системы.
+**Needs:** current and new terms, buyer groups, available authority, accounting data and affected systems.
 
-**Процедура:** (1) определить затронутые группы и обязательства; (2) разделить условия новых и существующих покупок; (3) определить дату, переход, остатки и продления; (4) подготовить точные правила и материал информирования; (5) определить необходимые изменения учёта и оплаты; (6) применить разрешённые действия; (7) наблюдать экономику и покупательское поведение; (8) исправить конкретные дефекты.
+**Procedure:** (1) identify the affected groups and obligations; (2) separate the terms of new and existing purchases; (3) define the date, transition, remaining balances and renewals; (4) prepare the exact rules and communication material; (5) identify the required changes to accounting and payment; (6) apply the permitted actions; (7) observe the economics and buyer behaviour; (8) correct specific defects.
 
-**Вклад:** C4 с согласованным переходом.
+**Contribution:** C4 with an agreed transition.
 
-**Проверка и ограничения:** старое обязательство не исчезает из-за смены страницы цены. При неизвестных условиях существующего договора переход остаётся условным в затрагиваемой части. Откат возможен только с учётом уже возникших новых прав и платежей.
+**Checks and limits:** an old obligation does not disappear because the price page changed. When the terms of an existing agreement are unknown, the transition remains conditional in the affected part. A rollback is possible only by taking into account new rights and payments that have already arisen.
 
-**Пример:** новая цена действует на новые покупки, а условия продления существующих проверяются и задаются отдельно.
+**Example:** the new price applies to new purchases, while the renewal terms of existing ones are checked and set separately.

@@ -3,21 +3,21 @@ name: establish-basis
 description: Identify the buyer, payer, assets, constraints and unknowns behind a monetization decision.
 ---
 
-# S01. Установить основания монетизации
+# S01. Establish the basis for monetization
 
-**Преобразование:** разрозненные материалы и неизвестности → предметное описание задачи, участников, существующих альтернатив и коммерческих гипотез.
+**Transformation:** scattered materials and unknowns → a concrete description of the task, participants, existing alternatives and commercial hypotheses.
 
-**Вход:** назначение проекта, материалы, сведения о пользователях и текущих продажах, задача владельца.
+**Input:** the project's purpose, materials, information on users and current sales, the owner's task.
 
-**Работа:** восстановить путь покупателя к результату; разделить роли; определить, что существует, что предполагается и что требует разработки; установить важные ограничения и уже принятые решения. Исследовать конкретные случаи и доступные источники. Выявить расходы, ручные действия, барьеры и неудовлетворённые задачи.
+**Work:** reconstruct the buyer's path to the result; separate the roles; determine what exists, what is assumed and what requires development; establish important constraints and decisions already made. Investigate specific cases and available sources. Identify costs, manual actions, barriers and unmet tasks.
 
-**Выход:** начальная часть C2: основания, неизвестности, альтернативы и направления поиска.
+**Output:** the initial part of C2: grounds, unknowns, alternatives and directions of search.
 
-**Готовность:** можно объяснить, какую задачу исследуем, кто может платить, какие существенные факты имеются и от каких неизвестных зависит дальнейший выбор.
+**Readiness:** it is possible to explain which task is being investigated, who can pay, which material facts are available and which unknowns the further choice depends on.
 
-**Диагностика:** общая характеристика аудитории без конкретной задачи; выдуманный бюджет; смешение пользователя и плательщика; вывод о спросе из количества конкурентов.
+**Diagnostics:** a general description of the audience without a specific task; an invented budget; conflating user and payer; inferring demand from the number of competitors.
 
-## Исполнение и интерфейс
+## Execution and interface
 
 Contracts: [rationale](../../../../.group/contracts/rationale.md). Accept the necessary meaning in plain text or compatible published material; no prior skill or worker must run. Before updating an owned result, record its exact current revision; creation confirms absence. Inputs and accepted direction keep their authority.
 

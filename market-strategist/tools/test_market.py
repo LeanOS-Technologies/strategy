@@ -1,4 +1,4 @@
-"""Tests for market.py. Run: python3 -m unittest discover -s workers/strategy/market-strategist/tools -p 'test_*.py'"""
+"""Tests for market.py. Run: python3 -m unittest discover -s market-strategist/tools -p 'test_*.py'"""
 
 import json
 import sys

@@ -70,7 +70,7 @@ Let attractiveness lead: compare the value of the progress, venture fit and cont
 | Priority outside capability and horizon | First priority needs an unbuilt capability, no enabling work named | Step 3 |
 | Solution preference cited as demand | "Customers want X" sourced from the venture's own offer idea | Correct Basis and status; develop the action that tests the demand |
 
-Run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`; the REF rule checks every opportunity refers to a target.
+Run `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}`; the REF rule checks every opportunity refers to a target.
 
 ## Output
 

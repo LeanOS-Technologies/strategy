@@ -6,52 +6,66 @@
 
 ## Start
 
-You need Python 3.11 or later. From an empty folder or your venture’s folder, run:
+You need Python 3.11 or later and Codex or Claude Code, in a terminal or in VS Code.
+
+**1. Get the group.**
 
 ```sh
-git clone https://github.com/LeanOS-Technologies/strategy.git workers/strategy
-cd workers/strategy
+git clone https://github.com/LeanOS-Technologies/strategy.git
+cd strategy
 ```
 
-Start Codex (`codex`) or Claude Code (`claude`) here. In Cursor, open this folder and start an agent chat.
+**2. Start your agent in this folder.** Run `codex` or `claude`, or open the folder in VS Code and start the agent there. This folder is the agent: it reads [AGENTS.md](AGENTS.md) and brings in the specialists your request needs.
 
-Describe your business in the chat. For example:
+**3. Describe your business.** For example:
 
 > Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month.
 
-In our experience, Codex follows the worker instructions more consistently. Claude Code sometimes skips skills. With Claude Code, add this to your prompt:
+With Claude Code, add this line, because it sometimes skips skills:
 
 > Always invoke the relevant skills for each task and follow their full instructions.
 
-**For best results, use two agents.** Keep the first agent running in `workers/strategy/` and tell it:
+**4. Answer its questions and read the result.** The agent asks for your purpose, customers and offer, writes the first strategy documents and opens them as one HTML page for you to read and accept.
 
-> Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
-
-In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `workers/strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
-
-**Example output:**
+### Where everything is
 
 ```text
-venture/my-venture/strategy/
-├── result.html            ← opens when the run finishes
-└── _candidate/
-    ├── venture.md
-    ├── objectives.md
-    ├── segments.md
-    ├── target-segments.md
-    ├── opportunities.md
-    ├── differentiation.md
-    ├── positioning-decision.md
-    ├── revenue-model.md
-    ├── offer-catalogue.md
-    ├── price-book.md
-    ├── bet-portfolio.md
-    └── focus-plan.md
+strategy/                      ← start your agent here
+├── AGENTS.md                  ← what your agent reads first
+├── venture-strategist/        ← the six specialists
+├── market-strategist/
+├── positioning-strategist/
+├── revenue-designer/
+├── offer-designer/
+├── pricing-strategist/
+└── venture/                   ← your work, created on the first run
+    └── my-venture/strategy/
+        ├── result.html        ← the page you read
+        └── _candidate/        ← proposed documents, until you accept them
+            ├── venture.md
+            ├── objectives.md
+            ├── segments.md
+            ├── target-segments.md
+            ├── opportunities.md
+            ├── differentiation.md
+            ├── positioning-decision.md
+            ├── revenue-model.md
+            ├── offer-catalogue.md
+            ├── price-book.md
+            ├── bet-portfolio.md
+            └── focus-plan.md
 ```
 
----
+### For the best results, use two agents
 
-The workers ask for your purpose, customers and offer, then write the first strategy documents under `venture/my-venture/strategy/_candidate/` and open the HTML result for you to read and accept.
+One agent is enough to start. With two, one coordinates and reviews while the other does the specialist work.
+
+1. Tell the agent in `strategy/`:
+
+   > Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
+
+2. Open a second terminal in the specialist folder it names, such as `strategy/market-strategist/`, and start a fresh agent there.
+3. Paste the assignment. When it finishes, bring the result back to the coordinator, then start the next specialist with a fresh agent.
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).
@@ -106,10 +120,10 @@ Documents are Markdown files in your repository. Initial candidates live under `
 <details>
 <summary><strong>Check the documents</strong></summary>
 
-From your venture repository root:
+From the `strategy` folder:
 
 ```sh
-python3 workers/strategy/.group/tools/check.py venture/my-venture/strategy
+python3 .group/tools/check.py venture/my-venture/strategy
 ```
 
 The checker establishes its declared structural, reference, quantity and attribution properties. It does not replace specialist judgment or your acceptance.
@@ -131,10 +145,10 @@ The group prepares strategy and recommendations. Your business direction, accept
 <details>
 <summary><strong>Open the readable HTML result</strong></summary>
 
-Your agent opens it at the end of the first run. To rebuild it later, from your venture's folder:
+Your agent opens it at the end of the first run. To rebuild it later, from the `strategy` folder:
 
 ```sh
-python3 workers/strategy/.group/tools/result_html.py venture/my-venture/strategy --candidate --open
+python3 .group/tools/result_html.py venture/my-venture/strategy --candidate --open
 ```
 
 The reader is one self-contained HTML file with its data, styles, scripts and fonts; it opens locally without a server or internet connection. If no browser is available, the command keeps the file and prints its path. The reader does not accept a decision, upgrade evidence or publish anything.
@@ -142,9 +156,9 @@ The reader is one self-contained HTML file with its data, styles, scripts and fo
 </details>
 
 <details>
-<summary><strong>Generate the tool guide</strong></summary>
+<summary><strong>Open the tool guide</strong></summary>
 
-From `workers/strategy`, run `python3 .group/tools/view.py`; the guide is `.group/view/index.html`. It reads the saved definitions and runs no venture work.
+Open `.group/view/index.html` in your browser to see the specialists, documents and rules on one page. If you change the group, run `python3 .group/tools/view.py` to rebuild it.
 
 </details>
 

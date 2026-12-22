@@ -2,79 +2,79 @@
 
 Current consumers: set-prices, model-economics, test-hypothesis.
 
-## M08. Временная модель ценности, обязательств и денег
+## M08. Time model of value, obligations and money
 
-**Основание:** анализ последовательности предоставления, возникновения расходов, начисления дохода и движения денег.
+**Basis:** analysis of the sequence of delivery, incurrence of costs, accrual of revenue and movement of money.
 
-**Когда:** выбирается разовая продажа, регулярный платёж, предоплата или оплата по этапам.
+**When:** a choice is being made between a one-off sale, a recurring payment, prepayment or payment by milestones.
 
-**Нужно:** события получения пользы, работы, расходов, оплаты, продления и прекращения.
+**Needs:** the events of receiving benefit, work, costs, payment, renewal and termination.
 
-**Процедура:** (1) построить временную картину; (2) определить длительность обязательств; (3) сопоставить графики оплаты; (4) рассчитать длительное использование и отложенные расходы; (5) определить необходимое финансирование исполнения; (6) уточнить условия обновления и завершения.
+**Procedure:** (1) build the time picture; (2) determine the duration of obligations; (3) compare payment schedules; (4) calculate long-term use and deferred costs; (5) determine the financing needed for fulfilment; (6) refine the terms of updates and termination.
 
-**Вклад:** согласованный срок предоставления и платежей; денежная модель и границы долгих обязательств.
+**Contribution:** an agreed term of delivery and payments; a cash model and the limits of long obligations.
 
-**Проверка и ограничения:** предоплата улучшает начальный денежный поток, но не доказывает прибыльность. Для бессрочного обещания конечный горизонт является сценарием с явно оставшимся риском, а не доказательством покрытия всех будущих расходов.
+**Checks and limits:** prepayment improves the initial cash flow but does not prove profitability. For an indefinite promise, a finite horizon is a scenario with explicitly remaining risk, not proof that all future costs are covered.
 
-**Пример:** разовая лицензия на версию и отдельно приобретаемые обновления могут иметь другую экономику, чем размещённый сервис с бессрочной поддержкой.
+**Example:** a one-off licence for a version with separately purchased updates can have different economics from a hosted service with indefinite support.
 
-## M12. Сценарная экономика и поиск границ
+## M12. Scenario economics and finding boundaries
 
-**Основание:** расчёт результата на конечном горизонте, анализ чувствительности и порогов.
+**Basis:** calculation of the result over a finite horizon, sensitivity and threshold analysis.
 
-**Когда:** нужно установить, при каких условиях предложение жизнеспособно.
+**When:** it must be established under which conditions the offer is viable.
 
-**Нужно:** правила дохода и затрат, время, объёмы, фактические значения или явно заданные диапазоны.
+**Needs:** revenue and cost rules, timing, volumes, actual values or explicitly specified ranges.
 
-**Процедура:** (1) выбрать единицу анализа и горизонт; (2) собрать зависимости; (3) разделить факты, оценки и неизвестности; (4) рассчитать релевантные сценарии; (5) учесть совместные изменения параметров; (6) найти пороги; (7) определить параметры, меняющие выбор; (8) предложить конструктивные изменения или нужные наблюдения.
+**Procedure:** (1) choose the unit of analysis and the horizon; (2) assemble the dependencies; (3) separate facts, estimates and unknowns; (4) calculate the relevant scenarios; (5) account for joint changes of parameters; (6) find the thresholds; (7) identify the parameters that change the choice; (8) propose constructive changes or the observations needed.
 
-**Вклад:** экономика, пределы пригодности, необходимые изменения и приоритет исследования.
+**Contribution:** economics, limits of fitness, necessary changes and research priority.
 
-**Проверка и ограничения:** сценарии не получают вероятностей без основания. Проверка одной переменной может скрывать зависимость: рост использования способен одновременно увеличить расходы и поддержку. Общие статьи не учитываются дважды при суммировании потоков.
+**Checks and limits:** scenarios are not assigned probabilities without grounds. Testing one variable can hide a dependency: growth in use can simultaneously increase costs and support. Shared items are not counted twice when flows are summed.
 
-**Пример:** определить максимальную допустимую нагрузку при фиксированном тарифе и проверить, приемлем ли соответствующий лимит для покупателя.
+**Example:** determine the maximum acceptable load at a fixed tariff and check whether the corresponding limit is acceptable to the buyer.
 
-При сопоставлении сценариев одинаковая единица времени не означает одинаковый горизонт. Сопоставить полный упорядоченный список рассматриваемых периодов: один месяц и два месяца дают разные суммы даже при неизменной экономике каждого месяца. Методы S05 и S06 используют проверенный horizon из расчёта; несовпадающие окна сначала приводятся к явно выбранной общей области.
+When comparing scenarios, the same time unit does not mean the same horizon. Compare the full ordered list of the periods considered: one month and two months give different totals even when the economics of each month are unchanged. Methods S05 and S06 use the verified horizon from the calculation; non-matching windows are first brought to an explicitly chosen common scope.
 
 
-Математика описывает конкретную конструкцию и её предпосылки. Она не подменяет исследование покупательского поведения.
+Mathematics describes a specific construction and its premises. It does not substitute for research into buyer behaviour.
 
-### 9.1. Правило начисления
+### 9.1. Accrual rule
 
-Для потока \(j\):
+For flow \(j\):
 
 \[
 A_{j,t}=p_j(q_{j,t},s_{j,t},\theta_j),
 \]
 
-где \(q\) — измеряемый объём, \(s\) — состояние предоставления или событие признания, \(\theta\) — версия тарифных условий. Правило указывает валюту, единицы, период, базу процента, округление, минимум, лимиты и порядок применения скидок при их наличии.
+where \(q\) is the measured volume, \(s\) is the delivery state or recognition event, and \(\theta\) is the version of the tariff terms. The rule states the currency, units, period, percentage base, rounding, minimum, limits and the order in which discounts are applied, if any.
 
-Фиксированная сумма — частный случай. Для базы с превышением:
+A fixed amount is a special case. For a base with overage:
 
 \[
 A_t=b+u\max(0,q_t-q_0).
 \]
 
-Здесь \(b\) — база за определённый период, \(q_0\) — включённый объём, \(u\) — цена дополнительной единицы. Если стоимость исполнения меняется со временем или объёмом, она рассчитывается отдельно. Тариф не становится жизнеспособным только потому, что его формула корректна.
+Here \(b\) is the base for a defined period, \(q_0\) is the included volume, and \(u\) is the price of an additional unit. If the cost of fulfilment changes over time or with volume, it is calculated separately. A tariff does not become viable merely because its formula is correct.
 
-### 9.2. Результат на горизонте
+### 9.2. Result over the horizon
 
-Для выбранной единицы анализа — покупателя, когорты, предложения или проекта — на горизонте \(T\):
+For the chosen unit of analysis — buyer, cohort, offer or project — over horizon \(T\):
 
 \[
 \Pi(T)=\sum_{t=0}^{T}\left(R_t-C^{var}_t-C^{acq}_t-C^{inc}_t\right).
 \]
 
-- \(R_t\) — относимый к периоду доход после корректно учтённых возвратов и косвенных налогов; правила признания и определения должны быть указаны.
-- \(C^{var}_t\) — переменные расходы предоставления, в том числе поддержка и комиссии, если не учтены в другом месте.
-- \(C^{acq}_t\) — относимые расходы привлечения и продажи.
-- \(C^{inc}_t\) — дополнительные расходы разработки, запуска и общей эксплуатации в выбранной области анализа.
+- \(R_t\) — revenue attributable to the period after correctly accounted refunds and indirect taxes; the recognition and definition rules must be stated.
+- \(C^{var}_t\) — variable delivery costs, including support and fees, if not accounted for elsewhere.
+- \(C^{acq}_t\) — attributable acquisition and sales costs.
+- \(C^{inc}_t\) — incremental costs of development, launch and shared operation within the chosen scope of analysis.
 
-Это расчёт выбранного операционного результата до налога на прибыль и других исключённых статей, которые указываются явно. Если общие расходы проекта исключены, результат называется вкладом в их покрытие, а не прибылью проекта. Политика отнесения разработки и общих расходов объявляется; сумма частей согласуется с целым.
+This is a calculation of the chosen operating result before income tax and other excluded items, which are stated explicitly. If the project's shared costs are excluded, the result is called a contribution to covering them, not project profit. The policy for allocating development and shared costs is declared; the sum of the parts reconciles with the whole.
 
-Дисконтирование применяется при соответствующей задаче с явно заданной ставкой и обоснованием. Оно не вводится автоматически для создания видимости точности.
+Discounting is applied where the task calls for it, with an explicitly specified rate and justification. It is not introduced automatically to create an appearance of precision.
 
-### 9.3. Денежная модель
+### 9.3. Cash model
 
 \[
 CF_t=\operatorname{Receipts}_t-\operatorname{Payments}_t,
@@ -82,33 +82,33 @@ CF_t=\operatorname{Receipts}_t-\operatorname{Payments}_t,
 B_t=B_0+\sum_{\tau=0}^{t}CF_\tau.
 \]
 
-Поступления и выплаты учитываются по времени фактического движения денег. Годовая предоплата и месячное признание дохода не смешиваются. Кассовый разрыв определяется по траектории \(B_t\) относительно необходимого остатка, если такой остаток задан.
+Receipts and payments are recorded at the time of the actual movement of money. Annual prepayment and monthly revenue recognition are not mixed. A cash gap is determined from the trajectory of \(B_t\) relative to the required balance, if such a balance is specified.
 
-Нужно показать будущие обязательства, связанные с уже полученными деньгами. Резервирование средств — способ управления исполнением, а не дополнительная автоматически начисляемая статья расхода поверх тех же затрат.
+Future obligations tied to money already received must be shown. Reserving funds is a way of managing fulfilment, not an additional automatically accrued cost item on top of the same costs.
 
-### 9.4. Когорты и неодинаковое использование
+### 9.4. Cohorts and uneven use
 
-Расходы зависят от фактической или предполагаемой активности: оплачивающие, бесплатные, неактивные и интенсивные пользователи могут создавать разную нагрузку. Ожидаемые значения используются только при обоснованной модели; иначе показываются сценарии или диапазоны.
+Costs depend on actual or assumed activity: paying, free, inactive and intensive users can create different loads. Expected values are used only with a justified model; otherwise scenarios or ranges are shown.
 
-При подписке учитываются начало, продление, прекращение и стоимость обслуживания соответствующих когорт. При разовой продаже — продолжительность сохранившихся обязательств. Универсальная формула LTV через один постоянный churn не применяется без проверки необходимых предпосылок.
+For a subscription, the start, renewal, termination and cost of servicing the corresponding cohorts are accounted for. For a one-off sale, the duration of the obligations that remain. The universal LTV formula based on a single constant churn is not applied without checking the necessary premises.
 
-### 9.5. Экономические границы
+### 9.5. Economic boundaries
 
-Искомым результатом может быть не точечный прогноз, а условие:
+The result sought may be not a point forecast but a condition:
 
 \[
 \mathcal F=\{\theta:\Pi(T;\theta)\geq\Pi_{min}\ \land\ \operatorname{ObligationsFeasible}(\theta)\}.
 \]
 
-\(\Pi_{min}\) — цель или порог из задачи; при отсутствии цели worker не выдумывает требуемую доходность. Выполнимость обязательств проверяется отдельно: положительный расчёт при невозможном исполнении не делает предложение пригодным.
+\(\Pi_{min}\) is a target or threshold from the task; when no target exists, the worker does not invent a required return. Feasibility of obligations is checked separately: a positive calculation with impossible fulfilment does not make the offer fit.
 
-Для каждого существенного неизвестного следует установить: меняет ли оно рекомендацию, насколько дорого получить информацию и какой доступный опыт уменьшит неопределённость. Оценка ценности информации может оставаться качественной, если нет оснований для вероятностного расчёта.
+For each material unknown, establish: whether it changes the recommendation, how costly it is to obtain the information, and which available experiment will reduce the uncertainty. The value-of-information assessment may remain qualitative if there are no grounds for a probabilistic calculation.
 
-### 9.6. Стоимость производства с ИИ
+### 9.6. Cost of production with AI
 
-Для цифрового исполнения учитываются релевантные единицы: вызовы моделей и инструментов, вычислительное время, объём данных, хранение, сетевые операции, платные интеграции, частота повторной работы, фактическая внешняя помощь. Нельзя автоматически переводить всю производительность в человеко-часы.
+For digital fulfilment, the relevant units are accounted for: model and tool calls, compute time, data volume, storage, network operations, paid integrations, rework frequency, actual external help. All productivity must not be automatically converted into person-hours.
 
-Время исполнения, стоимость и качество — разные величины. Более дешёвый запуск, который требует многократного исправления, оценивается по полному пути до пригодного результата.
+Execution time, cost and quality are different quantities. A cheaper run that requires repeated correction is assessed over the full path to a usable result.
 
 
 ## Calculation interface

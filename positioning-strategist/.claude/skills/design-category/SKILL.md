@@ -76,7 +76,7 @@ The option is ready for Meaning to develop its language and for the owner to com
 | Planned demonstration | Adoption depends on a planned capability | Use an available demonstration or sequence the step after the build |
 | Adoption from acceptance | Recognition claimed because the name was accepted | Relabel `[hypothesis]`; name the observation |
 
-From the worker root run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`; correct every error. The boundary review above establishes the distinction; the check establishes structure and labels only.
+From the worker root run `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}`; correct every error. The boundary review above establishes the distinction; the check establishes structure and labels only.
 
 ## Output
 

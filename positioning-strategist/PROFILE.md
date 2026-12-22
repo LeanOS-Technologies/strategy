@@ -146,9 +146,9 @@ Input roles and their acting sources are published once in [the group source bin
 
 | Operation / contributing skills | Read roles when consumed | Owned result and placement | Next work and return owner |
 | --- | --- | --- | --- |
-| `define-differentiation` | `intent`, `market`, `research`, `product`, `exchange` | `differentiation` → `venture/{v}/strategy/differentiation.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
-| `choose-frame` | `intent`, `market`, `research`, `product`, `exchange` | `positioning-decision` → `venture/{v}/strategy/positioning-decision.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
-| `design-category` | `intent`, `market`, `research`, `product`, `exchange` | `category-definition` → `venture/{v}/strategy/category-definition.md`; кандидат — тот же относительный путь в `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `define-differentiation` | `intent`, `market`, `research`, `product`, `exchange` | `differentiation` → `venture/{v}/strategy/differentiation.md`; a candidate uses the same relative path in `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `choose-frame` | `intent`, `market`, `research`, `product`, `exchange` | `positioning-decision` → `venture/{v}/strategy/positioning-decision.md`; a candidate uses the same relative path in `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
+| `design-category` | `intent`, `market`, `research`, `product`, `exchange` | `category-definition` → `venture/{v}/strategy/category-definition.md`; a candidate uses the same relative path in `strategy/_candidate/`. | BMD offers, Venture bets/focus, Messaging audience/value and Sales qualification read the scoped target/opportunity/frame. Research and product owners receive corrections to factual premises. |
 
 
 ## Owned types
@@ -172,8 +172,8 @@ Composition: define-differentiation → choose-frame ↔ design-category for a c
 
 | Capability | Invocation | Runtime / dependencies | Input → output | Effects / errors / confirmation |
 | --- | --- | --- | --- | --- |
-| `tools/positioning.py` | `python3 workers/strategy/positioning-strategist/tools/positioning.py check DIFFERENTIATION.md [--positioning FILE] [--offers FILE] [--json]` | Python 3.11 stdlib; `../.group/tools/strategy_docs.py` | Documents → findings (error, review, info) | Read-only, deterministic, safe to repeat; exit 0 no errors, 1 errors, 2 unreadable input |
-| `../.group/tools/check.py` | `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 stdlib | Strategy directory → findings | Read-only, deterministic; exit 1 on errors |
+| `tools/positioning.py` | `python3 positioning-strategist/tools/positioning.py check DIFFERENTIATION.md [--positioning FILE] [--offers FILE] [--json]` | Python 3.11 stdlib; `../.group/tools/strategy_docs.py` | Documents → findings (error, review, info) | Read-only, deterministic, safe to repeat; exit 0 no errors, 1 errors, 2 unreadable input |
+| `../.group/tools/check.py` | `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` | Python 3.11 stdlib | Strategy directory → findings | Read-only, deterministic; exit 1 on errors |
 
 ## Verification
 

@@ -3,21 +3,21 @@ name: recommend
 description: Recommend a revenue mechanism from feasible alternatives and identify what would reverse the choice.
 ---
 
-# S06. Сравнить варианты и рекомендовать решение
+# S06. Compare variants and recommend a decision
 
-**Преобразование:** проработанные кандидаты и их основания → объяснимый выбор или точная постановка решающей проверки.
+**Transformation:** developed candidates and their grounds → an explainable choice or a precise formulation of the decisive test.
 
-**Вход:** C1 и C2 по существенным вариантам; цели, ограничения и действующие решения владельца.
+**Input:** C1 and C2 for the material variants; the owner's goals, constraints and current decisions.
 
-**Работа:** сопоставить полезность, возможность продажи, исполнение, экономику, сроки денег, обязательства и качество доказательств. Отделить доминируемые варианты; объяснить содержательные компромиссы. Проверить, устойчив ли выбор к существенным неизвестным. Если неизвестность меняет выбор — определить, какое наблюдение позволит решить.
+**Work:** compare usefulness, saleability, fulfilment, economics, cash timing, obligations and quality of evidence. Separate out dominated variants; explain substantive tradeoffs. Check whether the choice is robust to material unknowns. If an unknown changes the choice, determine which observation will allow it to be decided.
 
-**Выход:** C2 с рекомендацией, областью её применимости, альтернативами и следующей проверкой; выбранный C1 остаётся предложением до принятия уполномоченным владельцем.
+**Output:** C2 with the recommendation, its scope of applicability, alternatives and the next test; the chosen C1 remains a proposal until accepted by the authorized owner.
 
-**Готовность:** можно объяснить, почему выбран этот вариант, что было отвергнуто и какое новое свидетельство изменит рекомендацию.
+**Readiness:** it is possible to explain why this variant was chosen, what was rejected and what new evidence would change the recommendation.
 
-**Диагностика:** произвольный суммарный балл; вес критерия, скрывающий обязательное ограничение; выбор по максимальной выручке без затрат; уверенная рекомендация при решающем неизвестном спросе.
+**Diagnostics:** an arbitrary total score; a criterion weight hiding a mandatory constraint; choosing by maximum revenue without costs; a confident recommendation while demand, the decisive unknown, remains unknown.
 
-## Исполнение и интерфейс
+## Execution and interface
 
 Contracts: [rationale](../../../../.group/contracts/rationale.md). Accept the necessary meaning in plain text or compatible published material; no prior skill or worker must run. Before updating an owned result, record its exact current revision; creation confirms absence. Inputs and accepted direction keep their authority.
 

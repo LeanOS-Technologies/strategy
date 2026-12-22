@@ -1,6 +1,6 @@
 """Regression tests for Strategy basis, accuracy and document checks.
 
-Run: python3 -m unittest discover -s workers/strategy/.group/tools -p 'test_*.py'
+Run: python3 -m unittest discover -s .group/tools -p 'test_*.py'
 """
 
 import contextlib

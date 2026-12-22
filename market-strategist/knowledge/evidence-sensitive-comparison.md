@@ -51,11 +51,11 @@ When scoring:
 - Check preference reversal: the smallest change to one weight that changes the top choice. If a plausible disagreement about one weight flips the ranking, the choice rests on that judgment and the document says so.
 - Record a score’s declared scale, weights and derivation in Basis. Use the total to compare the chosen criteria and inspect the reversal condition; its role is a structured judgment.
 
-The worker's scoring tool runs the arithmetic and the reversal check: `python3 workers/strategy/market-strategist/tools/market.py score OPTIONS.csv --scale 1-5 --weights …`.
+The worker's scoring tool runs the arithmetic and the reversal check: `python3 market-strategist/tools/market.py score OPTIONS.csv --scale 1-5 --weights …`.
 
 ## Estimates and ranges
 
-A size estimate is a product of factors, each with a basis. Report a range, not a point, and name the factor that drives the range. When a factor has no basis, the estimate is unknown: the honest output is "size unknown; the deciding factor is the number of independent inspectors", followed by the action that would obtain it. The estimate tool refuses to produce a number in that case (`python3 workers/strategy/market-strategist/tools/market.py estimate FACTORS.csv`).
+A size estimate is a product of factors, each with a basis. Report a range, not a point, and name the factor that drives the range. When a factor has no basis, the estimate is unknown: the honest output is "size unknown; the deciding factor is the number of independent inspectors", followed by the action that would obtain it. The estimate tool refuses to produce a number in that case (`python3 market-strategist/tools/market.py estimate FACTORS.csv`).
 
 Ask whether size matters for this decision at all. When the choice is decided by the buying cycle, an unknown size changes nothing and can be omitted with that reason.
 

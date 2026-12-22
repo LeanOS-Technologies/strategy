@@ -45,7 +45,7 @@ Check horizon fit: can a purchase complete before the horizon ends? A candidate 
 
 ### 3. Compare against the strongest alternative
 
-Name the strongest alternative target and why it loses under the current objective. Compare on the binding conditions, with evidence strength kept separate from attractiveness ([evidence-sensitive comparison](../../../knowledge/evidence-sensitive-comparison.md), "Two axes, never one number"). Use a score only when several criteria matter and scales can be declared; run `python3 workers/strategy/market-strategist/tools/market.py score OPTIONS.csv --scale 1-5 --weights …` and report the reversal condition it gives. State the assumption that would reverse the choice.
+Name the strongest alternative target and why it loses under the current objective. Compare on the binding conditions, with evidence strength kept separate from attractiveness ([evidence-sensitive comparison](../../../knowledge/evidence-sensitive-comparison.md), "Two axes, never one number"). Use a score only when several criteria matter and scales can be declared; run `python3 market-strategist/tools/market.py score OPTIONS.csv --scale 1-5 --weights …` and report the reversal condition it gives. State the assumption that would reverse the choice.
 
 Where the market runs on references, account for buyers who reference each other: winning one can lower the cost of the next.
 
@@ -61,7 +61,7 @@ For each target, write rules a person can apply to one prospect, individual or o
 - Kind: qualifier or disqualifier.
 - **When unknown:** the treatment when the indicator is not known (ask in the first conversation; treat as possible). Unknown never silently rejects.
 
-Test the rules on two or three plausible prospects with `python3 workers/strategy/market-strategist/tools/market.py qualify target-segments.md PROSPECT.json --target TGT-n`. A prospect with a missing indicator must come out `unknown`, not `disqualified`. Each rule rests on the commercial mechanism (why a fitting prospect can buy and benefit); a claim that a rule predicts conversion needs observed outcomes.
+Test the rules on two or three plausible prospects with `python3 market-strategist/tools/market.py qualify target-segments.md PROSPECT.json --target TGT-n`. A prospect with a missing indicator must come out `unknown`, not `disqualified`. Each rule rests on the commercial mechanism (why a fitting prospect can buy and benefit); a claim that a rule predicts conversion needs observed outcomes.
 
 ### 6. Sequence the rest
 
@@ -78,7 +78,7 @@ For each deferred or subsequent segment, state its disposition, the strongest al
 | Rule attributed without source | Basis names an owner rule absent from the material | Put the proposal and its commercial mechanism in Basis; retain the document's decision status |
 | Advantage reference to a planned capability presented as current | Advantage row availability is planned | Keep the target, state the enabling condition, or choose a target served by available capability |
 
-Run `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}` and resolve errors at their source; the REF rule checks that targets refer to declared segments and advantages.
+Run `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}` and resolve errors at their source; the REF rule checks that targets refer to declared segments and advantages.
 
 ## Output
 

@@ -113,7 +113,7 @@ set-prices prices each offer's exact entitlement; the responsible Product/Operat
 | A new name or term presented as existing | Label `[proposed]` |
 | An offer with no revenue-model exchange | Reference one, or name the exchange design-revenue-model must add |
 
-Run `python3 workers/strategy/.group/tools/check.py {strategy-dir} --owner-material {paths}`; references to targets, opportunities and the revenue model must resolve.
+Run `python3 .group/tools/check.py {strategy-dir} --owner-material {paths}`; references to targets, opportunities and the revenue model must resolve.
 
 ## Output
 

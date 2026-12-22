@@ -25,7 +25,7 @@ Every Strategy document follows the shared [document rules](.group/contracts/doc
 
 ## Must-agree rules
 
-`check` is `python3 workers/strategy/.group/tools/check.py venture/{v}/strategy --owner-material {paths}`, run on the working view of the change; `{paths}` is the owner material supplied for the change, and a later check without it leaves recorded quotes standing. It establishes structure, references, units, arithmetic and quoted attribution; the specialist comparisons establish meaning.
+`check` is `python3 .group/tools/check.py venture/{v}/strategy --owner-material {paths}`, run on the working view of the change; `{paths}` is the owner material supplied for the change, and a later check without it leaves recorded quotes standing. It establishes structure, references, units, arithmetic and quoted attribution; the specialist comparisons establish meaning.
 
 | Rule | Documents | How it is checked | Fixed by |
 | --- | --- | --- | --- |

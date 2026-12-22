@@ -27,7 +27,7 @@ Answer the questions. Your strategy opens in the browser for you to accept.
 **Example output:**
 
 ```text
-venture/{my-venutre}/strategy/
+venture/{my-venture}/strategy/
 ├── result.html            ← opens when the run finishes
 └── _candidate/
     ├── venture.md

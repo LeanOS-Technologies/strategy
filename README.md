@@ -6,30 +6,23 @@
 
 ## Start
 
+You need Python 3.11 or later. For the best experience, use VS Code, not the agents' desktop apps. In its terminal, run:
+
 ```sh
 git clone https://github.com/LeanOS-Technologies/strategy.git
 cd strategy
 claude   # or codex
 ```
 
-For the best experience, use VS Code, not the agents' desktop apps.
+Describe your business in the chat. For example:
 
 > Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month.
-
-<details>
-<summary><strong>For best results</strong></summary>
 
 In our experience, Codex follows the worker instructions more consistently. Claude Code sometimes skips skills. With Claude Code, add this to your prompt:
 
 > Always invoke the relevant skills for each task and follow their full instructions.
 
-**For best results, use two agents.** Keep the first agent running in `strategy/` and tell it:
-
-> Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
-
-In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
-
-</details>
+The workers ask for your purpose, customers and offer, then write the first strategy documents and open the HTML result for you to read and accept.
 
 **Example output:**
 
@@ -50,6 +43,17 @@ venture/my-venture/strategy/
     ├── bet-portfolio.md
     └── focus-plan.md
 ```
+
+<details>
+<summary><strong>For best results, use two agents</strong></summary>
+
+Keep the first agent running in `strategy/` and tell it:
+
+> Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
+
+In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
+
+</details>
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).

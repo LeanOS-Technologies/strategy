@@ -9,21 +9,45 @@
 ```sh
 git clone https://github.com/LeanOS-Technologies/strategy.git
 cd strategy
+claude   # or codex
 ```
 
-Open Codex or Claude Code in this folder and describe your business:
+> Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month.
 
-> Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month. Use the relevant skills.
+<details>
+<summary><strong>For best results</strong></summary>
 
-Answer the questions. Your strategy opens as a page in your browser, and the documents are saved in `venture/my-venture/strategy/`.
+In our experience, Codex follows the worker instructions more consistently. Claude Code sometimes skips skills. With Claude Code, add this to your prompt:
 
-Requires Python 3.11 or later.
+> Always invoke the relevant skills for each task and follow their full instructions.
 
-**Want better results? Use two agents.** Tell the first one:
+**For best results, use two agents.** Keep the first agent running in `strategy/` and tell it:
 
-> Coordinate the work. Give me one specialist assignment at a time and review each result.
+> Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
 
-Open a second agent in the specialist's folder, such as `market-strategist/`, and paste the assignment. Bring the result back to the first.
+In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
+
+</details>
+
+**Example output:**
+
+```text
+venture/my-venture/strategy/
+├── result.html            ← opens when the run finishes
+└── _candidate/
+    ├── venture.md
+    ├── objectives.md
+    ├── segments.md
+    ├── target-segments.md
+    ├── opportunities.md
+    ├── differentiation.md
+    ├── positioning-decision.md
+    ├── revenue-model.md
+    ├── offer-catalogue.md
+    ├── price-book.md
+    ├── bet-portfolio.md
+    └── focus-plan.md
+```
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).

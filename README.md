@@ -6,66 +6,24 @@
 
 ## Start
 
-You need Python 3.11 or later and Codex or Claude Code, in a terminal or in VS Code.
-
-**1. Get the group.**
-
 ```sh
 git clone https://github.com/LeanOS-Technologies/strategy.git
 cd strategy
 ```
 
-**2. Start your agent in this folder.** Run `codex` or `claude`, or open the folder in VS Code and start the agent there. This folder is the agent: it reads [AGENTS.md](AGENTS.md) and brings in the specialists your request needs.
+Open Codex or Claude Code in this folder and describe your business:
 
-**3. Describe your business.** For example:
+> Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month. Use the relevant skills.
 
-> Establish the initial direction for my venture. I built an AI tool that turns meeting recordings into client reports. It's for independent consultants. I'm planning to charge $29 a month.
+Answer the questions. Your strategy opens as a page in your browser, and the documents are saved in `venture/my-venture/strategy/`.
 
-With Claude Code, add this line, because it sometimes skips skills:
+Requires Python 3.11 or later.
 
-> Always invoke the relevant skills for each task and follow their full instructions.
+**Want better results? Use two agents.** Tell the first one:
 
-**4. Answer its questions and read the result.** The agent asks for your purpose, customers and offer, writes the first strategy documents and opens them as one HTML page for you to read and accept.
+> Coordinate the work. Give me one specialist assignment at a time and review each result.
 
-### Where everything is
-
-```text
-strategy/                      ← start your agent here
-├── AGENTS.md                  ← what your agent reads first
-├── venture-strategist/        ← the six specialists
-├── market-strategist/
-├── positioning-strategist/
-├── revenue-designer/
-├── offer-designer/
-├── pricing-strategist/
-└── venture/                   ← your work, created on the first run
-    └── my-venture/strategy/
-        ├── result.html        ← the page you read
-        └── _candidate/        ← proposed documents, until you accept them
-            ├── venture.md
-            ├── objectives.md
-            ├── segments.md
-            ├── target-segments.md
-            ├── opportunities.md
-            ├── differentiation.md
-            ├── positioning-decision.md
-            ├── revenue-model.md
-            ├── offer-catalogue.md
-            ├── price-book.md
-            ├── bet-portfolio.md
-            └── focus-plan.md
-```
-
-### For the best results, use two agents
-
-One agent is enough to start. With two, one coordinates and reviews while the other does the specialist work.
-
-1. Tell the agent in `strategy/`:
-
-   > Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
-
-2. Open a second terminal in the specialist folder it names, such as `strategy/market-strategist/`, and start a fresh agent there.
-3. Paste the assignment. When it finishes, bring the result back to the coordinator, then start the next specialist with a fresh agent.
+Open a second agent in the specialist's folder, such as `market-strategist/`, and paste the assignment. Bring the result back to the first.
 
 > [!TIP]
 > **Delete this README after cloning.** It is the GitHub marketing page, not part of the Strategy model. Your agent starts at [AGENTS.md](AGENTS.md). Keep [LICENSE](LICENSE).

@@ -45,13 +45,12 @@ venture/my-venture/strategy/
 ```
 
 <details>
-<summary><strong>For best results, use two agents</strong></summary>
+<summary><strong>For best results, use two agents at the same time, one as coordinator and one as executor</strong></summary>
 
-Keep the first agent running in `strategy/` and tell it:
 
 > Coordinate the work. Give me one specialist assignment at a time and review each result before we move on.
 
-In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under `strategy/`: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
+In a second terminal, start a fresh agent in the folder the coordinator names. Each specialist has a folder under: `venture-strategist/`, `market-strategist/`, `positioning-strategist/`, `revenue-designer/`, `offer-designer/` or `pricing-strategist/`. Paste the assignment, then bring the result back to the coordinator before starting the next specialist.
 
 </details>
 
@@ -103,20 +102,7 @@ Bring your purpose, customers and offer, however rough. You can also begin with 
 | **03 · Check the connections** | Programs check structure, references and arithmetic; specialists check the meaning across affected documents. |
 | **04 · Accept the change** | You read the candidate set and decide. Only accepted changes become current. |
 
-Documents are Markdown files in your repository. Initial candidates live under `venture/my-venture/strategy/_candidate/`. Related work can use the accepted decisions in later sessions.
-
-<details>
-<summary><strong>Check the documents</strong></summary>
-
-From the `strategy` folder:
-
-```sh
-python3 .group/tools/check.py venture/my-venture/strategy
-```
-
-The checker establishes its declared structural, reference, quantity and attribution properties. It does not replace specialist judgment or your acceptance.
-
-</details>
+Documents are Markdown files in your repository. Initial candidates live under `venture/{my-venture}/strategy/_candidate/`. Related work can use the accepted decisions in later sessions.
 
 <details>
 <summary><strong>Look inside the group</strong></summary>
